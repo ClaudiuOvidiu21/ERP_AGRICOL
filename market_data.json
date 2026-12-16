@@ -103,14 +103,14 @@
     "observations": 149,
     "wheat_eur": 191.2,
     "wheat_chg": -0.75,
-    "corn_eur": 161.94,
-    "corn_chg": -0.51,
+    "corn_eur": 161.85,
+    "corn_chg": -0.57,
     "oilseeds_eur": 485.3,
     "oilseeds_chg": 0.24,
-    "brent_usd": 82.41,
-    "brent_chg": -0.91,
-    "natgas_usd": 3.94,
-    "natgas_chg": 2.34
+    "brent_usd": 82.46,
+    "brent_chg": -0.85,
+    "natgas_usd": 3.93,
+    "natgas_chg": 2.08
   },
   "correlations": {
     "labels": [
@@ -253,13 +253,13 @@
   "polycrisis": {
     "pillar_scores": {
       "Geopolitică & Marea Neagră": 67.3,
-      "Energie & Inputuri": 59.2,
+      "Energie & Inputuri": 59.0,
       "Macro & Valutar (EUR/RON)": 50.6,
       "Climă & Recolte": 56.2,
       "Logistică & Port Constanța": 48.3,
       "Politici UE & Comerț": 53.1
     },
-    "composite": 63.2,
+    "composite": 63.1,
     "elevated_count": 3,
     "regime": "Tensiune Ridicată"
   },
