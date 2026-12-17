@@ -1,10 +1,10 @@
 {
-  "updated_at": "16.12.2026 08:50 UTC",
+  "updated_at": "17.12.2026 07:34 UTC",
   "fx": {
-    "eur_ron": 5.3463,
-    "eur_delta_pct": -0.04,
-    "usd_ron": 4.9812,
-    "date": "2026-12-15",
+    "eur_ron": 5.3471,
+    "eur_delta_pct": 0.01,
+    "usd_ron": 4.9954,
+    "date": "2026-12-16",
     "source": "BCE / Piață Live",
     "is_live": true
   },
@@ -101,16 +101,16 @@
   "markets": {
     "is_live": true,
     "observations": 149,
-    "wheat_eur": 191.2,
-    "wheat_chg": -0.75,
-    "corn_eur": 161.85,
-    "corn_chg": -0.57,
-    "oilseeds_eur": 485.3,
-    "oilseeds_chg": 0.24,
-    "brent_usd": 82.46,
-    "brent_chg": -0.85,
-    "natgas_usd": 3.93,
-    "natgas_chg": 2.08
+    "wheat_eur": 189.06,
+    "wheat_chg": 0.83,
+    "corn_eur": 161.64,
+    "corn_chg": 0.4,
+    "oilseeds_eur": 484.66,
+    "oilseeds_chg": -0.28,
+    "brent_usd": 86.27,
+    "brent_chg": 0.1,
+    "natgas_usd": 3.9,
+    "natgas_chg": 0.0
   },
   "correlations": {
     "labels": [
@@ -126,64 +126,64 @@
       [
         1.0,
         0.84,
-        0.51,
+        0.49,
         0.36,
-        -0.61,
-        -0.4,
+        -0.62,
+        -0.42,
         1.0
       ],
       [
         0.84,
         1.0,
-        0.83,
-        0.61,
+        0.82,
+        0.6,
         -0.3,
-        -0.01,
+        -0.03,
         0.87
       ],
       [
-        0.51,
-        0.83,
+        0.49,
+        0.82,
         1.0,
         0.72,
-        0.09,
-        0.4,
-        0.56
+        0.1,
+        0.39,
+        0.55
       ],
       [
         0.36,
-        0.61,
+        0.6,
         0.72,
         1.0,
         -0.2,
-        0.53,
-        0.43
+        0.52,
+        0.42
       ],
       [
-        -0.61,
+        -0.62,
         -0.3,
-        0.09,
+        0.1,
         -0.2,
         1.0,
-        0.47,
-        -0.58
+        0.49,
+        -0.59
       ],
       [
-        -0.4,
-        -0.01,
-        0.4,
-        0.53,
-        0.47,
+        -0.42,
+        -0.03,
+        0.39,
+        0.52,
+        0.49,
         1.0,
-        -0.32
+        -0.34
       ],
       [
         1.0,
         0.87,
-        0.56,
-        0.43,
-        -0.58,
-        -0.32,
+        0.55,
+        0.42,
+        -0.59,
+        -0.34,
         1.0
       ]
     ],
@@ -208,7 +208,7 @@
       },
       {
         "pair": "Porumb Bursă ↔ Oleaginoase",
-        "r": 0.83,
+        "r": 0.82,
         "strength": "Foarte puternică",
         "direction": "Pozitivă ↑↑"
       },
@@ -220,31 +220,31 @@
       },
       {
         "pair": "Grâu Bursă ↔ Gaze Naturale",
-        "r": -0.61,
+        "r": -0.62,
         "strength": "Moderată",
         "direction": "Inversă ↑↓"
       },
       {
         "pair": "Porumb Bursă ↔ Petrol Brent",
-        "r": 0.61,
+        "r": 0.6,
         "strength": "Moderată",
         "direction": "Pozitivă ↑↑"
       },
       {
         "pair": "Gaze Naturale ↔ FOB Constanța (est.)",
-        "r": -0.58,
+        "r": -0.59,
         "strength": "Moderată",
         "direction": "Inversă ↑↓"
       },
       {
         "pair": "Oleaginoase ↔ FOB Constanța (est.)",
-        "r": 0.56,
+        "r": 0.55,
         "strength": "Moderată",
         "direction": "Pozitivă ↑↑"
       },
       {
         "pair": "Petrol Brent ↔ Curs EUR/RON",
-        "r": 0.53,
+        "r": 0.52,
         "strength": "Moderată",
         "direction": "Pozitivă ↑↑"
       }
@@ -252,59 +252,28 @@
   },
   "polycrisis": {
     "pillar_scores": {
-      "Geopolitică & Marea Neagră": 67.3,
-      "Energie & Inputuri": 59.0,
-      "Macro & Valutar (EUR/RON)": 50.6,
-      "Climă & Recolte": 56.2,
-      "Logistică & Port Constanța": 48.3,
-      "Politici UE & Comerț": 53.1
+      "Geopolitică & Marea Neagră": 59.5,
+      "Energie & Inputuri": 46.7,
+      "Macro & Valutar (EUR/RON)": 60.5,
+      "Climă & Recolte": 29.8,
+      "Logistică & Port Constanța": 47.6,
+      "Politici UE & Comerț": 51.5
     },
-    "composite": 63.1,
-    "elevated_count": 3,
+    "composite": 52.5,
+    "elevated_count": 2,
     "regime": "Tensiune Ridicată"
   },
   "news": [
     {
       "source": "Agrointeligența",
       "scope": "Național",
-      "title": "Prețul motorinei a sărit din nou de 10 lei pe litru la pompă după ce Guvernul a redus…reducerea accizei",
-      "summary": "Prețul pentru un litru de motorină s-a majorat de astăzi, miercuri &#8211; 16 decembrie, după ce a intrat în vigoare reducerea temporară a accizei aplicabile motorinei standard pentru intervalul 16-31 decembrie...",
-      "link": "https://agrointel.ro/365868/pretul-motorinei-a-sarit-din-nou-de-10-lei-pe-litru-la-pompa-dupa-ce-guvernul-a-redus-reducerea-accizei",
-      "published": "16.12.2026 07:11",
-      "pillar": "Energie & Inputuri",
+      "title": "Negocierile cu Ucraina pe agricultură – deschise până la finalul anului. Anunț oficial de la Bruxelles",
+      "summary": "Negocierile pentru aderarea Ucrainei la Uniunea Europeană, inclusiv cele care vizează sectorul agricol și mediul rural, ar putea fi deschise integral până la finele acestui an. Anunțul a fost făcut de președint...",
+      "link": "https://agrointel.ro/366013/negocierile-cu-ucraina-pe-agricultura-deschise-pana-la-finalul-anului-anunt-oficial-de-la-bruxelles",
+      "published": "17.12.2026 07:30",
+      "pillar": "Geopolitică & Marea Neagră",
       "pillars_all": [
-        "Energie & Inputuri"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 35
-    },
-    {
-      "source": "Agrointeligența",
-      "scope": "Național",
-      "title": "Fermierii români, în fața unei oportunități: Rusia și Ucraina ar putea renunța la floarea-soarelui pentru soia și rapiță",
-      "summary": "Cotațiile DAP Constanța au o evoluție mixtă: porumbul a urcat cu 3 euro, grâul de panificație cu 1 euro iar floarea-soarelui a scăzut cu 3 euro. Grâul Euronext se menține peste 235 euro/tonă, susținut de licita...",
-      "link": "https://agrointel.ro/365843/fermierii-romani-in-fata-unei-oportunitati",
-      "published": "16.12.2026 06:36",
-      "pillar": "Climă & Recolte",
-      "pillars_all": [
-        "Climă & Recolte",
-        "Geopolitică & Marea Neagră"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 35
-    },
-    {
-      "source": "Agrointeligența",
-      "scope": "Național",
-      "title": "Alarmă pentru recoltele României din 2027! Prognoza COCERAL indică scăderi la marile culturi",
-      "summary": "Prima prognoză a organizației europene a comercianților de cereale, COCERAL, pentru recolta din 2027 indică o revenire a producției de cereale în Uniunea Europeană și Marea Britanie. Estimarea pentru regiunea U...",
-      "link": "https://agrointel.ro/365836/alarma-pentru-recoltele-romaniei-din-2027-prognoza-coceral-indica-scaderi-la-marile-culturi",
-      "published": "15.12.2026 20:23",
-      "pillar": "Climă & Recolte",
-      "pillars_all": [
-        "Climă & Recolte",
+        "Geopolitică & Marea Neagră",
         "Macro & Valutar (EUR/RON)"
       ],
       "signal": "Neutru / Monitorizare →",
@@ -314,33 +283,125 @@
     {
       "source": "Agrointeligența",
       "scope": "Național",
-      "title": "Fermierii, cu despăgubirile de secetă în conturi! Plata a scăzut la 290,57 lei pe hectar",
-      "summary": "Fermierii primesc mai puțini bani decât era promis pentru despăgubiri. Ministerul Agriculturii și Dezvoltării Rurale (MADR) a anunțat că prin intermediul Agenției de Plăți și Intervenție pentru Agricultură (API...",
-      "link": "https://agrointel.ro/365826/fermierii-cu-despagubirile-de-seceta-in-conturi-plata-a-scazut-la-29057-lei-pe-hectar",
-      "published": "15.12.2026 16:03",
-      "pillar": "Politici UE & Comerț",
+      "title": "Un șef de direcție agricolă face ”curățenie” în piețe și târguri: „Vreau să eliminăm samsarii!”",
+      "summary": "Controale în forță pentru identificarea samsarilor din piețe și târguri. Marfa de import și carnetele de comercializare au fost luate la ochi de mai multe instituții de control care vin în sprijinul producători...",
+      "link": "https://agrointel.ro/365245/un-sef-de-directie-agricola-face-curatenie-in-piete-si-targuri-vreau-sa-eliminam-samsarii",
+      "published": "16.12.2026 18:52",
+      "pillar": "Logistică & Port Constanța",
       "pillars_all": [
-        "Politici UE & Comerț",
-        "Climă & Recolte"
+        "Logistică & Port Constanța",
+        "Politici UE & Comerț"
       ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 85
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 35
     },
     {
       "source": "Agrointeligența",
       "scope": "Național",
-      "title": "Scumpire de până la 51 de bani pe litrul de motorină. Decizia anunțată de Ministerul Finanțelor",
-      "summary": "Ministerul Finanțelor a anunțat că menține reducerea temporară a accizei aplicabile motorinei standard pentru intervalul 16–31 decembrie 2026, la nivelul de 10%, în urma noii evaluări bilunare prevăzute de meca...",
-      "link": "https://agrointel.ro/365797/scumpire-de-pana-la-51-de-bani-pe-litrul-de-motorina-decizia-anuntata-de-ministerul-finantelor",
-      "published": "15.12.2026 15:18",
-      "pillar": "Energie & Inputuri",
+      "title": "Syngenta închide două fabrici din Europa și desființează circa 1.000 de locuri de muncă la nivel global",
+      "summary": "Compania agrochimică Syngenta intenționează să închidă două fabrici din Europa și să concedieze aproximativ 2% din forța sa de muncă la nivel global, adică aproximativ 1.000 de persoane, pe măsură ce situația d...",
+      "link": "https://agrointel.ro/365795/syngenta-inchide-doua-fabrici-din-europa-si-concediaza-aproximativ-1-000-de-locuri-de-munca-la-nivel-global",
+      "published": "16.12.2026 18:47",
+      "pillar": "Macro & Valutar (EUR/RON)",
       "pillars_all": [
-        "Energie & Inputuri"
+        "Macro & Valutar (EUR/RON)"
       ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 85
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 35
+    },
+    {
+      "source": "Agrointeligența",
+      "scope": "Național",
+      "title": "România, printre ”campionii” UE la scăderea productivității muncii agricole",
+      "summary": "România, în topul statelor UE la scăderea productivității muncii agricole în 2026. În anul care urmează să se încheie, indicele productivității muncii agricole din Uniunea Europeană (UE) a scăzut cu aproximativ...",
+      "link": "https://agrointel.ro/365945/romania-printre-campionii-ue-la-scaderea-productivitatii-muncii-agricole",
+      "published": "16.12.2026 18:41",
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "signal": "Presiune scădere preț ↓",
+      "tone": "bearish",
+      "severity": 62
+    },
+    {
+      "source": "Agrointeligența",
+      "scope": "Național",
+      "title": "Decizii pentru 2027 cu impact și în agricultură. Ce pregătește Guvernul pentru salarii, taxe și angajări",
+      "summary": "Premierul Luca Niculescu a discutat astăzi, miercuri &#8211; 16 decembrie, cu reprezentanții sindicatelor și patronatelor despre măsurile economice și fiscale pregătite pentru 2027. Salariul minim, facilitățile...",
+      "link": "https://agrointel.ro/365969/decizii-pentru-2027-cu-impact-si-in-agricultura-ce-pregateste-guvernul-pentru-salarii-taxe-si-angajari",
+      "published": "16.12.2026 18:39",
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)",
+        "Politici UE & Comerț"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 35
+    },
+    {
+      "source": "Revista Ferma",
+      "scope": "Național",
+      "title": "Săndel Malaxa: „De la oi n-am scos un leu! Vaccinăm animalele, ca să fim gata când se deschide exportul de ovine!” Oierul are de vânzare 400 de miei la 50 kg fiecare",
+      "summary": "Săndel Malaxa: „De la oi n-am scos un leu! Vaccinăm animalele, ca să fim gata când se deschide exportul de ovine!” Oierul are de vânzare 400 de miei la 50 kg fiecare Săndel Malaxa spune că n-a scos un leu de la...",
+      "link": "https://revista-ferma.ro/sandel-malaxa-de-la-oi-n-am-scos-un-leu-vaccinam-animalele-ca-sa-fim-gata-cand-se-deschide-exportul-de-ovine-oierul-are-de-vanzare-400-de-miei-la-50-kg-fiecare/",
+      "published": "16.12.2026 21:41",
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț",
+        "Logistică & Port Constanța"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 35
+    },
+    {
+      "source": "Revista Ferma",
+      "scope": "Național",
+      "title": "RECORD MONDIAL: Aproape 18 tone de grâu la hectar! Ce tehnologie a folosit fermierul care a stabilit această performanţă!",
+      "summary": "RECORD MONDIAL: Aproape 18 tone de grâu la hectar! Ce tehnologie a folosit fermierul care a stabilit această performanţă! Recordul mondial de producție la grâu este de 17,95 tone la hectar și a fost obținut în ...",
+      "link": "https://revista-ferma.ro/record-mondial-aproape-18-tone-de-grau-la-hectar-ce-tehnologie-a-folosit-fermierul-care-a-stabilit-aceasta-performanta/",
+      "published": "16.12.2026 11:00",
+      "pillar": "Climă & Recolte",
+      "pillars_all": [
+        "Climă & Recolte"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 35
+    },
+    {
+      "source": "Revista Ferma",
+      "scope": "Național",
+      "title": "Moțiunea „Promisiuni la hectar, rezultate la cântar” a trecut! Florin Barbu: „Nu demisionez”",
+      "summary": "Moțiunea „Promisiuni la hectar, rezultate la cântar” a trecut! Florin Barbu: „Nu demisionez” Moțiunea împotriva ministrului Agriculturii, Florin Barbu, a trecut! Ce urmează după votul din Parlament. Camera Depu...",
+      "link": "https://revista-ferma.ro/motiunea-promisiuni-la-hectar-rezultate-la-cantar-a-trecut-florin-barbu-nu-demisionez/",
+      "published": "16.12.2026 10:30",
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 35
+    },
+    {
+      "source": "Revista Ferma",
+      "scope": "Național",
+      "title": "AMAZONE lansează noua grapă rotativă KE 03 Rotamix, utilaj conceput pentru pregătirea optimă a patului germinativ",
+      "summary": "AMAZONE lansează noua grapă rotativă KE 03 Rotamix, utilaj conceput pentru pregătirea optimă a patului germinativ Noua grapă rotativă KE 03 Rotamix, prezentată de AMAZONE la EIMA 2026, aduce îmbunătăţiri constr...",
+      "link": "https://revista-ferma.ro/amazone-lanseaza-noua-grapa-rotativa-ke-03-rotamix-utilaj-conceput-pentru-pregatirea-optima-a-patului-germinativ/",
+      "published": "16.12.2026 09:43",
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 35
     },
     {
       "source": "Revista Ferma",
@@ -358,12 +419,57 @@
       "severity": 70
     },
     {
-      "source": "Revista Ferma",
+      "source": "Economedia",
       "scope": "Național",
-      "title": "Frații Gellert și István Porombovits au triplat ferma moștenită de la tatăl lor: 700 de animale, 500 de hectare și 400 de parcele. ”În viitor vrem să creștem cu vaca de lapte”",
-      "summary": "Frații Gellert și István Porombovits au triplat ferma moștenită de la tatăl lor: 700 de animale, 500 de hectare și 400 de parcele. ”În viitor vrem să creștem cu vaca de lapte” Frații Gellert și István Porombovi...",
-      "link": "https://revista-ferma.ro/fratii-gellert-si-istvan-porombovits-au-triplat-ferma-mostenita-de-la-tatal-lor-700-de-animale-500-de-hectare-si-400-de-parcele-in-viitor-vrem-sa-crestem-cu-vaca-de-lapte/",
-      "published": "15.12.2026 17:43",
+      "title": "Afacerile din industrie au crescut cu aproximativ 2% în primele zece luni ale anului. Avans de 30% pentru industria energetică",
+      "summary": "În primele zece luni ale anului, cifra de afaceri din industrie pe total (piața internă şi piața externă) a crescut, în termeni nominali, cu 1,9% față de aceeași perioadă a anului trecut, arată datele Institutu...",
+      "link": "https://economedia.ro/afacerile-din-industrie-au-crescut-cu-aproximativ-2-in-primele-zece-luni-ale-anului-avans-de-30-pentru-industria-energetica.html",
+      "published": "17.12.2026 07:22",
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 35
+    },
+    {
+      "source": "Economedia",
+      "scope": "Național",
+      "title": "De la reacții de moment la un plan financiar: cum să închei anul cu mai mult control asupra banilor tăi",
+      "summary": "Un an dificil pentru bugete nu trebuie să se încheie cu decizii financiare luate în grabă. După luni în care inflația, schimbările economice și fluctuațiile piețelor au influențat felul în care cheltuiești și e...",
+      "link": "https://economedia.ro/plan-financiar-pentru-2027-mai-mult-control-asupra-banilor.html",
+      "published": "17.12.2026 07:00",
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 70
+    },
+    {
+      "source": "Economedia",
+      "scope": "Național",
+      "title": "Zi de proteste: Drumarii, în grevă japoneză/ Grefierii blochează activitatea instanțelor și parchetelor",
+      "summary": "Angajații Companiei Naționale de Administrare a Infrastrcturii Rutiere sunt azi în grevă japoneză în toată țara, pe fondul nemulțumirilor legate se salarii. De asemenea , și grefierii protestează miercuri. Sind...",
+      "link": "https://economedia.ro/zi-de-proteste-drumarii-in-greva-japoneza-grefierii-blocheaza-activitatea-instantelor-si-parchetelor.html",
+      "published": "17.12.2026 06:32",
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 35
+    },
+    {
+      "source": "Economedia",
+      "scope": "Național",
+      "title": "Aproape 40 de milioane de lei, bani alocați din Fondul de garantare pentru salariile angajaților Liberty Galați",
+      "summary": "Peste 39,8 milioane de lei au fost alocate din Fondul de garantare pentru ca 2.509 angajaţi din cadrul Liberty Galaţi să-şi primească drepturile salariale aferente perioadei mai-septembrie 2026, a anunţat minis...",
+      "link": "https://economedia.ro/aproape-40-de-milioane-de-lei-bani-alocati-din-fondul-de-garantare-pentru-salariile-angajatilor-liberty-galati.html",
+      "published": "17.12.2026 06:19",
       "pillar": "Politici UE & Comerț",
       "pillars_all": [
         "Politici UE & Comerț"
@@ -373,88 +479,28 @@
       "severity": 70
     },
     {
-      "source": "Revista Ferma",
-      "scope": "Național",
-      "title": "Tranziția aviației europene către combustibili sustenabili depinde de accesul la materii prime",
-      "summary": "Tranziția aviației europene către combustibili sustenabili depinde de accesul la materii prime Europa și-a stabilit unele dintre cele mai ambițioase obiective la nivel mondial privind reducerea emisiilor din se...",
-      "link": "https://revista-ferma.ro/tranzitia-aviatiei-europene-catre-combustibili-sustenabili-depinde-de-accesul-la-materii-prime/",
-      "published": "15.12.2026 13:25",
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 35
-    },
-    {
-      "source": "Revista Ferma",
-      "scope": "Național",
-      "title": "Programul Tomata: Buget suplimentat! Ce sumă vor primi fermierii eligibili?",
-      "summary": "Programul Tomata: Buget suplimentat! Ce sumă vor primi fermierii eligibili? Programul Tomata: Guvernul a suplimentat bugetul cu 28,8 milioane de lei. Toți fermierii eligibili primesc sprijinul integral! Legumic...",
-      "link": "https://revista-ferma.ro/programul-tomata-buget-suplimentat-ce-suma-vor-primi-fermierii-eligibili/",
-      "published": "15.12.2026 11:08",
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 35
-    },
-    {
-      "source": "Revista Ferma",
-      "scope": "Național",
-      "title": "Maschio Gaspardo lansează noua secţie de semănat de precizie MTR Isotronic",
-      "summary": "Maschio Gaspardo lansează noua secţie de semănat de precizie MTR Isotronic Producătorul italian Maschio Gaspardo a prezentat la expoziţia EIMA noua secţie de semănat de precizie MTR Isotronic, un echipament car...",
-      "link": "https://revista-ferma.ro/maschio-gaspardo-lanseaza-noua-sectie-de-semanat-de-precizie-mtr-isotronic/",
-      "published": "15.12.2026 10:10",
-      "pillar": "Energie & Inputuri",
-      "pillars_all": [
-        "Energie & Inputuri"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 35
-    },
-    {
       "source": "Economedia",
       "scope": "Național",
-      "title": "Trenul metropolitan Cluj: PESA a câștigat licitația pentru ramele electrice. Contractul pentru stații, de aproape 474 de milioane de lei, este deja semnat",
-      "summary": "Producătorul polonez PESA a fost desemnat câștigător al licitației pentru furnizarea ramelor electrice necesare trenului metropolitan Cluj, a anunțat primarul Emil Boc. Următorul pas este semnarea contractului....",
-      "link": "https://economedia.ro/trenul-metropolitan-cluj-pesa-a-castigat-licitatia-pentru-ramele-electrice-contractul-pentru-statii-de-aproape-474-de-milioane-de-lei-este-deja-semnat.html",
-      "published": "16.12.2026 08:21",
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 35
-    },
-    {
-      "source": "Economedia",
-      "scope": "Național",
-      "title": "Clujenii de la AROBS continuă seria achizițiilor și cumpără cu 8,8 milioane de euro o companie de software din grupul german ZEISS, unul dintre cei mai puternici jucători în tehnologie optică și medicală",
-      "summary": "AROBS Transilvania Software, companie de tehnologie listată la Bursă de Valori București, anunță semnarea unui acord pentru achiziția integrală a Carl Zeiss Digital Innovation GmbH, companie germană de ingineri...",
-      "link": "https://economedia.ro/clujenii-de-la-arobs-continua-seria-achizitiilor-si-cumpara-cu-88-milioane-de-euro-o-companie-de-software-din-grupul-german-zeiss-unul-dintre-cei-mai-puternici-jucatori-in-tehnologie-optica-si-medic.html",
-      "published": "16.12.2026 07:41",
+      "title": "Cum vine gazul la tine acasă, cât durează și cât costă?",
+      "summary": "Deși România este unul dintre principalii producători de gaze naturale din UE (iar de la anul, odată cu începerea extracției gazului din Marea Neagră, va deveni chiar primul producător), accesul populației la a...",
+      "link": "https://economedia.ro/cum-vine-gazul-la-tine-acasa-cat-dureaza-si-cat-costa.html",
+      "published": "17.12.2026 05:00",
       "pillar": "Geopolitică & Marea Neagră",
       "pillars_all": [
         "Geopolitică & Marea Neagră",
-        "Macro & Valutar (EUR/RON)"
+        "Energie & Inputuri"
       ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 70
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 35
     },
     {
-      "source": "Economedia",
+      "source": "Profit.ro",
       "scope": "Național",
-      "title": "Zi de inaugurare în infrastructura rutieră: Se deschide secțiunea Suplacu de Barcău – Chiribiș a Autostrăzii Transilvania",
-      "summary": "Circulația pe secțiunea Suplacu de Barcău – Chiribiș (26,35 km) a Autostrăzii Transilvania se deschide miercuri, 16 decembrie 2026, de la ora 15:00, după cum a anunțat Cristian Pistol, Director General al Compa...",
-      "link": "https://economedia.ro/zi-de-inaugurare-in-infrastructura-rutiera-se-deschide-sectiunea-suplacu-de-barcau-chiribis-a-autostrazii-transilvania.html",
-      "published": "16.12.2026 07:24",
+      "title": "Hit.ro - Nvidia pregătește revenirea unui gadget celebru după șapte ani. Noul Shield TV ar putea transforma televizorul într-un centru de divertisment mai performant",
+      "summary": "După șapte ani în care nu a mai lansat o generație nouă, Nvidia pare pregătită să readucă la viață unul dintre cele mai apreciate dispozitive pentru televizoare inteligente.",
+      "link": "https://www.profit.ro/povesti-cu-profit/it-c/hit-ro-nvidia-pregateste-revenirea-unui-gadget-celebru-dupa-sapte-ani-noul-shield-tv-ar-putea-transforma-televizorul-intr-un-centru-de-divertisment-mai-performant-23061303?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "published": "17.12.2026 07:29",
       "pillar": "Politici UE & Comerț",
       "pillars_all": [
         "Politici UE & Comerț"
@@ -464,153 +510,122 @@
       "severity": 35
     },
     {
-      "source": "Economedia",
+      "source": "Profit.ro",
       "scope": "Național",
-      "title": "Statul are restanțe de până la 5 miliarde de lei către furnizorii de energie. Companiile plătesc anual circa 170 de milioane de lei dobânzi pentru banii neîncasați",
-      "summary": "Statul are restanțe estimate între 3,5 și 5 miliarde de lei către furnizorii de energie, pentru decontarea sumelor aferente schemelor de plafonare și compensare a facturilor, potrivit unor surse din piață. Întâ...",
-      "link": "https://economedia.ro/statul-are-restante-de-pana-la-5-miliarde-de-lei-catre-furnizorii-de-energie-companiile-platesc-anual-circa-170-de-milioane-de-lei-dobanzi-pentru-banii-neincasati.html",
-      "published": "16.12.2026 07:00",
-      "pillar": "Energie & Inputuri",
+      "title": "Vinul zilei: un Sauvignon Blanc din Noua Zeelandă, cu arome de fructul pasiunii, agrișe și citrice. Un alb sec din Marlborough, cu aciditate vie și final răcoritor, potrivit alături de stridii, creveți sau tapas",
+      "summary": "Southern Ocean Sauvignon Blanc 2026 este un vin alb sec din Marlborough, Noua Zeelandă, obținut din struguri selecționați din văile Awatere și Wairau.",
+      "link": "https://www.profit.ro/povesti-cu-profit/retail/vinul-zilei-sauvignon-blanc-zeelanda-arome-fructul-pasiunii-agrise-citrice-alb-sec-marlborough-aciditate-vie-final-racoritor-potrivit-alaturi-stridii-creveti-tapas-23061224?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "published": "17.12.2026 07:05",
+      "pillar": "Politici UE & Comerț",
       "pillars_all": [
-        "Energie & Inputuri"
+        "Politici UE & Comerț"
       ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 70
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 35
     },
     {
-      "source": "Economedia",
+      "source": "Profit.ro",
       "scope": "Național",
-      "title": "Comisia Europeană propune noi reguli pentru protejarea angajaților: limitează deciziile algoritmilor și garantează dreptul la deconectare",
-      "summary": "Comisia Europeană a propus, marţi, Actul legislativ privind locurile de muncă de calitate pentru a consolida drepturile lucrătorilor europeni şi pentru a oferi întreprinderilor o mai mare securitate juridică în...",
-      "link": "https://economedia.ro/comisia-europeana-propune-noi-reguli-pentru-protejarea-angajatilor-limiteaza-deciziile-algoritmilor-si-garanteaza-dreptul-la-deconectare.html",
-      "published": "16.12.2026 06:48",
+      "title": "PDF a rezolvat problema documentelor care arătau diferit pe fiecare calculator",
+      "summary": "Un document putea arăta perfect pe calculatorul autorului și complet diferit la destinatar. Lipsea un font, se schimba programul de editare sau imprimanta interpreta altfel pagina, textul se muta, imaginile nu ...",
+      "link": "https://www.profit.ro/povesti-cu-profit/it-c/pdf-a-rezolvat-problema-documentelor-care-aratau-diferit-pe-fiecare-calculator-23061271?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "published": "17.12.2026 07:00",
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 35
+    },
+    {
+      "source": "Profit.ro",
+      "scope": "Național",
+      "title": "VIDEO Google lansează prima soluție de securitate cibernetică bazată pe AI",
+      "summary": "Gigantul american Google a anunțat Titanium, primul instrument de securitate cibernetică al companiei bazat pe inteligență artificială.",
+      "link": "https://www.profit.ro/romania-conectata/video-google-lanseaza-prima-solutie-de-securitate-cibernetica-bazata-pe-ai-23061184?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "published": "17.12.2026 06:38",
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 35
+    },
+    {
+      "source": "Profit.ro",
+      "scope": "Național",
+      "title": "Nu dispare. Ștergerea de datorii ale companiilor din energie și industrie la fosta EximBank a statului român, prin darea în plată a activelor: Respinsă de Senat, revine prin proiect de OUG",
+      "summary": "După ce un proiect de lege care stabilea că creanțele bugetare rezultate din finanțările, garanțiile, contragaranțiile și asigurările acordate în numele și în contul statului de instituții de credit sau de alte...",
+      "link": "https://www.profit.ro/povesti-cu-profit/energie/nu-dispare-stergerea-de-datorii-ale-companiilor-din-energie-si-industrie-la-fosta-eximbank-a-statului-roman-prin-darea-in-plata-a-activelor-respinsa-de-senat-revine-prin-proiect-de-oug-23061203?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "published": "17.12.2026 06:17",
       "pillar": "Macro & Valutar (EUR/RON)",
       "pillars_all": [
         "Macro & Valutar (EUR/RON)",
-        "Politici UE & Comerț"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 35
-    },
-    {
-      "source": "Profit.ro",
-      "scope": "Național",
-      "title": "Contractul de dezvoltare programe software",
-      "summary": "Av. dr. Eugen Sârbu, Managind Partner, Sarbu Partners / Av. Eva-Cara Costache, Associate, Sarbu Partners.",
-      "link": "https://www.profit.ro/opinii-avocat-ro/contractul-de-dezvoltare-programe-software-23058744?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "published": "16.12.2026 08:12",
-      "pillar": "Geopolitică & Marea Neagră",
-      "pillars_all": [
-        "Geopolitică & Marea Neagră"
+        "Energie & Inputuri"
       ],
       "signal": "Presiune creștere preț ↑",
       "tone": "bullish",
       "severity": 70
     },
     {
-      "source": "Profit.ro",
-      "scope": "Național",
-      "title": "FOTO Apartamente noi în București, lângă stadion. Hercesa pregătește aproape 600 de apartamente noi la Stellaris Residencias și intră în ultima etapă de dezvoltare a Vivenda Residencias",
-      "summary": "Hercesa România pregătește extinderea Stellaris Residencias, ansamblul rezidențial pe care îl dezvoltă în apropierea stadionului Steaua din București, cu o nouă fază ce prevede construcția a 600 de apartamente.",
-      "link": "https://www.profit.ro/povesti-cu-profit/real-estate-constructii/foto-apartamente-noi-in-bucuresti-langa-stadion-hercesa-pregateste-aproape-600-de-apartamente-noi-la-stellaris-residencias-si-intra-in-ultima-etapa-de-dezvoltare-a-vivenda-residencias-23058631?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "published": "16.12.2026 08:04",
-      "pillar": "Politici UE & Comerț",
+      "source": "BBC Business",
+      "scope": "Internațional",
+      "title": "Interest rate vote on knife-edge ahead of decision",
+      "summary": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+      "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "published": "17.12.2026 00:07",
+      "pillar": "Macro & Valutar (EUR/RON)",
       "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 35
-    },
-    {
-      "source": "Profit.ro",
-      "scope": "Național",
-      "title": "Tranzacție în România. Omnia Capital anunță investiții de 180 milioane euro în România doar în 2027. Alive Energy, parte din grup, cumpără acum 5 centrale fotovoltaice",
-      "summary": "Grupul Omnia Capital B.V., fondat de antreprenorul italian Giacomo Billi, prevede investiții în valoare totală de 180 de milioane de euro în România în anul 2027, în cadrul planului industrial pentru perioada 2...",
-      "link": "https://www.profit.ro/povesti-cu-profit/energie/tranzactie-in-romania-omnia-capital-anunta-investitii-de-180-milioane-euro-in-romania-doar-in-2027-alive-energy-parte-din-grup-cumpara-acum-5-centrale-fotovoltaice-23058684?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "published": "16.12.2026 07:53",
-      "pillar": "Energie & Inputuri",
-      "pillars_all": [
-        "Energie & Inputuri",
         "Macro & Valutar (EUR/RON)"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 35
-    },
-    {
-      "source": "Profit.ro",
-      "scope": "Național",
-      "title": "Agentul de inteligență artificială Muse ajunge pe Windows",
-      "summary": "Cel mai popular produs de inteligență artificială dezvoltat de Meta, agentul Muse, este de acum disponibil și pe Windows, printr-o aplicație dedicată.",
-      "link": "https://www.profit.ro/romania-conectata/agentul-de-inteligenta-artificiala-muse-ajunge-pe-windows-23058403?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "published": "16.12.2026 07:41",
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 35
-    },
-    {
-      "source": "Profit.ro",
-      "scope": "Național",
-      "title": "Decizie a fraților Pavăl (Dedeman) pentru magazinele Carrefour în România",
-      "summary": "Aplicația Bringo, platforma de livrări preluată de familia Pavăl, proprietara Dedeman, odată cu magazinele Carrefour din România, devine, de la 1 ianuarie, serviciul de livrare dedicat exclusiv Carrefour, confo...",
-      "link": "https://www.profit.ro/povesti-cu-profit/retail/familia-paval-dedeman-anunta-o-schimbare-radicala-la-bringo-elimina-toate-magazinele-din-aplicatie-si-devine-serviciu-de-livrare-dedicat-exclusiv-carrefour-de-la-1-ianuarie-23058503?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "published": "16.12.2026 07:28",
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 35
-    },
-    {
-      "source": "BBC Business",
-      "scope": "Internațional",
-      "title": "Government to propose £150 fee on all households to fund BBC",
-      "summary": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
-      "link": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
-      "published": "16.12.2026 07:59",
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 35
-    },
-    {
-      "source": "BBC Business",
-      "scope": "Internațional",
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
-      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "published": "16.12.2026 05:55",
-      "pillar": "Geopolitică & Marea Neagră",
-      "pillars_all": [
-        "Geopolitică & Marea Neagră"
       ],
       "signal": "Presiune creștere preț ↑",
       "tone": "bullish",
-      "severity": 85
+      "severity": 70
     },
     {
       "source": "BBC Business",
       "scope": "Internațional",
-      "title": "Tesco plans grocery deliveries by drone",
-      "summary": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
-      "link": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
-      "published": "16.12.2026 07:44",
+      "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+      "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
+      "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+      "published": "17.12.2026 00:10",
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 35
+    },
+    {
+      "source": "BBC Business",
+      "scope": "Internațional",
+      "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+      "summary": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
+      "link": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+      "published": "16.12.2026 22:31",
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 35
+    },
+    {
+      "source": "BBC Business",
+      "scope": "Internațional",
+      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+      "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+      "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+      "published": "17.12.2026 06:22",
       "pillar": "Geopolitică & Marea Neagră",
       "pillars_all": [
         "Geopolitică & Marea Neagră",
-        "Logistică & Port Constanța"
+        "Politici UE & Comerț"
       ],
       "signal": "Presiune creștere preț ↑",
       "tone": "bullish",
@@ -619,150 +634,150 @@
     {
       "source": "BBC Business",
       "scope": "Internațional",
-      "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
-      "summary": "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
-      "link": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
-      "published": "16.12.2026 03:00",
+      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+      "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+      "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+      "published": "17.12.2026 03:28",
+      "pillar": "Geopolitică & Marea Neagră",
+      "pillars_all": [
+        "Geopolitică & Marea Neagră",
+        "Politici UE & Comerț"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 70
+    },
+    {
+      "source": "BBC World Geopolitics",
+      "scope": "Internațional",
+      "title": "Trump vetoes Epstein files bill minutes before deadline",
+      "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
+      "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+      "published": "17.12.2026 07:32",
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 35
+    },
+    {
+      "source": "BBC World Geopolitics",
+      "scope": "Internațional",
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "published": "17.12.2026 04:43",
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 35
+    },
+    {
+      "source": "BBC World Geopolitics",
+      "scope": "Internațional",
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+      "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "published": "16.12.2026 14:22",
+      "pillar": "Geopolitică & Marea Neagră",
+      "pillars_all": [
+        "Geopolitică & Marea Neagră"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 70
+    },
+    {
+      "source": "BBC World Geopolitics",
+      "scope": "Internațional",
+      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+      "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+      "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+      "published": "17.12.2026 00:59",
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 35
+    },
+    {
+      "source": "BBC World Geopolitics",
+      "scope": "Internațional",
+      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+      "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "published": "16.12.2026 21:50",
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 35
+    },
+    {
+      "source": "Al Jazeera Global",
+      "scope": "Internațional",
+      "title": "Death toll rises to 33 in India coal mine explosion",
+      "summary": "Families of trapped miners wait anxiously near the site as rescue efforts face significant challenges.",
+      "link": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion?traffic_source=rss",
+      "published": "17.12.2026 07:29",
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 70
+    },
+    {
+      "source": "Al Jazeera Global",
+      "scope": "Internațional",
+      "title": "Massive fire engulfs Texas petrochemical plant",
+      "summary": "Thick black smoke billowed over Channelview, Texas, after a fire broke out at a petrochemical plant.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/massive-fire-engulfs-texas-petrochemical-plant?traffic_source=rss",
+      "published": "17.12.2026 06:56",
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 35
+    },
+    {
+      "source": "Al Jazeera Global",
+      "scope": "Internațional",
+      "title": "Pre-schooler tempts fate with 100 kilogram pet python",
+      "summary": "A six-metre-long python named Abo has become an unlikely attraction in a village in Indonesia.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/pre-schooler-tempts-fate-with-100-kilogram-pet-python?traffic_source=rss",
+      "published": "17.12.2026 06:43",
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 35
+    },
+    {
+      "source": "Al Jazeera Global",
+      "scope": "Internațional",
+      "title": "Asian stock markets climb amid renewed faith in AI boom",
+      "summary": "Taiwan leads rally as Asian markets follow gains on Wall Street.",
+      "link": "https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom?traffic_source=rss",
+      "published": "17.12.2026 06:40",
       "pillar": "Logistică & Port Constanța",
       "pillars_all": [
         "Logistică & Port Constanța"
       ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 35
-    },
-    {
-      "source": "BBC Business",
-      "scope": "Internațional",
-      "title": "Will the Nvidia scandal help rival chip makers?",
-      "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
-      "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-      "published": "15.12.2026 00:03",
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 35
-    },
-    {
-      "source": "BBC World Geopolitics",
-      "scope": "Internațional",
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
-      "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "published": "16.12.2026 05:53",
-      "pillar": "Geopolitică & Marea Neagră",
-      "pillars_all": [
-        "Geopolitică & Marea Neagră",
-        "Climă & Recolte"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 70
-    },
-    {
-      "source": "BBC World Geopolitics",
-      "scope": "Internațional",
-      "title": "G20 exposes rifts between Trump and allies on Russia",
-      "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
-      "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-      "published": "16.12.2026 01:44",
-      "pillar": "Geopolitică & Marea Neagră",
-      "pillars_all": [
-        "Geopolitică & Marea Neagră"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 35
-    },
-    {
-      "source": "BBC World Geopolitics",
-      "scope": "Internațional",
-      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-      "published": "15.12.2026 21:32",
-      "pillar": "Geopolitică & Marea Neagră",
-      "pillars_all": [
-        "Geopolitică & Marea Neagră"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 70
-    },
-    {
-      "source": "BBC World Geopolitics",
-      "scope": "Internațional",
-      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-      "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
-      "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-      "published": "15.12.2026 18:02",
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 35
-    },
-    {
-      "source": "BBC World Geopolitics",
-      "scope": "Internațional",
-      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
-      "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
-      "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-      "published": "15.12.2026 17:02",
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 35
-    },
-    {
-      "source": "Al Jazeera Global",
-      "scope": "Internațional",
-      "title": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
-      "summary": "Argentina&#039;s Milei rejects AI regulation at G20, backs Trump&#039;s stance",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance?traffic_source=rss",
-      "published": "16.12.2026 08:17",
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 35
-    },
-    {
-      "source": "Al Jazeera Global",
-      "scope": "Internațional",
-      "title": "Genocide is Israel’s crime, not Netanyahu’s alone",
-      "summary": "By embracing Eisenkot’s government, world leaders are helping Israel whitewash the genocide in Gaza.",
-      "link": "https://www.aljazeera.com/opinions/2026/12/16/genocide-is-israels-crime-not-netanyahus-alone?traffic_source=rss",
-      "published": "16.12.2026 08:01",
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 35
-    },
-    {
-      "source": "Al Jazeera Global",
-      "scope": "Internațional",
-      "title": "Thousands gather in Thailand for Queen Mother Sirikit’s funeral",
-      "summary": "Sirikit&#039;s remains will be kept in the same final resting places as her husband - the Grand Palace and two royal temples.",
-      "link": "https://www.aljazeera.com/news/2026/12/16/thousands-gather-in-thailand-for-queen-mother-sirikits-cremation-rites?traffic_source=rss",
-      "published": "16.12.2026 07:54",
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
       "signal": "Presiune creștere preț ↑",
       "tone": "bullish",
       "severity": 70
@@ -770,25 +785,10 @@
     {
       "source": "Al Jazeera Global",
       "scope": "Internațional",
-      "title": "How Europe’s Palestine allies have moved to normalise ties with Israel",
-      "summary": "Israel’s diplomatic offensive could weaken European efforts to hold it accountable over Gaza.",
-      "link": "https://www.aljazeera.com/news/2026/12/16/how-europes-palestine-allies-have-moved-to-normalise-ties-with-israel?traffic_source=rss",
-      "published": "16.12.2026 07:52",
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 35
-    },
-    {
-      "source": "Al Jazeera Global",
-      "scope": "Internațional",
-      "title": "In India’s Assam, state-led demolitions leave Muslims homeless, vulnerable",
-      "summary": "Thousands of Bengali-origin Muslims have been displaced amid an intensified eviction drive in the past several months.",
-      "link": "https://www.aljazeera.com/news/2026/12/16/in-indias-assam-state-led-demolitions-leave-muslims-homeless-vulnerable?traffic_source=rss",
-      "published": "16.12.2026 07:52",
+      "title": "Tunisia is in revolt again, but this time it is different",
+      "summary": "Sixteen years after the revolution, Tunisians face the same injustices but no longer trust their political leaders.",
+      "link": "https://www.aljazeera.com/opinions/2026/12/17/tunisia-is-in-revolt-again-but-this-time-it-is-different?traffic_source=rss",
+      "published": "17.12.2026 06:25",
       "pillar": "Politici UE & Comerț",
       "pillars_all": [
         "Politici UE & Comerț"
