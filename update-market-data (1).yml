@@ -1,0 +1,36 @@
+name: Actualizare automată constantă (la 3 ore — BRM, BNR, Burse, Știri & Prognoze)
+
+on:
+  schedule:
+    # Rulează automat la fiecare 3 ore (de 8 ori/zi): 00:00, 03:00, 06:00, 09:00, 12:00, 15:00, 18:00, 21:00 UTC
+    - cron: "0 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-market-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descarcă repository-ul
+        uses: actions/checkout@v4
+
+      - name: Configurează Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Instalează pachetele necesare
+        run: pip install requests pandas numpy lxml
+
+      - name: Colectează cotații BRM, BNR, burse (istoric 1 an), știri extinse și prognoze pe culturi
+        run: python update_data.py
+
+      - name: Salvează automat market_data.json dacă există date noi
+        run: |
+          git config user.name "ERP-AGRICOL-Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add market_data.json
+          git diff --staged --quiet || git commit -m "Actualizare automată piață & prognoze $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git push
