@@ -1324,19 +1324,34 @@ function agroInferFarmerTip(n) {
 
 function agroGeocodeNewsItem(n, idx) {
     const txt = `${(n && n.title) || ""} ${(n && n.summary) || ""} ${(n && n.source) || ""}`.toLowerCase();
+    // Excludem știrile de retail/tech care nu țin de piața agricolă/cereale/inputuri
+    const noiseWords = ["tiktok", "auchan", "lidl", "kaufland", "carrefour", "mega image", "profi ", "penny ", "pukka", "magazin bio", "hypermarket", "supermarket", "franciz", "mall ", "smartphone", "netflix", "instagram", "facebook", "google amendeaz"];
+    if (noiseWords.some(w => txt.includes(w))) return null;
+
+    const agroSignals = [
+        "grâu", "grau", "wheat", "porumb", "corn", "maize", "orz", "barley", "rapiț", "rapit", "rapeseed", "canola",
+        "floarea-soarelui", "sunflower", "soia", "soy", "cereal", "grain", "agricol", "agricult", "ferm", "recolt",
+        "harvest", "secet", "drought", "inundaț", "flood", "ploi", "precipitaț", "irigaț", "îngrășăm", "ingrasam",
+        "fertiliz", "uree", "azot", "motorin", "diesel", "petrol", "brent", "gaze", "ttf", "matif", "euronext",
+        "cbot", "usda", "wasde", "brm", "fob", "constanța", "constanta", "port ", "navlu", "export", "import",
+        "subvenț", "apia", "madr", "pac ", "mercosur", "tarif", "vamal", "stoc", "siloz", "seminț", "erbicid",
+        "fungicid", "pesticid", "agrointel", "agro-tv", "ferma", "agrobiznes", "marea neagră", "black sea"
+    ];
+    if (!agroSignals.some(w => txt.includes(w))) return null;
+
     const rules = [
         { k: ["constanța", "constanta", "dobrogea", "marea neagră", "black sea"], region: "Port Constanța / Marea Neagră", lat: 44.17, lng: 28.65 },
-        { k: ["românia", "romania", "apia", "madr", "bnr", "bărăgan", "moldova", "iași", "brm"], region: "România (Național)", lat: 45.94, lng: 24.97 },
+        { k: ["românia", "romania", "apia", "madr", "bnr", "bărăgan", "moldova", "iași", "brm", "agrointel", "agrobiznes"], region: "România (Național)", lat: 45.94, lng: 24.97 },
         { k: ["ucraina", "ukraine", "odesa", "odessa"], region: "Ucraina", lat: 48.38, lng: 31.16 },
-        { k: ["rusia", "russia", "moscow"], region: "Rusia (Marea Neagră)", lat: 45.40, lng: 39.20 },
+        { k: ["rusia", "russia", "moscow", "novorossiysk"], region: "Rusia (Marea Neagră)", lat: 45.40, lng: 39.20 },
         { k: ["franța", "franta", "france", "paris", "matif", "euronext"], region: "Franța (MATIF Paris)", lat: 48.86, lng: 2.35 },
-        { k: ["bruxelles", "comisia europeană", "ue", "european", "mercosur", "pac"], region: "Bruxelles, UE", lat: 50.85, lng: 4.35 },
-        { k: ["sua", "usda", "cbot", "chicago", "america", "mississippi"], region: "SUA (CBOT / USDA)", lat: 41.88, lng: -87.63 },
+        { k: ["bruxelles", "comisia europeană", "mercosur", "pac ", "uniunea europeană", "ue "], region: "Bruxelles, UE", lat: 50.85, lng: 4.35 },
+        { k: ["sua", "usda", "cbot", "chicago", "america", "mississippi", "wasde"], region: "SUA (CBOT / USDA)", lat: 41.88, lng: -87.63 },
         { k: ["brazil", "brazilia", "mato grosso"], region: "Brazilia", lat: -13.20, lng: -55.80 },
         { k: ["argentin", "pampas"], region: "Argentina", lat: -34.60, lng: -60.50 },
         { k: ["australia"], region: "Australia", lat: -31.95, lng: 115.86 },
         { k: ["china", "beijing"], region: "China", lat: 39.90, lng: 116.40 },
-        { k: ["gaze", "ttf", "olanda", "petrol", "brent", "opec"], region: "Hub Energetic (TTF / Brent)", lat: 52.37, lng: 4.89 }
+        { k: ["gaze", "ttf", "olanda", "petrol", "brent", "opec", "ormuz"], region: "Hub Energetic (TTF / Brent)", lat: 52.37, lng: 4.89 }
     ];
     for (const r of rules) {
         if (r.k.some(w => txt.includes(w))) {
@@ -1345,15 +1360,13 @@ function agroGeocodeNewsItem(n, idx) {
             const imp = n.tone === "bullish" ? "UP" : (n.tone === "bearish" ? "DOWN" : "VOLATILE");
             const impLbl = imp === "UP" ? "↑ Creștere" : (imp === "DOWN" ? "↓ Scădere" : "⚡ Volatil");
             const crops = (n.crops || []).map(c => POLY_CROP_LABELS[c]).filter(Boolean);
-            const jitterLat = ((idx % 5) - 2) * 0.32;
-            const jitterLng = (((idx * 3) % 5) - 2) * 0.38;
             return {
                 id: 1000 + idx,
                 isLiveNews: !0,
                 title: n.title,
                 region: r.region,
-                lat: r.lat + jitterLat,
-                lng: r.lng + jitterLng,
+                lat: r.lat,
+                lng: r.lng,
                 category: cat,
                 crops: crops.length ? crops : ["Grâu", "Porumb"],
                 impact: imp,
@@ -1431,12 +1444,13 @@ function polyGlobalMapAgrometeoTab({ focusEventId, onClearFocus }) {
     const [catF, setCatF] = x.useState("ALL");
     const [cropF, setCropF] = x.useState("ALL");
     const [showLivePins, setShowLivePins] = x.useState(!0);
+    const [mapStyle, setMapStyle] = x.useState("topo"); // "topo" | "osm" | "sat"
     const [selectedEvId, setSelectedEvId] = x.useState(null);
     const [leafletReady, setLeafletReady] = x.useState(() => typeof window !== "undefined" && !!window.L);
 
     const mapDivRef = x.useRef(null);
     const mapObjRef = x.useRef(null);
-    const tileLayerRef = x.useRef(null);
+    const tileLayersRef = x.useRef([]);
     const markersRef = x.useRef({});
 
     const liveGeoEvents = x.useMemo(() => {
@@ -1445,16 +1459,46 @@ function polyGlobalMapAgrometeoTab({ focusEventId, onClearFocus }) {
             const g = agroGeocodeNewsItem(n, i);
             if (g) list.push(g);
         });
-        return list.slice(0, 18);
+        return list.slice(0, 12);
     }, [liveMkt.news]);
 
-    const allEvents = x.useMemo(() => showLivePins ? [...liveGeoEvents, ...AGROCRISIS_EVENTS] : AGROCRISIS_EVENTS, [showLivePins, liveGeoEvents]);
+    const allEvents = x.useMemo(() => {
+        const raw = showLivePins ? [...liveGeoEvents, ...AGROCRISIS_EVENTS] : [...AGROCRISIS_EVENTS];
+        // Răsfirare inteligentă anti-suprapunere pentru pin-uri foarte apropiate (ex: România / Marea Neagră)
+        const placed = [];
+        return raw.map(ev => {
+            let lat = ev.lat;
+            let lng = ev.lng;
+            let bump = 0;
+            while (placed.some(p => Math.abs(p.lat - lat) < 1.15 && Math.abs(p.lng - lng) < 1.45) && bump < 14) {
+                bump += 1;
+                const ang = bump * 1.15;
+                const rad = 0.85 + Math.floor(bump / 5) * 0.7;
+                lat = ev.lat + Math.sin(ang) * rad;
+                lng = ev.lng + Math.cos(ang) * rad * 1.25;
+            }
+            placed.push({ lat, lng });
+            return { ...ev, plotLat: lat, plotLng: lng };
+        });
+    }, [showLivePins, liveGeoEvents]);
 
     const filtered = x.useMemo(() => allEvents.filter(ev => {
         const okCat = catF === "ALL" || ev.category === catF;
         const okCrop = cropF === "ALL" || (ev.crops || []).includes(cropF);
         return okCat && okCrop;
     }), [allEvents, catF, cropF]);
+
+    const REGION_VIEWS = [
+        { id: "global", l: "🌐 Global", center: [30, 16], zoom: 2 },
+        { id: "eu",     l: "🇪🇺 Europa & Marea Neagră", center: [47.2, 20.5], zoom: 4 },
+        { id: "ro",     l: "🇷🇴 România & Constanța", center: [45.5, 26.2], zoom: 6 },
+        { id: "am",     l: "🌎 Americi (CBOT / Brazilia)", center: [8, -72], zoom: 3 },
+        { id: "ap",     l: "🌏 Asia & Australia", center: [6, 114], zoom: 3 }
+    ];
+
+    const jumpRegion = rv => {
+        if (mapObjRef.current) mapObjRef.current.flyTo(rv.center, rv.zoom, { duration: 0.75 });
+    };
 
     x.useEffect(() => {
         if (typeof window === "undefined") return;
@@ -1471,7 +1515,15 @@ function polyGlobalMapAgrometeoTab({ focusEventId, onClearFocus }) {
             setLeafletReady(!0);
             if (mapObjRef.current) return;
             const L = window.L;
-            const m = L.map(mapDivRef.current, { center: [36, 18], zoom: 2, minZoom: 2, worldCopyJump: !0 });
+            const m = L.map(mapDivRef.current, {
+                center: [34, 18],
+                zoom: 2,
+                minZoom: 2,
+                maxZoom: 16,
+                worldCopyJump: !0,
+                maxBounds: [[-78, -200], [82, 200]],
+                maxBoundsViscosity: 0.65
+            });
             mapObjRef.current = m;
             setTimeout(() => { try { m.invalidateSize(); } catch {} }, 220);
         };
@@ -1483,25 +1535,45 @@ function polyGlobalMapAgrometeoTab({ focusEventId, onClearFocus }) {
                 try { mapObjRef.current.remove(); } catch {}
                 mapObjRef.current = null;
             }
-            tileLayerRef.current = null;
+            tileLayersRef.current = [];
             markersRef.current = {};
         };
     }, []);
 
+    // Hărți 100% gratuite, FĂRĂ API KEY: Esri World Topo, OpenStreetMap, Esri Satellite + Etichete
     x.useEffect(() => {
         const m = mapObjRef.current;
         if (!m || !window.L) return;
-        if (tileLayerRef.current) { try { m.removeLayer(tileLayerRef.current); } catch {} }
-        const url = darkMode
-            ? "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png"
-            : "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png";
-        tileLayerRef.current = window.L.tileLayer(url, {
-            attribution: "&copy; OpenStreetMap &copy; CARTO",
-            subdomains: "abcd",
-            maxZoom: 18
-        }).addTo(m);
-        setTimeout(() => { try { m.invalidateSize(); } catch {} }, 120);
-    }, [darkMode, leafletReady]);
+        const L = window.L;
+        tileLayersRef.current.forEach(tl => { try { m.removeLayer(tl); } catch {} });
+        tileLayersRef.current = [];
+
+        if (mapStyle === "sat") {
+            const sat = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", {
+                attribution: "Tiles &copy; Esri — World Imagery",
+                maxZoom: 17
+            }).addTo(m);
+            const lbl = L.tileLayer("https://services.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}", {
+                attribution: "&copy; Esri",
+                maxZoom: 17,
+                opacity: 0.92
+            }).addTo(m);
+            tileLayersRef.current = [sat, lbl];
+        } else if (mapStyle === "osm") {
+            const osm = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+                attribution: "&copy; OpenStreetMap contributors",
+                maxZoom: 18
+            }).addTo(m);
+            tileLayersRef.current = [osm];
+        } else {
+            const topo = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}", {
+                attribution: "Tiles &copy; Esri — World Topographic Map",
+                maxZoom: 17
+            }).addTo(m);
+            tileLayersRef.current = [topo];
+        }
+        setTimeout(() => { try { m.invalidateSize(); } catch {} }, 140);
+    }, [mapStyle, leafletReady]);
 
     x.useEffect(() => {
         const m = mapObjRef.current;
@@ -1526,7 +1598,7 @@ function polyGlobalMapAgrometeoTab({ focusEventId, onClearFocus }) {
             const liveTag = ev.isLiveNews ? `<span style="display:inline-block;padding:1px 6px;border-radius:999px;background:#24492e;color:#f5d57a;font-size:9.5px;font-weight:800;margin-right:4px;">LIVE RSS</span>` : "";
             const linkHtml = ev.url ? `<a href="${esc(ev.url)}" target="_blank" rel="noopener noreferrer" style="font-weight:700;color:#24492e;text-decoration:underline;">Citește sursa ↗</a>` : "";
             const popupHtml = `
-                <div style="font-family:inherit;min-width:230px;max-width:295px;color:#1d2b20;">
+                <div style="font-family:inherit;min-width:240px;max-width:305px;color:#1d2b20;">
                     <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:5px;">
                         <span style="font-size:11px;font-weight:800;color:${cat.color};">${liveTag}${cat.icon} ${esc(ev.region)}</span>
                         <span style="font-size:10.5px;font-weight:800;padding:2px 7px;border-radius:6px;background:${badgeBg};white-space:nowrap;">${esc(ev.impactLabel)}</span>
@@ -1543,7 +1615,10 @@ function polyGlobalMapAgrometeoTab({ focusEventId, onClearFocus }) {
                     </div>
                 </div>
             `;
-            const mk = L.marker([ev.lat, ev.lng], { icon }).addTo(m).bindPopup(popupHtml);
+            const mk = L.marker([ev.plotLat, ev.plotLng], { icon })
+                .addTo(m)
+                .bindTooltip(`${cat.icon} ${ev.region}: ${ev.title.slice(0, 62)}${ev.title.length > 62 ? "…" : ""}`, { direction: "top", offset: [0, -16], opacity: 0.94 })
+                .bindPopup(popupHtml);
             mk.on("click", () => setSelectedEvId(ev.id));
             markersRef.current[ev.id] = mk;
         });
@@ -1555,8 +1630,8 @@ function polyGlobalMapAgrometeoTab({ focusEventId, onClearFocus }) {
         const m = mapObjRef.current;
         const mk = markersRef.current[ev.id];
         if (m && mk) {
-            m.flyTo([ev.lat, ev.lng], 5, { duration: 0.9 });
-            setTimeout(() => { try { mk.openPopup(); } catch {} }, 350);
+            m.flyTo([ev.plotLat, ev.plotLng], 6, { duration: 0.85 });
+            setTimeout(() => { try { mk.openPopup(); } catch {} }, 380);
         }
     }, []);
 
@@ -1579,7 +1654,7 @@ function polyGlobalMapAgrometeoTab({ focusEventId, onClearFocus }) {
         setCatF("ALL");
         setCropF("ALL");
         setSelectedEvId(null);
-        if (mapObjRef.current) mapObjRef.current.setView([36, 18], 2);
+        if (mapObjRef.current) mapObjRef.current.flyTo([34, 18], 2, { duration: 0.6 });
     };
 
     const impactTone = imp => imp === "UP" ? "good" : (imp === "DOWN" ? "bad" : "warn");
@@ -1589,7 +1664,7 @@ function polyGlobalMapAgrometeoTab({ focusEventId, onClearFocus }) {
         children: [
             b.jsx(ft, {
                 title: `🌍 Radar Global Agribusiness & Agrometeo (${filtered.length} evenimente active)`,
-                subtitle: "Combină monitorul global de evenimente agricole cu știrile geolocalizate live din fluxul RSS (click pe pin sau listă pentru impact & sfat fermier)",
+                subtitle: "Hartă interactivă HD (Relief / OSM / Satelit) cu evenimente agricole globale și știri agro-economice geolocalizate live",
                 right: b.jsxs("div", {
                     className: "flex flex-wrap items-center gap-2",
                     children: [
@@ -1605,19 +1680,20 @@ function polyGlobalMapAgrometeoTab({ focusEventId, onClearFocus }) {
                             type: "button",
                             onClick: () => setShowLivePins(p => !p),
                             className: Oe("h-9 rounded-lg border px-3 text-xs font-bold transition-colors", showLivePins ? "border-forest bg-forest text-cream" : "border-line bg-paper text-ink"),
-                            children: showLivePins ? `● Live RSS inclus (${liveGeoEvents.length})` : "○ Doar radar global"
+                            children: showLivePins ? `● Live Agro RSS (${liveGeoEvents.length})` : "○ Doar radar global"
                         }),
                         b.jsx("button", {
                             type: "button", onClick: resetFilters,
                             className: "h-9 rounded-lg border border-line bg-paper px-3 text-xs font-semibold text-ink hover:bg-cream",
-                            children: "Resetează"
+                            children: "↺ Resetează"
                         })
                     ]
                 }),
                 className: "xl:col-span-12",
                 children: b.jsxs("div", {
-                    className: "space-y-3.5",
+                    className: "space-y-3",
                     children: [
+                        /* Rând 1: Categorii */
                         b.jsxs("div", {
                             className: "flex flex-wrap gap-1.5",
                             children: [
@@ -1634,16 +1710,58 @@ function polyGlobalMapAgrometeoTab({ focusEventId, onClearFocus }) {
                                 }, k))
                             ]
                         }),
+
+                        /* Rând 2: Zoom rapid pe regiuni + Selector strat hartă (Relief / OSM / Satelit) */
+                        b.jsxs("div", {
+                            className: "ac-map-toolbar",
+                            children: [
+                                b.jsxs("div", {
+                                    className: "flex flex-wrap items-center gap-1.5",
+                                    children: [
+                                        b.jsx("span", { className: "text-[0.7rem] font-bold uppercase tracking-[0.06em] text-mute mr-1", children: "Focalizare:" }),
+                                        REGION_VIEWS.map(rv => b.jsx("button", {
+                                            type: "button",
+                                            onClick: () => jumpRegion(rv),
+                                            className: "ac-region-btn",
+                                            children: rv.l
+                                        }, rv.id))
+                                    ]
+                                }),
+                                b.jsxs("div", {
+                                    className: "ac-layer-switch",
+                                    children: [
+                                        { id: "topo", l: "🗺️ Relief & Granițe" },
+                                        { id: "osm",  l: "🌍 Harta OSM" },
+                                        { id: "sat",  l: "🛰️ Satelit HD" }
+                                    ].map(st => b.jsx("button", {
+                                        type: "button",
+                                        onClick: () => setMapStyle(st.id),
+                                        className: Oe("ac-layer-btn", mapStyle === st.id && "ac-layer-btn-active"),
+                                        children: st.l
+                                    }, st.id))
+                                })
+                            ]
+                        }),
+
+                        /* Harta + Sidebar sincronizat */
                         b.jsxs("div", {
                             className: "ac-map-layout",
                             children: [
                                 b.jsxs("div", {
-                                    className: "ac-map-frame",
+                                    className: Oe("ac-map-frame", darkMode && mapStyle !== "sat" && "ac-map-dark-tiles"),
                                     children: [
                                         b.jsx("div", { ref: mapDivRef, className: "ac-leaflet-canvas", style: { display: leafletReady ? "block" : "none" } }),
                                         !leafletReady && b.jsx("div", {
                                             className: "flex h-full flex-col items-center justify-center p-6 text-center text-sm text-mute",
-                                            children: "Se încarcă harta interactivă Leaflet... (necesită internet pentru hărțile OpenStreetMap; lista din dreapta funcționează și offline)."
+                                            children: "Se încarcă harta interactivă Leaflet... (necesită conexiune la internet; lista din dreapta funcționează și offline)."
+                                        }),
+                                        b.jsxs("div", {
+                                            className: "ac-map-legend",
+                                            children: [
+                                                b.jsxs("span", { className: "inline-flex items-center gap-1", children: [b.jsx("span", { className: "ac-leg-dot ac-leg-live" }), "Știre Agro Live RSS"] }),
+                                                b.jsxs("span", { className: "inline-flex items-center gap-1", children: [b.jsx("span", { className: "ac-leg-dot ac-leg-std" }), "Monitor Global"] }),
+                                                b.jsx("span", { className: "text-mute", children: "· Hover pentru titlu · Click pentru detalii & sfat fermier" })
+                                            ]
                                         })
                                     ]
                                 }),
@@ -4691,14 +4809,124 @@ table td {
     grid-template-columns: minmax(0, 1.85fr) minmax(300px, 1fr);
   }
 }
+.ac-map-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.45rem 0.65rem;
+  border-radius: 0.75rem;
+  border: 1px solid #dfd7c2;
+  background: #faf7f0;
+}
+.ac-region-btn {
+  padding: 0.3rem 0.62rem;
+  border-radius: 0.55rem;
+  border: 1px solid #d5ccb3;
+  background: #ffffff;
+  color: #1d2b20;
+  font-size: 0.72rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+.ac-region-btn:hover {
+  background: #eef6ea;
+  border-color: #24492e;
+  color: #24492e;
+}
+.ac-layer-switch {
+  display: inline-flex;
+  gap: 0.25rem;
+  padding: 0.2rem;
+  border-radius: 0.65rem;
+  background: #ebe4d1;
+  border: 1px solid #d5ccb3;
+}
+.ac-layer-btn {
+  padding: 0.28rem 0.65rem;
+  border-radius: 0.48rem;
+  border: 0;
+  background: transparent;
+  color: #364536;
+  font-size: 0.72rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+.ac-layer-btn:hover {
+  background: rgba(255, 255, 255, 0.7);
+}
+.ac-layer-btn-active {
+  background: #24492e !important;
+  color: #efe9d8 !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
 .ac-map-frame {
-  height: 470px;
+  height: 520px;
   border-radius: 0.9rem;
   overflow: hidden;
-  border: 1px solid #cfc5aa;
-  background: #eae4d3;
+  border: 1.5px solid #c9bfa3;
+  background: #cfe3ef;
   position: relative;
   z-index: 1;
+}
+.ac-map-dark-tiles .leaflet-tile-pane {
+  filter: invert(92%) hue-rotate(180deg) brightness(92%) contrast(90%);
+}
+.ac-map-legend {
+  position: absolute;
+  left: 0.65rem;
+  bottom: 0.65rem;
+  z-index: 500;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.32rem 0.68rem;
+  border-radius: 0.6rem;
+  background: rgba(255, 253, 247, 0.92);
+  backdrop-filter: blur(4px);
+  border: 1px solid #d5ccb3;
+  font-size: 0.69rem;
+  font-weight: 700;
+  color: #1d2b20;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  pointer-events: none;
+}
+.ac-leg-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 9999px;
+}
+.ac-leg-live {
+  background: #24492e;
+  border: 2px solid #f3c44e;
+}
+.ac-leg-std {
+  background: #d4900a;
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 0 1px rgba(0,0,0,0.2);
+}
+html.dark-mode .ac-map-toolbar {
+  background: #14201a !important;
+  border-color: #2a3e32 !important;
+}
+html.dark-mode .ac-region-btn,
+html.dark-mode .ac-layer-switch {
+  background: #18251e !important;
+  border-color: #2b3f33 !important;
+  color: #eef4ef !important;
+}
+html.dark-mode .ac-layer-btn {
+  color: #cbd8ce;
+}
+html.dark-mode .ac-map-legend {
+  background: rgba(19, 30, 24, 0.92);
+  border-color: #2b3f33;
+  color: #eef4ef;
 }
 .ac-leaflet-canvas {
   width: 100%;
@@ -4744,7 +4972,7 @@ table td {
 .ac-map-sidebar {
   display: flex;
   flex-direction: column;
-  height: 470px;
+  height: 520px;
   border-radius: 0.9rem;
   border: 1px solid #cfc5aa;
   background: #f5f1e5;
