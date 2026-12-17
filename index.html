@@ -2374,9 +2374,10 @@ function polyHistoryForecastTab({ onOpenNews }) {
     const vAvg = mainVals.length ? mainVals.reduce((a, c) => a + c, 0) / mainVals.length : 0;
     const vChgPct = vFirst > 0 ? ((vLast - vFirst) / vFirst) * 100 : 0;
     const secLast = ad.secK && slicedHist.length ? Number(slicedHist[slicedHist.length - 1][ad.secK]) : null;
-    const fmtH = v => ad.isPrice ? `${m(v, cur === "eur" ? 1 : 0)} ${unit}/t` : `${F(v, ad.digits || 2)} ${ad.unitLbl || ""}`;
+    const fmtValOnly = v => ad.isPrice ? m(v, cur === "eur" ? 1 : 0) : F(v, ad.digits || 2);
+    const fmtUnitOnly = ad.isPrice ? `${unit}/t` : (ad.unitLbl || "");
+    const fmtH = v => `${fmtValOnly(v)} ${fmtUnitOnly}`;
 
-    // Serie traiectorie prognoză pentru cultura selectată (Ultimele 12 puncte istorice + Astăzi + 30z + 90z + 6L)
     const fcTraj = (() => {
         if (!selFc || !selFc.horizons) return [];
         const hMap = { grau: "est_wheat", porumb: "est_corn", orz: "est_barley", floare: "est_sunflower", rapita: "est_rapeseed" };
@@ -2386,12 +2387,13 @@ function polyHistoryForecastTab({ onOpenNews }) {
         recent.forEach((pt, idx) => {
             const val = hk && pt[hk] != null ? Number(pt[hk]) : selFc.spot_est * (1 + (idx - recent.length + 1) * 0.002);
             const vDisp = Math.round(cv(val) * 10) / 10;
+            const isNow = idx === recent.length - 1;
             pts.push({
-                label: idx === recent.length - 1 ? "Azi" : pt.label,
+                label: isNow ? "Azi" : pt.label,
                 "Istoric": vDisp,
-                "Optimist (Bull)": idx === recent.length - 1 ? vDisp : null,
-                "Anticipat (Știri)": idx === recent.length - 1 ? vDisp : null,
-                "Pesimist (Bear)": idx === recent.length - 1 ? vDisp : null
+                "Optimist (Bull)": isNow ? vDisp : null,
+                "Anticipat (Știri)": isNow ? vDisp : null,
+                "Pesimist (Bear)": isNow ? vDisp : null
             });
         });
         [
@@ -2473,12 +2475,12 @@ function polyHistoryForecastTab({ onOpenNews }) {
                             }, a.id))
                         }),
                         b.jsxs("div", {
-                            className: "grid grid-cols-2 gap-2.5 sm:grid-cols-4",
+                            className: "fc-hist-kpi-grid",
                             children: [
-                                b.jsx(Jo, { label: "Cotație curentă", value: fmtH(vLast), sub: slicedHist.length ? `La data ${slicedHist[slicedHist.length - 1].date}` : "" }),
-                                b.jsx(Jo, { label: `Variație (${histRange === "30d" ? "30z" : (histRange === "90d" ? "90z" : "6+ luni")})`, value: `${vChgPct >= 0 ? "+" : ""}${F(vChgPct, 2)}%`, sub: `De la ${fmtH(vFirst)}`, tone: vChgPct >= 0 ? "good" : "bad" }),
-                                b.jsx(Jo, { label: "Interval Minim – Maxim", value: ad.isPrice ? `${m(vMin, 0)} – ${m(vMax, 0)}` : `${F(vMin, ad.digits || 1)} – ${F(vMax, ad.digits || 1)}`, unit: ad.isPrice ? `${unit}/t` : ad.unitLbl, sub: `Amplitudine: ${F(vMin > 0 ? ((vMax - vMin) / vMin) * 100 : 0, 1)}%` }),
-                                b.jsx(Jo, { label: secLast != null ? "Medie & Ecart FOB/Intern" : "Media perioadei", value: fmtH(vAvg), sub: secLast != null ? `Diferență curentă: ${vLast - secLast >= 0 ? "+" : ""}${m(vLast - secLast, 0)} ${unit}/t` : `${slicedHist.length} puncte analizate`, tone: "accent" })
+                                b.jsx(Jo, { label: "Cotație curentă", value: fmtValOnly(vLast), unit: fmtUnitOnly, sub: slicedHist.length ? `La data ${slicedHist[slicedHist.length - 1].date}` : "" }),
+                                b.jsx(Jo, { label: `Variație (${histRange === "30d" ? "30z" : (histRange === "90d" ? "90z" : "6+ luni")})`, value: `${vChgPct >= 0 ? "+" : ""}${F(vChgPct, 2)}`, unit: "%", sub: `De la ${fmtH(vFirst)}`, tone: vChgPct >= 0 ? "good" : "bad" }),
+                                b.jsx(Jo, { label: "Interval Minim – Maxim", value: ad.isPrice ? `${m(vMin, 0)} – ${m(vMax, 0)}` : `${F(vMin, ad.digits || 1)} – ${F(vMax, ad.digits || 1)}`, unit: fmtUnitOnly, sub: `Amplitudine: ${F(vMin > 0 ? ((vMax - vMin) / vMin) * 100 : 0, 1)}%` }),
+                                b.jsx(Jo, { label: secLast != null ? "Medie & Ecart FOB/Intern" : "Media perioadei", value: fmtValOnly(vAvg), unit: fmtUnitOnly, sub: secLast != null ? `Diferență curentă: ${vLast - secLast >= 0 ? "+" : ""}${m(vLast - secLast, 0)} ${unit}/t` : `${slicedHist.length} puncte analizate`, tone: "accent" })
                             ]
                         }),
                         b.jsx("div", {
@@ -2492,7 +2494,7 @@ function polyHistoryForecastTab({ onOpenNews }) {
                                         b.jsx(jr, { stroke: Ur }),
                                         b.jsx(lr, { dataKey: "label", tick: yt, axisLine: !1, tickLine: !1, minTickGap: 24 }),
                                         b.jsx(or, { tick: yt, tickFormatter: v => F(v, ad.digits === 4 ? 2 : 0), width: 58, axisLine: !1, tickLine: !1, domain: ["auto", "auto"] }),
-                                        b.jsx(ir, { content: b.jsx(Br, { unit: ad.isPrice ? `${unit}/t` : (ad.unitLbl || ""), digits: ad.digits || (cur === "eur" ? 1 : 0) }) }),
+                                        b.jsx(ir, { content: b.jsx(Br, { unit: fmtUnitOnly, digits: ad.digits || (cur === "eur" ? 1 : 0) }) }),
                                         b.jsx(Ha, { verticalAlign: "top", height: 34, iconSize: 10, wrapperStyle: { fontSize: 11.5 } }),
                                         ad.lines.map(ln => b.jsx(hu, {
                                             dataKey: ln.name, stroke: ln.col, strokeWidth: ln.w,
@@ -2526,11 +2528,11 @@ function polyHistoryForecastTab({ onOpenNews }) {
                 }),
                 className: "xl:col-span-12",
                 children: b.jsxs("div", {
-                    className: "space-y-4",
+                    className: "fc-wrap",
                     children: [
-                        /* Bandă acțiune: aplică scenariul prognozat în tot ERP-ul */
+                        /* Bandă acțiune ERP */
                         b.jsxs("div", {
-                            className: "sim-panel flex flex-wrap items-center justify-between gap-3",
+                            className: "sim-panel fc-action-bar",
                             children: [
                                 b.jsxs("div", {
                                     className: "min-w-0",
@@ -2540,24 +2542,24 @@ function polyHistoryForecastTab({ onOpenNews }) {
                                     ]
                                 }),
                                 b.jsxs("div", {
-                                    className: "flex flex-wrap gap-2",
+                                    className: "fc-action-btns",
                                     children: [
                                         b.jsx("button", {
                                             type: "button",
                                             onClick: () => applyForecastToErp("bear", fcHorizon),
-                                            className: "h-9 rounded-lg border border-[#dfa08b] bg-[#fae5de] px-3 text-xs font-bold text-[#8a2f1a] hover:opacity-90",
+                                            className: "fc-btn fc-btn-bear",
                                             children: "📉 Aplică Pesimist în ERP"
                                         }),
                                         b.jsx("button", {
                                             type: "button",
                                             onClick: () => applyForecastToErp("base", fcHorizon),
-                                            className: "h-9 rounded-lg bg-forest px-3.5 text-xs font-bold text-cream hover:opacity-90",
+                                            className: "fc-btn fc-btn-base",
                                             children: "🎯 Aplică Anticipat (Știri) în ERP"
                                         }),
                                         b.jsx("button", {
                                             type: "button",
                                             onClick: () => applyForecastToErp("bull", fcHorizon),
-                                            className: "h-9 rounded-lg border border-[#c4dcb2] bg-[#e3efd9] px-3 text-xs font-bold text-forest hover:opacity-90",
+                                            className: "fc-btn fc-btn-bull",
                                             children: "📈 Aplică Optimist în ERP"
                                         })
                                     ]
@@ -2565,92 +2567,137 @@ function polyHistoryForecastTab({ onOpenNews }) {
                             ]
                         }),
 
-                        /* Selector cultură + Grafic Traiectorie + Știri Driver */
+                        /* Selector 8 culturi pe toată lățimea */
+                        b.jsx("div", {
+                            className: "fc-crop-grid",
+                            children: allCropFc.map(c => {
+                                const h = c.horizons && c.horizons[fcHorizon];
+                                const active = fcCrop === c.id;
+                                const trendMark = c.sentiment.includes("Bullish") ? "↑" : (c.sentiment.includes("Bearish") ? "↓" : "→");
+                                return b.jsxs("button", {
+                                    type: "button",
+                                    onClick: () => setFcCrop(c.id),
+                                    className: Oe("fc-crop-btn", active && "fc-crop-btn-active"),
+                                    children: [
+                                        b.jsxs("span", {
+                                            className: "fc-crop-top",
+                                            children: [b.jsx(X0, { id: c.id, className: "h-4 w-4" }), b.jsx("span", { className: "fc-crop-name", children: c.name })]
+                                        }),
+                                        h && b.jsxs("span", {
+                                            className: "fc-crop-meta",
+                                            children: [m(h.base_price, cur === "eur" ? 1 : 0), " ", unit, "/t · ", trendMark]
+                                        })
+                                    ]
+                                }, c.id);
+                            })
+                        }),
+
+                        /* 3 carduri KPI scenariu pe toată lățimea */
                         selFc && selHz && b.jsxs("div", {
-                            className: "grid gap-4 lg:grid-cols-12",
+                            className: "fc-kpi-grid",
+                            children: [
+                                b.jsx(Jo, { label: `Pesimist (${hzLabel})`, value: m(selHz.bear_price, cur === "eur" ? 1 : 0), unit: `${unit}/t`, sub: `${selHz.bear_pct >= 0 ? "+" : ""}${F(selHz.bear_pct, 1)}% față de spot (${mu(selFc.spot_est, 0)}/t)`, tone: "bad" }),
+                                b.jsx(Jo, { label: `Anticipat știri (${hzLabel})`, value: m(selHz.base_price, cur === "eur" ? 1 : 0), unit: `${unit}/t`, sub: `${selHz.base_pct >= 0 ? "+" : ""}${F(selHz.base_pct, 1)}% · ${selFc.sentiment}`, tone: "accent" }),
+                                b.jsx(Jo, { label: `Optimist (${hzLabel})`, value: m(selHz.bull_price, cur === "eur" ? 1 : 0), unit: `${unit}/t`, sub: `${selHz.bull_pct >= 0 ? "+" : ""}${F(selHz.bull_pct, 1)}% (scenariu risc ofertă / cerere)`, tone: "good" })
+                            ]
+                        }),
+
+                        /* Split aerisit 7 / 5 (grafic traiectorie + știri explicative) */
+                        selFc && selHz && b.jsxs("div", {
+                            className: "fc-main-split",
                             children: [
                                 b.jsxs("div", {
-                                    className: "space-y-3 lg:col-span-7",
+                                    className: "fc-chart-card",
                                     children: [
-                                        b.jsx("div", {
-                                            className: "flex flex-wrap gap-1.5",
-                                            children: allCropFc.map(c => b.jsxs("button", {
-                                                type: "button",
-                                                onClick: () => setFcCrop(c.id),
-                                                className: Oe("flex items-center gap-1 rounded-lg border px-2.5 py-1.5 text-xs font-bold transition-colors", fcCrop === c.id ? "border-forest bg-forest text-cream" : "border-line bg-paper text-ink hover:bg-white"),
-                                                children: [b.jsx(X0, { id: c.id, className: "h-3.5 w-3.5" }), c.name]
-                                            }, c.id))
-                                        }),
                                         b.jsxs("div", {
-                                            className: "grid grid-cols-3 gap-2.5",
+                                            className: "fc-card-head",
                                             children: [
-                                                b.jsx(Jo, { label: `Pesimist (${hzLabel})`, value: m(selHz.bear_price, cur === "eur" ? 1 : 0), unit: `${unit}/t`, sub: `${selHz.bear_pct >= 0 ? "+" : ""}${F(selHz.bear_pct, 1)}% față de spot`, tone: "bad" }),
-                                                b.jsx(Jo, { label: `Anticipat știri (${hzLabel})`, value: m(selHz.base_price, cur === "eur" ? 1 : 0), unit: `${unit}/t`, sub: `${selHz.base_pct >= 0 ? "+" : ""}${F(selHz.base_pct, 1)}% · ${selFc.sentiment}`, tone: "accent" }),
-                                                b.jsx(Jo, { label: `Optimist (${hzLabel})`, value: m(selHz.bull_price, cur === "eur" ? 1 : 0), unit: `${unit}/t`, sub: `${selHz.bull_pct >= 0 ? "+" : ""}${F(selHz.bull_pct, 1)}% (scenariu risc ofertă)`, tone: "good" })
+                                                b.jsxs("div", {
+                                                    children: [
+                                                        b.jsxs("div", { className: "text-sm font-bold text-deep", children: [`Traiectorie preț: ${selFc.name}`] }),
+                                                        b.jsx("div", { className: "text-xs text-mute", children: "Seria recentă până azi + proiecția pe 30 zile, 90 zile și 6 luni" })
+                                                    ]
+                                                }),
+                                                b.jsx(ns, { tone: selFc.sentiment.includes("Bullish") ? "good" : (selFc.sentiment.includes("Bearish") ? "bad" : "plain"), children: selFc.sentiment })
                                             ]
                                         }),
                                         b.jsx("div", {
-                                            className: "h-[260px] rounded-xl border border-line bg-white p-2",
+                                            className: "fc-chart-box",
                                             children: b.jsx(rr, {
                                                 width: "100%", height: "100%",
                                                 children: b.jsxs(W0, {
                                                     data: fcTraj,
-                                                    margin: { left: 4, right: 16, top: 10, bottom: 4 },
+                                                    margin: { left: 6, right: 18, top: 12, bottom: 6 },
                                                     children: [
                                                         b.jsx(jr, { stroke: Ur }),
                                                         b.jsx(lr, { dataKey: "label", tick: yt, axisLine: !1, tickLine: !1 }),
-                                                        b.jsx(or, { tick: yt, tickFormatter: v => F(v, 0), width: 56, axisLine: !1, tickLine: !1, domain: ["auto", "auto"] }),
+                                                        b.jsx(or, { tick: yt, tickFormatter: v => F(v, 0), width: 58, axisLine: !1, tickLine: !1, domain: ["auto", "auto"] }),
+                                                        b.jsx(tr, { x: "Azi", stroke: "#24492e", strokeWidth: 1.4, strokeDasharray: "4 3", label: { value: "Azi", position: "insideTop", fontSize: 11, fontWeight: 700, fill: "#24492e" } }),
                                                         b.jsx(ir, { content: b.jsx(Br, { unit: `${unit}/t`, digits: cur === "eur" ? 1 : 0 }) }),
-                                                        b.jsx(Ha, { verticalAlign: "top", height: 32, iconSize: 10, wrapperStyle: { fontSize: 11.5 } }),
-                                                        b.jsx(hu, { dataKey: "Istoric", stroke: "#4a594a", strokeWidth: 2.2, dot: { r: 2.5 }, isAnimationActive: !1 }),
-                                                        b.jsx(hu, { dataKey: "Optimist (Bull)", stroke: "#3f7d3a", strokeWidth: 2.4, strokeDasharray: "5 3", dot: { r: 3.5 }, isAnimationActive: !1 }),
-                                                        b.jsx(hu, { dataKey: "Anticipat (Știri)", stroke: "#d4a017", strokeWidth: 3, dot: { r: 4 }, isAnimationActive: !1 }),
-                                                        b.jsx(hu, { dataKey: "Pesimist (Bear)", stroke: "#b8472c", strokeWidth: 2.4, strokeDasharray: "5 3", dot: { r: 3.5 }, isAnimationActive: !1 })
+                                                        b.jsx(Ha, { verticalAlign: "top", height: 34, iconSize: 10, wrapperStyle: { fontSize: 11.5 } }),
+                                                        b.jsx(hu, { dataKey: "Istoric", stroke: "#4a594a", strokeWidth: 2.3, dot: { r: 3 }, isAnimationActive: !1 }),
+                                                        b.jsx(hu, { dataKey: "Optimist (Bull)", stroke: "#3f7d3a", strokeWidth: 2.6, strokeDasharray: "5 3", dot: { r: 3.5 }, isAnimationActive: !1 }),
+                                                        b.jsx(hu, { dataKey: "Anticipat (Știri)", stroke: "#d4a017", strokeWidth: 3.2, dot: { r: 4.5 }, isAnimationActive: !1 }),
+                                                        b.jsx(hu, { dataKey: "Pesimist (Bear)", stroke: "#b8472c", strokeWidth: 2.6, strokeDasharray: "5 3", dot: { r: 3.5 }, isAnimationActive: !1 })
                                                     ]
                                                 })
                                             })
                                         })
                                     ]
                                 }),
+
                                 b.jsxs("div", {
-                                    className: "flex flex-col justify-between gap-3 rounded-xl border border-line bg-paper p-3.5 lg:col-span-5",
+                                    className: "fc-drivers-card",
                                     children: [
                                         b.jsxs("div", {
-                                            className: "space-y-2.5",
+                                            className: "fc-card-head",
+                                            children: [
+                                                b.jsxs("div", { className: "text-xs font-bold uppercase tracking-[0.08em] text-forest", children: [`Știri care mișcă prețul la ${selFc.name}`] }),
+                                                b.jsx(ns, { tone: selFc.news_bias > 0.08 ? "good" : (selFc.news_bias < -0.08 ? "bad" : "plain"), children: `Bias știri: ${selFc.news_bias >= 0 ? "+" : ""}${F(selFc.news_bias * 100, 0)}%` })
+                                            ]
+                                        }),
+                                        b.jsxs("div", {
+                                            className: "fc-mini-stats",
                                             children: [
                                                 b.jsxs("div", {
-                                                    className: "flex items-center justify-between gap-2",
+                                                    className: "fc-mini-stat",
                                                     children: [
-                                                        b.jsxs("div", { className: "text-xs font-bold uppercase tracking-[0.08em] text-forest", children: [`Știri care mișcă prețul la ${selFc.name}`] }),
-                                                        b.jsx(ns, { tone: selFc.news_bias > 0.08 ? "good" : (selFc.news_bias < -0.08 ? "bad" : "plain"), children: `Bias știri: ${selFc.news_bias >= 0 ? "+" : ""}${F(selFc.news_bias * 100, 0)}%` })
+                                                        b.jsx("div", { className: "fc-mini-lbl", children: "Preț spot" }),
+                                                        b.jsxs("div", { className: "fc-mini-val text-deep", children: [m(selFc.spot_est, cur === "eur" ? 1 : 0), " ", b.jsx("span", { className: "fc-mini-unit", children: unit })] })
                                                     ]
                                                 }),
                                                 b.jsxs("div", {
-                                                    className: "grid grid-cols-3 gap-2 rounded-lg border border-line bg-white px-2.5 py-2 text-center text-xs",
+                                                    className: "fc-mini-stat",
                                                     children: [
-                                                        b.jsxs("div", { children: [b.jsx("div", { className: "text-[0.68rem] text-mute", children: "Preț spot" }), b.jsx("div", { className: "font-bold text-ink tabular-nums", children: mu(selFc.spot_est, 0) })] }),
-                                                        b.jsxs("div", { children: [b.jsx("div", { className: "text-[0.68rem] text-mute", children: "Momentum" }), b.jsx("div", { className: Oe("font-bold tabular-nums", selFc.momentum_pct >= 0 ? "text-leaf" : "text-clay"), children: `${selFc.momentum_pct >= 0 ? "+" : ""}${F(selFc.momentum_pct, 1)}%` })] }),
-                                                        b.jsxs("div", { children: [b.jsx("div", { className: "text-[0.68rem] text-mute", children: "Volatilitate" }), b.jsx("div", { className: "font-bold text-ink tabular-nums", children: `±${F(selFc.volatility_pct, 1)}%` })] })
+                                                        b.jsx("div", { className: "fc-mini-lbl", children: "Momentum" }),
+                                                        b.jsx("div", { className: Oe("fc-mini-val", selFc.momentum_pct >= 0 ? "text-leaf" : "text-clay"), children: `${selFc.momentum_pct >= 0 ? "+" : ""}${F(selFc.momentum_pct, 1)}%` })
                                                     ]
                                                 }),
-                                                b.jsx("div", {
-                                                    className: "space-y-2",
-                                                    children: (selFc.drivers || []).map((dr, di) => b.jsxs("div", {
-                                                        className: "rounded-lg border border-line bg-white px-3 py-2 text-xs",
-                                                        style: { borderLeft: `3.5px solid ${dr.tone === "bullish" ? "#b8472c" : (dr.tone === "bearish" ? "#3f7d3a" : "#9a9482")}` },
-                                                        children: [
-                                                            b.jsxs("div", {
-                                                                className: "flex flex-wrap items-center justify-between gap-1 text-[0.7rem] text-mute",
-                                                                children: [
-                                                                    b.jsxs("span", { className: "font-bold text-forest", children: [dr.source, " · ", dr.category] }),
-                                                                    b.jsx("span", { className: "font-semibold", children: dr.pillar })
-                                                                ]
-                                                            }),
-                                                            b.jsx("div", { className: "mt-1 font-semibold leading-snug text-ink", children: dr.title })
-                                                        ]
-                                                    }, di))
+                                                b.jsxs("div", {
+                                                    className: "fc-mini-stat",
+                                                    children: [
+                                                        b.jsx("div", { className: "fc-mini-lbl", children: "Volatilitate" }),
+                                                        b.jsx("div", { className: "fc-mini-val text-deep", children: `±${F(selFc.volatility_pct, 1)}%` })
+                                                    ]
                                                 })
                                             ]
+                                        }),
+                                        b.jsx("div", {
+                                            className: "fc-driver-list",
+                                            children: (selFc.drivers || []).map((dr, di) => b.jsxs("div", {
+                                                className: "fc-driver-item",
+                                                style: { borderLeftColor: dr.tone === "bullish" ? "#b8472c" : (dr.tone === "bearish" ? "#3f7d3a" : "#9a9482") },
+                                                children: [
+                                                    b.jsxs("div", {
+                                                        className: "fc-driver-meta",
+                                                        children: [
+                                                            b.jsxs("span", { className: "font-bold text-forest", children: [dr.source, " · ", dr.category] }),
+                                                            b.jsx("span", { className: "fc-driver-pillar", children: dr.pillar })
+                                                        ]
+                                                    }),
+                                                    b.jsx("div", { className: "fc-driver-title", children: dr.title })
+                                                ]
+                                            }, di))
                                         }),
                                         onOpenNews && b.jsx("button", {
                                             type: "button", onClick: onOpenNews,
@@ -2666,20 +2713,20 @@ function polyHistoryForecastTab({ onOpenNews }) {
                         b.jsx("div", {
                             className: "overflow-x-auto rounded-xl border border-line bg-white",
                             children: b.jsxs("table", {
-                                className: "w-full text-xs",
+                                className: "fc-table w-full text-xs",
                                 children: [
                                     b.jsx("thead", {
                                         className: "bg-paper",
                                         children: b.jsxs("tr", {
                                             className: "border-b border-line text-left text-[0.7rem] uppercase tracking-[0.06em]",
                                             children: [
-                                                b.jsx("th", { className: "px-3 py-2.5", children: "Cultura (8 AgroOptim)" }),
-                                                b.jsx("th", { className: "px-2 py-2.5 text-right", children: `Spot (${unit}/t)` }),
-                                                b.jsx("th", { className: "px-2 py-2.5 text-right", children: `Pesimist (${hzLabel})` }),
-                                                b.jsx("th", { className: "px-2 py-2.5 text-right", children: `Anticipat Știri (${hzLabel})` }),
-                                                b.jsx("th", { className: "px-2 py-2.5 text-right", children: `Optimist (${hzLabel})` }),
-                                                b.jsx("th", { className: "px-2 py-2.5", children: "Tendință" }),
-                                                b.jsx("th", { className: "px-3 py-2.5 text-right", children: "Acțiune" })
+                                                b.jsx("th", { className: "px-3.5 py-2.5", children: "Cultura (8 AgroOptim)" }),
+                                                b.jsx("th", { className: "px-3 py-2.5 text-right", children: `Spot (${unit}/t)` }),
+                                                b.jsx("th", { className: "px-3 py-2.5 text-right", children: `Pesimist (${hzLabel})` }),
+                                                b.jsx("th", { className: "px-3 py-2.5 text-right", children: `Anticipat Știri (${hzLabel})` }),
+                                                b.jsx("th", { className: "px-3 py-2.5 text-right", children: `Optimist (${hzLabel})` }),
+                                                b.jsx("th", { className: "px-3 py-2.5", children: "Tendință" }),
+                                                b.jsx("th", { className: "px-3.5 py-2.5 text-right", children: "Acțiune" })
                                             ]
                                         })
                                     }),
@@ -2689,20 +2736,20 @@ function polyHistoryForecastTab({ onOpenNews }) {
                                             const isSel = c.id === fcCrop;
                                             return b.jsxs("tr", {
                                                 onClick: () => setFcCrop(c.id),
-                                                className: Oe("cursor-pointer border-b border-line/60 tabular-nums transition-colors hover:bg-paper/70", isSel && "bg-[#eef5ea]"),
+                                                className: Oe("fc-tr cursor-pointer border-b border-line/60 tabular-nums transition-colors", isSel && "fc-tr-active"),
                                                 children: [
-                                                    b.jsxs("td", { className: "px-3 py-2.5 font-bold text-ink", children: [b.jsx(X0, { id: c.id, className: "mr-1.5 inline h-4 w-4 text-forest" }), c.name] }),
-                                                    b.jsx("td", { className: "px-2 py-2.5 text-right font-semibold", children: m(c.spot_est, cur === "eur" ? 1 : 0) }),
-                                                    b.jsxs("td", { className: "px-2 py-2.5 text-right font-semibold text-clay", children: [m(h.bear_price, cur === "eur" ? 1 : 0), " ", b.jsxs("span", { className: "text-[0.7rem]", children: ["(", F(h.bear_pct, 1), "%)"] })] }),
-                                                    b.jsxs("td", { className: "px-2 py-2.5 text-right font-bold text-deep", children: [m(h.base_price, cur === "eur" ? 1 : 0), " ", b.jsxs("span", { className: "text-[0.7rem] text-forest", children: ["(", h.base_pct >= 0 ? "+" : "", F(h.base_pct, 1), "%)"] })] }),
-                                                    b.jsxs("td", { className: "px-2 py-2.5 text-right font-semibold text-leaf", children: [m(h.bull_price, cur === "eur" ? 1 : 0), " ", b.jsxs("span", { className: "text-[0.7rem]", children: ["(+", F(h.bull_pct, 1), "%)"] })] }),
-                                                    b.jsx("td", { className: "px-2 py-2.5", children: b.jsx(ns, { tone: c.sentiment.includes("Bullish") ? "good" : (c.sentiment.includes("Bearish") ? "bad" : "plain"), children: c.sentiment }) }),
+                                                    b.jsxs("td", { className: "px-3.5 py-2.5 font-bold text-ink whitespace-nowrap", children: [b.jsx(X0, { id: c.id, className: "mr-1.5 inline h-4 w-4 text-forest" }), c.name] }),
+                                                    b.jsx("td", { className: "px-3 py-2.5 text-right font-semibold whitespace-nowrap", children: m(c.spot_est, cur === "eur" ? 1 : 0) }),
+                                                    b.jsxs("td", { className: "px-3 py-2.5 text-right font-semibold text-clay whitespace-nowrap", children: [m(h.bear_price, cur === "eur" ? 1 : 0), " ", b.jsxs("span", { className: "text-[0.7rem]", children: ["(", F(h.bear_pct, 1), "%)"] })] }),
+                                                    b.jsxs("td", { className: "px-3 py-2.5 text-right font-bold text-deep whitespace-nowrap", children: [m(h.base_price, cur === "eur" ? 1 : 0), " ", b.jsxs("span", { className: "text-[0.7rem] text-forest", children: ["(", h.base_pct >= 0 ? "+" : "", F(h.base_pct, 1), "%)"] })] }),
+                                                    b.jsxs("td", { className: "px-3 py-2.5 text-right font-semibold text-leaf whitespace-nowrap", children: [m(h.bull_price, cur === "eur" ? 1 : 0), " ", b.jsxs("span", { className: "text-[0.7rem]", children: ["(+", F(h.bull_pct, 1), "%)"] })] }),
+                                                    b.jsx("td", { className: "px-3 py-2.5 whitespace-nowrap", children: b.jsx(ns, { tone: c.sentiment.includes("Bullish") ? "good" : (c.sentiment.includes("Bearish") ? "bad" : "plain"), children: c.sentiment }) }),
                                                     b.jsx("td", {
-                                                        className: "px-3 py-2.5 text-right",
+                                                        className: "px-3.5 py-2.5 text-right whitespace-nowrap",
                                                         children: b.jsx("button", {
                                                             type: "button",
                                                             onClick: e => { e.stopPropagation(); setSc({ crop: c.id }); applyForecastToErp("base", fcHorizon); },
-                                                            className: "rounded-lg border border-forest/30 bg-white px-2.5 py-1 text-[0.72rem] font-bold text-forest hover:bg-forest hover:text-cream",
+                                                            className: "fc-analyze-btn",
                                                             children: "Analizează în ERP"
                                                         })
                                                     })
@@ -2714,8 +2761,8 @@ function polyHistoryForecastTab({ onOpenNews }) {
                             })
                         }),
                         b.jsx("p", {
-                            className: "text-[0.75rem] leading-snug text-mute",
-                            children: "Notă metodologică: Scenariile de preț sunt instrumente de stres-test decizional (nu garanții bursiere). Sunt recalculate automat la fiecare 3 ore pe baza știrilor colectate (Agricultură RO, Economie Agrară, Economie Politică, Internațional) și a seriilor zilnice bursiere."
+                            className: "text-[0.76rem] leading-snug text-mute",
+                            children: "Notă metodologică: Scenariile de preț sunt instrumente orientative de stres-test decizional (nu garanții bursiere). Sunt recalculate automat pe baza știrilor colectate (Agricultură RO, Economie Agrară, Economie Politică, Internațional) și a seriilor zilnice bursiere."
                         })
                     ]
                 })
@@ -3276,6 +3323,337 @@ table thead th {
 }
 table td {
   color: #1d2b20;
+}
+
+
+/* === Missing Tailwind Utilities Patch (fixes lg:col-span-7/5 & all Marketing/Policriză styles) === */
+.bg-cream { background-color: var(--color-cream) !important; }
+.hover\:bg-cream:hover { background-color: var(--color-cream) !important; }
+.hover\:bg-paper\/70:hover { background-color: rgba(242, 238, 226, 0.72) !important; }
+.bg-\[\#fae5de\] { background-color: #fae5de !important; }
+.border-\[\#dfa08b\] { border-color: #dfa08b !important; }
+.border-forest\/30 { border-color: rgba(36, 73, 46, 0.30) !important; }
+.accent-\[\#1e3524\] { accent-color: #1e3524 !important; }
+.hover\:opacity-80:hover { opacity: 0.80; }
+.hover\:opacity-90:hover { opacity: 0.90; }
+.disabled\:opacity-50:disabled { opacity: 0.50; cursor: not-allowed; }
+.disabled\:opacity-60:disabled { opacity: 0.60; cursor: not-allowed; }
+
+.h-\[240px\] { height: 240px; }
+.h-\[320px\] { height: 320px; }
+.h-auto { height: auto; }
+.min-h-\[150px\] { min-height: 150px; }
+.w-\[210px\] { width: 210px; max-width: 100%; }
+
+.p-1\.5 { padding: 0.375rem; }
+.p-2 { padding: 0.5rem; }
+.p-2\.5 { padding: 0.625rem; }
+.px-5 { padding-left: 1.25rem; padding-right: 1.25rem; }
+.py-4 { padding-top: 1rem; padding-bottom: 1rem; }
+.mr-1\.5 { margin-right: 0.375rem; }
+.gap-y-0\.5 { row-gap: 0.125rem; }
+.space-y-0\.5 > :not(:first-child) { margin-top: 0.125rem; }
+.space-y-2\.5 > :not(:first-child) { margin-top: 0.625rem; }
+.rounded-md { border-radius: 0.375rem; }
+.underline { text-decoration-line: underline; }
+
+.text-2xl { font-size: 1.5rem; line-height: 2rem; }
+.text-\[0\.75rem\] { font-size: 0.78rem; }
+.text-\[1\.15rem\] { font-size: 1.15rem; }
+.text-\[2rem\] { font-size: 2rem; line-height: 1.05; }
+.tracking-\[0\.06em\] { letter-spacing: 0.06em; }
+.tracking-\[0\.08em\] { letter-spacing: 0.08em; }
+
+@media (min-width: 640px) {
+  .sm\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (min-width: 1024px) {
+  .lg\:col-span-5 { grid-column: span 5 / span 5; }
+  .lg\:col-span-7 { grid-column: span 7 / span 7; }
+}
+@media (min-width: 1280px) {
+  .xl\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+/* === Forecast & History Section — Dedicated Responsive Layout === */
+.fc-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  min-width: 0;
+}
+.fc-hist-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.7rem;
+}
+@media (min-width: 768px) {
+  .fc-hist-kpi-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.fc-action-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+}
+.fc-action-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.fc-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.35rem;
+  padding: 0.4rem 0.9rem;
+  border-radius: 0.65rem;
+  font-size: 0.79rem;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: transform 0.12s ease, opacity 0.15s ease, box-shadow 0.15s ease;
+}
+.fc-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 3px 8px -3px rgba(19, 40, 25, 0.25);
+}
+.fc-btn-bear {
+  background: #fae5de;
+  border: 1.5px solid #d99178;
+  color: #8a2f1a;
+}
+.fc-btn-base {
+  background: #24492e;
+  border: 1.5px solid #1b3823;
+  color: #efe9d8;
+}
+.fc-btn-bull {
+  background: #e3efd9;
+  border: 1.5px solid #8eb878;
+  color: #1f4d28;
+}
+
+.fc-crop-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+@media (min-width: 640px) {
+  .fc-crop-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1320px) {
+  .fc-crop-grid {
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+  }
+}
+.fc-crop-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0.2rem;
+  padding: 0.55rem 0.7rem;
+  border-radius: 0.75rem;
+  border: 1.5px solid #d2c8ae;
+  background: #f5f0e3;
+  color: #1d2b20;
+  text-align: left;
+  cursor: pointer;
+  min-width: 0;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+.fc-crop-btn:hover {
+  background: #ffffff;
+  border-color: #24492e;
+}
+.fc-crop-btn-active {
+  background: #24492e !important;
+  border-color: #193420 !important;
+  color: #efe9d8 !important;
+  box-shadow: 0 3px 10px -4px rgba(19, 40, 25, 0.4);
+}
+.fc-crop-top {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-width: 0;
+  width: 100%;
+}
+.fc-crop-name {
+  font-size: 0.79rem;
+  font-weight: 700;
+  line-height: 1.15;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.fc-crop-meta {
+  font-size: 0.7rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.8;
+  white-space: nowrap;
+}
+
+.fc-kpi-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+}
+@media (min-width: 640px) {
+  .fc-kpi-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.fc-main-split {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  align-items: stretch;
+  min-width: 0;
+}
+@media (min-width: 1120px) {
+  .fc-main-split {
+    grid-template-columns: minmax(0, 1.32fr) minmax(340px, 1fr);
+  }
+}
+.fc-chart-card,
+.fc-drivers-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  min-width: 0;
+  border-radius: 0.95rem;
+  border: 1px solid #cfc5aa;
+  padding: 1rem;
+}
+.fc-chart-card {
+  background: #ffffff;
+}
+.fc-drivers-card {
+  background: #f5f1e5;
+  justify-content: space-between;
+}
+.fc-card-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+.fc-chart-box {
+  width: 100%;
+  height: 310px;
+  min-width: 0;
+}
+
+.fc-mini-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.55rem;
+}
+.fc-mini-stat {
+  background: #ffffff;
+  border: 1px solid #d5ccb3;
+  border-radius: 0.7rem;
+  padding: 0.55rem 0.6rem;
+  text-align: center;
+  min-width: 0;
+}
+.fc-mini-lbl {
+  font-size: 0.69rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #4b5b4b;
+  white-space: nowrap;
+}
+.fc-mini-val {
+  margin-top: 0.18rem;
+  font-size: 0.98rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.fc-mini-unit {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #4b5b4b;
+}
+
+.fc-driver-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  flex: 1;
+}
+.fc-driver-item {
+  background: #ffffff;
+  border: 1px solid #d8cfb8;
+  border-left-width: 4px;
+  border-radius: 0.65rem;
+  padding: 0.65rem 0.8rem;
+  min-width: 0;
+}
+.fc-driver-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.25rem 0.6rem;
+  font-size: 0.72rem;
+  color: #4b5b4b;
+}
+.fc-driver-pillar {
+  font-size: 0.69rem;
+  font-weight: 600;
+  background: #f2eee2;
+  padding: 0.08rem 0.45rem;
+  border-radius: 9999px;
+  color: #2f3f30;
+  white-space: nowrap;
+}
+.fc-driver-title {
+  margin-top: 0.3rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.38;
+  color: #1d2b20;
+  overflow-wrap: break-word;
+}
+
+.fc-table {
+  min-width: 720px;
+  border-collapse: collapse;
+}
+.fc-tr:hover {
+  background-color: rgba(242, 238, 226, 0.75);
+}
+.fc-tr-active {
+  background-color: #e9f3e4 !important;
+}
+.fc-analyze-btn {
+  border-radius: 0.5rem;
+  border: 1px solid rgba(36, 73, 46, 0.35);
+  background: #ffffff;
+  padding: 0.3rem 0.65rem;
+  font-size: 0.73rem;
+  font-weight: 700;
+  color: #24492e;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+.fc-analyze-btn:hover {
+  background: #24492e;
+  color: #efe9d8;
 }
 
 </style>
