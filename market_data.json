@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 00:44 UTC",
+  "updated_at": "19.12.2026 03:34 UTC",
   "fx": {
     "eur_ron": 5.3497,
     "eur_delta_pct": 0.01,
@@ -1918,7 +1918,7 @@
     "regime": "Tensiune Ridicată"
   },
   "forecasts": {
-    "generated_at": "19.12.2026 00:44 UTC",
+    "generated_at": "19.12.2026 03:34 UTC",
     "methodology": "Model hibrid transparent: sentiment știri (agricultură, economie agrară, economie politică RO/UE) ponderat pe sensibilitatea fiecărei culturi + momentum bursier (MA20/MA60) + benzi de volatilitate istorică (±1σ).",
     "pillar_bias": {
       "Geopolitică & Marea Neagră": 0.211,
