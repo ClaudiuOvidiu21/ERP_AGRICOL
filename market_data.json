@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 18:30 UTC",
+  "updated_at": "19.12.2026 21:24 UTC",
   "fx": {
     "eur_ron": 5.3497,
     "eur_delta_pct": 0.01,
@@ -1906,27 +1906,27 @@
   },
   "polycrisis": {
     "pillar_scores": {
-      "Geopolitică & Marea Neagră": 63.8,
-      "Energie & Inputuri": 35.6,
-      "Macro & Valutar (EUR/RON)": 62.5,
-      "Climă & Recolte": 40.0,
-      "Logistică & Port Constanța": 57.4,
-      "Politici UE & Comerț": 56.5
+      "Geopolitică & Marea Neagră": 58.8,
+      "Energie & Inputuri": 46.2,
+      "Macro & Valutar (EUR/RON)": 61.4,
+      "Climă & Recolte": 49.0,
+      "Logistică & Port Constanța": 59.5,
+      "Politici UE & Comerț": 57.5
     },
-    "composite": 61.5,
+    "composite": 64.1,
     "elevated_count": 4,
     "regime": "Tensiune Ridicată"
   },
   "forecasts": {
-    "generated_at": "19.12.2026 18:30 UTC",
+    "generated_at": "19.12.2026 21:24 UTC",
     "methodology": "Model hibrid transparent: sentiment știri (agricultură, economie agrară, economie politică RO/UE) ponderat pe sensibilitatea fiecărei culturi + momentum bursier (MA20/MA60) + benzi de volatilitate istorică (±1σ).",
     "pillar_bias": {
-      "Geopolitică & Marea Neagră": 0.371,
-      "Energie & Inputuri": 0.0,
-      "Macro & Valutar (EUR/RON)": 0.22,
-      "Climă & Recolte": 0.0,
-      "Logistică & Port Constanța": 0.124,
-      "Politici UE & Comerț": 0.106
+      "Geopolitică & Marea Neagră": 0.255,
+      "Energie & Inputuri": 0.17,
+      "Macro & Valutar (EUR/RON)": 0.171,
+      "Climă & Recolte": 0.113,
+      "Logistică & Port Constanța": 0.194,
+      "Politici UE & Comerț": 0.143
     },
     "crops": {
       "grau": {
@@ -1935,60 +1935,60 @@
         "spot_est": 950.0,
         "spot_fob": 950.0,
         "news_count": 0,
-        "news_bias": 0.174,
+        "news_bias": 0.189,
         "momentum_pct": -8.25,
         "volatility_pct": 27.3,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": -0.75,
-            "bull_pct": 6.89,
-            "bear_pct": -8.39,
-            "base_price": 943.0,
-            "bull_price": 1015.0,
-            "bear_price": 870.0,
-            "fob_base": 943.0
+            "base_pct": -0.68,
+            "bull_pct": 6.96,
+            "bear_pct": -8.32,
+            "base_price": 944.0,
+            "bull_price": 1016.0,
+            "bear_price": 871.0,
+            "fob_base": 944.0
           },
           "90d": {
-            "base_pct": -1.4,
-            "bull_pct": 12.25,
-            "bear_pct": -15.05,
-            "base_price": 937.0,
-            "bull_price": 1066.0,
-            "bear_price": 807.0,
-            "fob_base": 937.0
+            "base_pct": -1.27,
+            "bull_pct": 12.38,
+            "bear_pct": -14.92,
+            "base_price": 938.0,
+            "bull_price": 1068.0,
+            "bear_price": 808.0,
+            "fob_base": 938.0
           },
           "180d": {
-            "base_pct": -2.07,
-            "bull_pct": 17.58,
-            "bear_pct": -21.72,
-            "base_price": 930.0,
-            "bull_price": 1117.0,
-            "bear_price": 744.0,
-            "fob_base": 930.0
+            "base_pct": -1.88,
+            "bull_pct": 17.77,
+            "bear_pct": -21.53,
+            "base_price": 932.0,
+            "bull_price": 1119.0,
+            "bear_price": 745.0,
+            "fob_base": 932.0
           }
         },
         "drivers": [
+          {
+            "title": "Baloane cu ţigări de contrabandă din Belarus au lovit un avion al Ryanair pe aeroportul lituanian Kaunas",
+            "source": "Economica.net",
+            "category": "Economie Agrară",
+            "tone": "bullish",
+            "pillar": "Logistică & Port Constanța"
+          },
+          {
+            "title": "Baloane cu țigări de contrabandă din Belarus au lovit un avion Ryanair staționat pe un aeroport din Lituania / Traficul aerian, suspendat timp de o oră",
+            "source": "G4Media Economie",
+            "category": "Economie Politică",
+            "tone": "bullish",
+            "pillar": "Logistică & Port Constanța"
+          },
           {
             "title": "The New York Times: Spionajul militar rus s-ar afla în spatele exploziilor care au ucis 14 oameni la o fabrică de explozibili din Serbia / Un sabotaj fără precedent în Europa în ultimii ani, în afara războiului din Ucraina",
             "source": "G4Media Economie",
             "category": "Economie Politică",
             "tone": "bullish",
             "pillar": "Geopolitică & Marea Neagră"
-          },
-          {
-            "title": "BBC, despre atacurile asupra navelor comerciale din apele României: Marea Neagră a devenit cea mai periculoasă rută maritimă din lume / 18 nave lovite în zece săptămâni în largul coastelor României și Bulgariei",
-            "source": "G4Media Economie",
-            "category": "Economie Politică",
-            "tone": "bullish",
-            "pillar": "Geopolitică & Marea Neagră"
-          },
-          {
-            "title": "Gigi Becali nu va putea construi biserici în arii protejate. Avize negative pentru propunerea omului de afaceri de modificare a Codului urbanismului",
-            "source": "Profit.ro",
-            "category": "Economie Agrară",
-            "tone": "bullish",
-            "pillar": "Logistică & Port Constanța"
           }
         ]
       },
@@ -1998,60 +1998,60 @@
         "spot_est": 850.0,
         "spot_fob": 850.0,
         "news_count": 0,
-        "news_bias": 0.154,
+        "news_bias": 0.182,
         "momentum_pct": -8.25,
         "volatility_pct": 27.3,
-        "sentiment": "Bearish (Scădere ↓)",
+        "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": -0.85,
-            "bull_pct": 6.79,
-            "bear_pct": -8.49,
-            "base_price": 843.0,
-            "bull_price": 908.0,
-            "bear_price": 778.0,
-            "fob_base": 843.0
+            "base_pct": -0.72,
+            "bull_pct": 6.92,
+            "bear_pct": -8.36,
+            "base_price": 844.0,
+            "bull_price": 909.0,
+            "bear_price": 779.0,
+            "fob_base": 844.0
           },
           "90d": {
-            "base_pct": -1.58,
-            "bull_pct": 12.07,
-            "bear_pct": -15.23,
-            "base_price": 837.0,
-            "bull_price": 953.0,
-            "bear_price": 721.0,
-            "fob_base": 837.0
+            "base_pct": -1.34,
+            "bull_pct": 12.31,
+            "bear_pct": -14.99,
+            "base_price": 839.0,
+            "bull_price": 955.0,
+            "bear_price": 723.0,
+            "fob_base": 839.0
           },
           "180d": {
-            "base_pct": -2.33,
-            "bull_pct": 17.32,
-            "bear_pct": -21.98,
-            "base_price": 830.0,
-            "bull_price": 997.0,
-            "bear_price": 663.0,
-            "fob_base": 830.0
+            "base_pct": -1.97,
+            "bull_pct": 17.68,
+            "bear_pct": -21.62,
+            "base_price": 833.0,
+            "bull_price": 1000.0,
+            "bear_price": 666.0,
+            "fob_base": 833.0
           }
         },
         "drivers": [
+          {
+            "title": "Baloane cu ţigări de contrabandă din Belarus au lovit un avion al Ryanair pe aeroportul lituanian Kaunas",
+            "source": "Economica.net",
+            "category": "Economie Agrară",
+            "tone": "bullish",
+            "pillar": "Logistică & Port Constanța"
+          },
+          {
+            "title": "Baloane cu țigări de contrabandă din Belarus au lovit un avion Ryanair staționat pe un aeroport din Lituania / Traficul aerian, suspendat timp de o oră",
+            "source": "G4Media Economie",
+            "category": "Economie Politică",
+            "tone": "bullish",
+            "pillar": "Logistică & Port Constanța"
+          },
           {
             "title": "The New York Times: Spionajul militar rus s-ar afla în spatele exploziilor care au ucis 14 oameni la o fabrică de explozibili din Serbia / Un sabotaj fără precedent în Europa în ultimii ani, în afara războiului din Ucraina",
             "source": "G4Media Economie",
             "category": "Economie Politică",
             "tone": "bullish",
             "pillar": "Geopolitică & Marea Neagră"
-          },
-          {
-            "title": "BBC, despre atacurile asupra navelor comerciale din apele României: Marea Neagră a devenit cea mai periculoasă rută maritimă din lume / 18 nave lovite în zece săptămâni în largul coastelor României și Bulgariei",
-            "source": "G4Media Economie",
-            "category": "Economie Politică",
-            "tone": "bullish",
-            "pillar": "Geopolitică & Marea Neagră"
-          },
-          {
-            "title": "Gigi Becali nu va putea construi biserici în arii protejate. Avize negative pentru propunerea omului de afaceri de modificare a Codului urbanismului",
-            "source": "Profit.ro",
-            "category": "Economie Agrară",
-            "tone": "bullish",
-            "pillar": "Logistică & Port Constanța"
           }
         ]
       },
@@ -2061,59 +2061,59 @@
         "spot_est": 950.0,
         "spot_fob": 950.0,
         "news_count": 0,
-        "news_bias": 0.124,
+        "news_bias": 0.169,
         "momentum_pct": -3.52,
         "volatility_pct": 22.5,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": -0.09,
-            "bull_pct": 6.22,
-            "bear_pct": -6.4,
-            "base_price": 949.0,
-            "bull_price": 1009.0,
-            "bear_price": 889.0,
-            "fob_base": 949.0
+            "base_pct": 0.12,
+            "bull_pct": 6.43,
+            "bear_pct": -6.19,
+            "base_price": 951.0,
+            "bull_price": 1011.0,
+            "bear_price": 891.0,
+            "fob_base": 951.0
           },
           "90d": {
-            "base_pct": -0.17,
-            "bull_pct": 11.09,
-            "bear_pct": -11.43,
-            "base_price": 948.0,
-            "bull_price": 1055.0,
-            "bear_price": 841.0,
-            "fob_base": 948.0
+            "base_pct": 0.22,
+            "bull_pct": 11.48,
+            "bear_pct": -11.04,
+            "base_price": 952.0,
+            "bull_price": 1059.0,
+            "bear_price": 845.0,
+            "fob_base": 952.0
           },
           "180d": {
-            "base_pct": -0.25,
-            "bull_pct": 15.97,
-            "bear_pct": -16.47,
-            "base_price": 948.0,
-            "bull_price": 1102.0,
-            "bear_price": 794.0,
-            "fob_base": 948.0
+            "base_pct": 0.32,
+            "bull_pct": 16.54,
+            "bear_pct": -15.9,
+            "base_price": 953.0,
+            "bull_price": 1107.0,
+            "bear_price": 799.0,
+            "fob_base": 953.0
           }
         },
         "drivers": [
           {
-            "title": "Gigi Becali nu va putea construi biserici în arii protejate. Avize negative pentru propunerea omului de afaceri de modificare a Codului urbanismului",
-            "source": "Profit.ro",
+            "title": "Baloane cu ţigări de contrabandă din Belarus au lovit un avion al Ryanair pe aeroportul lituanian Kaunas",
+            "source": "Economica.net",
             "category": "Economie Agrară",
             "tone": "bullish",
             "pillar": "Logistică & Port Constanța"
           },
           {
-            "title": "Porsche pregătește lansarea primului său roadster electric: 718 Boxster",
-            "source": "Economica.net",
-            "category": "Economie Agrară",
-            "tone": "neutral",
+            "title": "Baloane cu țigări de contrabandă din Belarus au lovit un avion Ryanair staționat pe un aeroport din Lituania / Traficul aerian, suspendat timp de o oră",
+            "source": "G4Media Economie",
+            "category": "Economie Politică",
+            "tone": "bullish",
             "pillar": "Logistică & Port Constanța"
           },
           {
-            "title": "Un cercetător important din divizia de elită a Google pentru inteligență artificială demisionează, avertizând asupra unui posibil „Cernobîl al AI”",
-            "source": "Economica.net",
+            "title": "Gigi Becali nu va putea construi biserici în arii protejate. Avize negative pentru propunerea omului de afaceri de modificare a Codului urbanismului",
+            "source": "Profit.ro",
             "category": "Economie Agrară",
-            "tone": "neutral",
+            "tone": "bullish",
             "pillar": "Logistică & Port Constanța"
           }
         ]
@@ -2124,37 +2124,37 @@
         "spot_est": 2400.0,
         "spot_fob": 2400.0,
         "news_count": 0,
-        "news_bias": 0.137,
+        "news_bias": 0.175,
         "momentum_pct": 0.63,
         "volatility_pct": 17.0,
-        "sentiment": "Neutru / Lateral →",
+        "sentiment": "Bullish (Creștere ↑)",
         "horizons": {
           "30d": {
-            "base_pct": 0.75,
-            "bull_pct": 5.51,
-            "bear_pct": -4.01,
-            "base_price": 2418.0,
-            "bull_price": 2532.0,
-            "bear_price": 2304.0,
-            "fob_base": 2418.0
+            "base_pct": 0.93,
+            "bull_pct": 5.69,
+            "bear_pct": -3.83,
+            "base_price": 2422.0,
+            "bull_price": 2537.0,
+            "bear_price": 2308.0,
+            "fob_base": 2422.0
           },
           "90d": {
-            "base_pct": 1.39,
-            "bull_pct": 9.89,
-            "bear_pct": -7.11,
-            "base_price": 2433.0,
-            "bull_price": 2637.0,
-            "bear_price": 2229.0,
-            "fob_base": 2433.0
+            "base_pct": 1.72,
+            "bull_pct": 10.22,
+            "bear_pct": -6.78,
+            "base_price": 2441.0,
+            "bull_price": 2645.0,
+            "bear_price": 2237.0,
+            "fob_base": 2441.0
           },
           "180d": {
-            "base_pct": 2.06,
-            "bull_pct": 14.3,
-            "bear_pct": -10.18,
-            "base_price": 2449.0,
-            "bull_price": 2743.0,
-            "bear_price": 2156.0,
-            "fob_base": 2449.0
+            "base_pct": 2.54,
+            "bull_pct": 14.78,
+            "bear_pct": -9.7,
+            "base_price": 2461.0,
+            "bull_price": 2755.0,
+            "bear_price": 2167.0,
+            "fob_base": 2461.0
           }
         },
         "drivers": [
@@ -2166,15 +2166,15 @@
             "pillar": "Geopolitică & Marea Neagră"
           },
           {
-            "title": "BBC, despre atacurile asupra navelor comerciale din apele României: Marea Neagră a devenit cea mai periculoasă rută maritimă din lume / 18 nave lovite în zece săptămâni în largul coastelor României și Bulgariei",
-            "source": "G4Media Economie",
-            "category": "Economie Politică",
+            "title": "Un inginer software din SUA a obținut o diplomă universitară lăsând inteligența artificială să facă toată munca / „Am absolvit fără să învăț absolut nimic”",
+            "source": "Economedia",
+            "category": "Economie Agrară",
             "tone": "bullish",
             "pillar": "Geopolitică & Marea Neagră"
           },
           {
-            "title": "UE „condamnă ferm” atacurile dronelor ruseşti asupra unor nave comerciale în apropierea României",
-            "source": "Economica.net",
+            "title": "MAI: Ședință după ce trei nave comerciale au fost lovite de drone / Ce măsuri au analizat autoritățile române",
+            "source": "Economedia",
             "category": "Economie Agrară",
             "tone": "bullish",
             "pillar": "Geopolitică & Marea Neagră"
@@ -2187,60 +2187,60 @@
         "spot_est": 2300.0,
         "spot_fob": 2300.0,
         "news_count": 0,
-        "news_bias": 0.111,
+        "news_bias": 0.169,
         "momentum_pct": 0.63,
         "volatility_pct": 18.0,
-        "sentiment": "Neutru / Lateral →",
+        "sentiment": "Bullish (Creștere ↑)",
         "horizons": {
           "30d": {
-            "base_pct": 0.63,
-            "bull_pct": 5.67,
-            "bear_pct": -4.41,
-            "base_price": 2314.0,
-            "bull_price": 2430.0,
-            "bear_price": 2199.0,
-            "fob_base": 2314.0
+            "base_pct": 0.9,
+            "bull_pct": 5.94,
+            "bear_pct": -4.14,
+            "base_price": 2321.0,
+            "bull_price": 2437.0,
+            "bear_price": 2205.0,
+            "fob_base": 2321.0
           },
           "90d": {
-            "base_pct": 1.17,
-            "bull_pct": 10.17,
-            "bear_pct": -7.83,
-            "base_price": 2327.0,
-            "bull_price": 2534.0,
-            "bear_price": 2120.0,
-            "fob_base": 2327.0
+            "base_pct": 1.68,
+            "bull_pct": 10.68,
+            "bear_pct": -7.32,
+            "base_price": 2339.0,
+            "bull_price": 2546.0,
+            "bear_price": 2132.0,
+            "fob_base": 2339.0
           },
           "180d": {
-            "base_pct": 1.73,
-            "bull_pct": 14.69,
-            "bear_pct": -11.23,
-            "base_price": 2340.0,
-            "bull_price": 2638.0,
-            "bear_price": 2042.0,
-            "fob_base": 2340.0
+            "base_pct": 2.47,
+            "bull_pct": 15.43,
+            "bear_pct": -10.49,
+            "base_price": 2357.0,
+            "bull_price": 2655.0,
+            "bear_price": 2059.0,
+            "fob_base": 2357.0
           }
         },
         "drivers": [
           {
-            "title": "Puiul românesc, mai ieftin decât costul de producție – „Cui predăm ferma când noi nu mai putem?”",
-            "source": "AgroTV România",
-            "category": "Agricultură RO",
-            "tone": "neutral",
-            "pillar": "Climă & Recolte"
-          },
-          {
-            "title": "Decizia unei primării: Fermierii care nu și-au vaccinat oile nu mai au acces la pășunile comunei!",
-            "source": "Agrointeligența",
-            "category": "Agricultură RO",
-            "tone": "neutral",
+            "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+            "source": "BBC World Geopolitics",
+            "category": "Internațional",
+            "tone": "bullish",
             "pillar": "Energie & Inputuri"
           },
           {
-            "title": "Ciuperci champignon în pivniță: compostul, temperatura și câte kilograme scoți pe metru pătrat",
-            "source": "Știri Agricole",
-            "category": "Agricultură RO",
+            "title": "Clima, energia și securitatea nu mai pot fi separate. De ce are România nevoie de diplomație climatică și cum își poate proteja economia, infrastructura și resursele – analiză InfoClima",
+            "source": "G4Media Economie",
+            "category": "Economie Politică",
             "tone": "neutral",
             "pillar": "Climă & Recolte"
+          },
+          {
+            "title": "Șapte pompieri din Chile ce au provocat un incendiu devastator, în care au murit 138 de oameni, al doilea cel mai mortal incendiu de vegetație de pe glob, produs în 2024, condamnați la pedepse cu închisoarea de până la 38 de ani",
+            "source": "G4Media Economie",
+            "category": "Economie Politică",
+            "tone": "neutral",
+            "pillar": "Energie & Inputuri"
           }
         ]
       },
@@ -2250,37 +2250,37 @@
         "spot_est": 200.0,
         "spot_fob": 200.0,
         "news_count": 0,
-        "news_bias": 0.078,
+        "news_bias": 0.154,
         "momentum_pct": 0.0,
         "volatility_pct": 10.0,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": 0.36,
-            "bull_pct": 3.16,
-            "bear_pct": -2.44,
+            "base_pct": 0.71,
+            "bull_pct": 3.51,
+            "bear_pct": -2.09,
             "base_price": 201.0,
-            "bull_price": 206.0,
-            "bear_price": 195.0,
+            "bull_price": 207.0,
+            "bear_price": 196.0,
             "fob_base": 201.0
           },
           "90d": {
-            "base_pct": 0.67,
-            "bull_pct": 5.67,
-            "bear_pct": -4.33,
-            "base_price": 201.0,
-            "bull_price": 211.0,
-            "bear_price": 191.0,
-            "fob_base": 201.0
+            "base_pct": 1.32,
+            "bull_pct": 6.32,
+            "bear_pct": -3.68,
+            "base_price": 203.0,
+            "bull_price": 213.0,
+            "bear_price": 193.0,
+            "fob_base": 203.0
           },
           "180d": {
-            "base_pct": 0.99,
-            "bull_pct": 8.19,
-            "bear_pct": -6.21,
-            "base_price": 202.0,
-            "bull_price": 216.0,
-            "bear_price": 188.0,
-            "fob_base": 202.0
+            "base_pct": 1.95,
+            "bull_pct": 9.15,
+            "bear_pct": -5.25,
+            "base_price": 204.0,
+            "bull_price": 218.0,
+            "bear_price": 190.0,
+            "fob_base": 204.0
           }
         },
         "drivers": [
@@ -2292,18 +2292,18 @@
             "pillar": "Politici UE & Comerț"
           },
           {
-            "title": "PAC: Noi criterii pentru „fermier activ” şi „tânăr fermier”",
-            "source": "Revista Ferma",
-            "category": "Agricultură RO",
-            "tone": "neutral",
-            "pillar": "Politici UE & Comerț"
+            "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+            "source": "BBC World Geopolitics",
+            "category": "Internațional",
+            "tone": "bullish",
+            "pillar": "Energie & Inputuri"
           },
           {
-            "title": "Anthropic, creatorul Claude, prezintă topul celor 10 meserii care ar putea fi primele înlocuite de roboți. Bărbații cu salarii mici, cei mai expuși",
-            "source": "Economica.net",
-            "category": "Economie Agrară",
+            "title": "Șapte pompieri din Chile ce au provocat un incendiu devastator, în care au murit 138 de oameni, al doilea cel mai mortal incendiu de vegetație de pe glob, produs în 2024, condamnați la pedepse cu închisoarea de până la 38 de ani",
+            "source": "G4Media Economie",
+            "category": "Economie Politică",
             "tone": "neutral",
-            "pillar": "Politici UE & Comerț"
+            "pillar": "Energie & Inputuri"
           }
         ]
       },
@@ -2313,37 +2313,37 @@
         "spot_est": 1300.0,
         "spot_fob": 1300.0,
         "news_count": 0,
-        "news_bias": 0.105,
+        "news_bias": 0.155,
         "momentum_pct": 0.0,
         "volatility_pct": 12.0,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": 0.48,
-            "bull_pct": 3.84,
-            "bear_pct": -2.88,
-            "base_price": 1306.0,
-            "bull_price": 1350.0,
-            "bear_price": 1263.0,
-            "fob_base": 1306.0
+            "base_pct": 0.72,
+            "bull_pct": 4.08,
+            "bear_pct": -2.64,
+            "base_price": 1309.0,
+            "bull_price": 1353.0,
+            "bear_price": 1266.0,
+            "fob_base": 1309.0
           },
           "90d": {
-            "base_pct": 0.9,
-            "bull_pct": 6.9,
-            "bear_pct": -5.1,
-            "base_price": 1312.0,
-            "bull_price": 1390.0,
-            "bear_price": 1234.0,
-            "fob_base": 1312.0
+            "base_pct": 1.33,
+            "bull_pct": 7.33,
+            "bear_pct": -4.67,
+            "base_price": 1317.0,
+            "bull_price": 1395.0,
+            "bear_price": 1239.0,
+            "fob_base": 1317.0
           },
           "180d": {
-            "base_pct": 1.32,
-            "bull_pct": 9.96,
-            "bear_pct": -7.32,
-            "base_price": 1317.0,
-            "bull_price": 1429.0,
-            "bear_price": 1205.0,
-            "fob_base": 1317.0
+            "base_pct": 1.96,
+            "bull_pct": 10.6,
+            "bear_pct": -6.68,
+            "base_price": 1325.0,
+            "bull_price": 1438.0,
+            "bear_price": 1213.0,
+            "fob_base": 1325.0
           }
         },
         "drivers": [
@@ -2355,16 +2355,16 @@
             "pillar": "Politici UE & Comerț"
           },
           {
+            "title": "Clima, energia și securitatea nu mai pot fi separate. De ce are România nevoie de diplomație climatică și cum își poate proteja economia, infrastructura și resursele – analiză InfoClima",
+            "source": "G4Media Economie",
+            "category": "Economie Politică",
+            "tone": "neutral",
+            "pillar": "Climă & Recolte"
+          },
+          {
             "title": "PAC: Noi criterii pentru „fermier activ” şi „tânăr fermier”",
             "source": "Revista Ferma",
             "category": "Agricultură RO",
-            "tone": "neutral",
-            "pillar": "Politici UE & Comerț"
-          },
-          {
-            "title": "Anthropic, creatorul Claude, prezintă topul celor 10 meserii care ar putea fi primele înlocuite de roboți. Bărbații cu salarii mici, cei mai expuși",
-            "source": "Economica.net",
-            "category": "Economie Agrară",
             "tone": "neutral",
             "pillar": "Politici UE & Comerț"
           }
@@ -2376,66 +2376,211 @@
         "spot_est": 900.0,
         "spot_fob": 900.0,
         "news_count": 0,
-        "news_bias": 0.074,
+        "news_bias": 0.15,
         "momentum_pct": 0.0,
         "volatility_pct": 19.0,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": 0.34,
-            "bull_pct": 5.66,
-            "bear_pct": -4.98,
-            "base_price": 903.0,
-            "bull_price": 951.0,
-            "bear_price": 855.0,
-            "fob_base": 903.0
-          },
-          "90d": {
-            "base_pct": 0.64,
-            "bull_pct": 10.14,
-            "bear_pct": -8.86,
+            "base_pct": 0.69,
+            "bull_pct": 6.01,
+            "bear_pct": -4.63,
             "base_price": 906.0,
-            "bull_price": 991.0,
-            "bear_price": 820.0,
+            "bull_price": 954.0,
+            "bear_price": 858.0,
             "fob_base": 906.0
           },
+          "90d": {
+            "base_pct": 1.29,
+            "bull_pct": 10.79,
+            "bear_pct": -8.21,
+            "base_price": 912.0,
+            "bull_price": 997.0,
+            "bear_price": 826.0,
+            "fob_base": 912.0
+          },
           "180d": {
-            "base_pct": 0.94,
-            "bull_pct": 14.62,
-            "bear_pct": -12.74,
-            "base_price": 908.0,
-            "bull_price": 1032.0,
-            "bear_price": 785.0,
-            "fob_base": 908.0
+            "base_pct": 1.9,
+            "bull_pct": 15.58,
+            "bear_pct": -11.78,
+            "base_price": 917.0,
+            "bull_price": 1040.0,
+            "bear_price": 794.0,
+            "fob_base": 917.0
           }
         },
         "drivers": [
           {
-            "title": "Puiul românesc, mai ieftin decât costul de producție – „Cui predăm ferma când noi nu mai putem?”",
-            "source": "AgroTV România",
-            "category": "Agricultură RO",
-            "tone": "neutral",
-            "pillar": "Climă & Recolte"
-          },
-          {
-            "title": "Decizia unei primării: Fermierii care nu și-au vaccinat oile nu mai au acces la pășunile comunei!",
-            "source": "Agrointeligența",
-            "category": "Agricultură RO",
-            "tone": "neutral",
+            "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+            "source": "BBC World Geopolitics",
+            "category": "Internațional",
+            "tone": "bullish",
             "pillar": "Energie & Inputuri"
           },
           {
-            "title": "Ciuperci champignon în pivniță: compostul, temperatura și câte kilograme scoți pe metru pătrat",
-            "source": "Știri Agricole",
-            "category": "Agricultură RO",
+            "title": "Clima, energia și securitatea nu mai pot fi separate. De ce are România nevoie de diplomație climatică și cum își poate proteja economia, infrastructura și resursele – analiză InfoClima",
+            "source": "G4Media Economie",
+            "category": "Economie Politică",
             "tone": "neutral",
             "pillar": "Climă & Recolte"
+          },
+          {
+            "title": "Șapte pompieri din Chile ce au provocat un incendiu devastator, în care au murit 138 de oameni, al doilea cel mai mortal incendiu de vegetație de pe glob, produs în 2024, condamnați la pedepse cu închisoarea de până la 38 de ani",
+            "source": "G4Media Economie",
+            "category": "Economie Politică",
+            "tone": "neutral",
+            "pillar": "Energie & Inputuri"
           }
         ]
       }
     }
   },
   "news": [
+    {
+      "source": "Revista Ferma",
+      "scope": "Național",
+      "category": "Agricultură RO",
+      "title": "Apa devine o miză strategică pentru fermele europene",
+      "summary": "Apa devine o miză strategică pentru fermele europene Gestionarea apei este una dintre temele strategice pentru viitorul agriculturii europene. Comisia Europeană a inclus securitatea alimentară şi rezilienţa resurselor [&...",
+      "link": "https://revista-ferma.ro/apa-devine-o-miza-strategica-pentru-fermele-europene/",
+      "published": "19.12.2026 21:05",
+      "published_ts": 1797714338,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)",
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Economica.net",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Minune! O mare companie din industria auto face angajări în România. Continental caută oameni la Timișoara",
+      "summary": "Grupul german Continental, unul dintre marii angajatori din România, face angajări la Timișoara, într-o perioadă în care segmentul automotive face disponibilizări în toată Europa. Candidații trebuie să știe însă limba ge...",
+      "link": "https://www.economica.net/minune-o-mare-companie-din-industria-auto-face-angajari-in-romania-continental-cauta-oameni-la-timisoara_1006760.html",
+      "published": "19.12.2026 20:25",
+      "published_ts": 1797711928,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Economica.net",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Baloane cu ţigări de contrabandă din Belarus au lovit un avion al Ryanair pe aeroportul lituanian Kaunas",
+      "summary": "Baloane care transportau circa 3.000 de pachete de ţigări de contrabandă dinspre Belarus au lovit coada unui avion al companiei Ryanair care era staţionat pe aeroportul Kaunas din Lituania şi au forţat un alt avion să-şi...",
+      "link": "https://www.economica.net/baloane-cu-tigari-de-contrabanda-din-belarus-au-lovit-un-avion-al-ryanair-pe-aeroportul-lituanian-kaunas_1006756.html",
+      "published": "19.12.2026 20:00",
+      "published_ts": 1797710425,
+      "pillar": "Logistică & Port Constanța",
+      "pillars_all": [
+        "Logistică & Port Constanța",
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 68
+    },
+    {
+      "source": "Economica.net",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Rusia ar fi în spatele distrugerii fabricii sârbe de explozivi, cred serviciile secrete americane",
+      "summary": "Serviciile de informaţii americane estimează că serviciile secrete ale Rusiei se află în spatele deflagraţiei care a distrus săptămâna trecută o importantă fabrică de explozivi militari din Serbia, scrie sâmbătă ziarul N...",
+      "link": "https://www.economica.net/rusia-ar-fi-in-spatele-distrugerii-fabricii-sarbe-de-explozivi-cred-serviciile-secrete-americane_1006754.html",
+      "published": "19.12.2026 19:57",
+      "published_ts": 1797710277,
+      "pillar": "Geopolitică & Marea Neagră",
+      "pillars_all": [
+        "Geopolitică & Marea Neagră",
+        "Logistică & Port Constanța"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "G4Media Economie",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Clima, energia și securitatea nu mai pot fi separate. De ce are România nevoie de diplomație climatică și cum își poate proteja economia, infrastructura și resursele – analiză InfoClima",
+      "summary": "România riscă să piardă influență în negocierile internaționale și oportunități de atragere a investițiilor dacă nu își definește propriile priorități în domeniul diplomației climatice, în condițiile în care tranziția că...",
+      "link": "https://www.g4media.ro/romania-diplomatie-climatica-energie-securitate-resurse-infoclima.html",
+      "published": "19.12.2026 19:49",
+      "published_ts": 1797709767,
+      "pillar": "Climă & Recolte",
+      "pillars_all": [
+        "Climă & Recolte",
+        "Logistică & Port Constanța"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "G4Media Economie",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Șapte pompieri din Chile ce au provocat un incendiu devastator, în care au murit 138 de oameni, al doilea cel mai mortal incendiu de vegetație de pe glob, produs în 2024, condamnați la pedepse cu închisoarea de până la 38 de ani",
+      "summary": "Un tribunal chilian a condamnat vineri șapte pompieri la pedepse cuprinse între 21 și 38 de ani de închisoare pentru provocarea unui incendiu devastator în 2024, în urma căruia au murit 138 de oameni. Pompierii au urmări...",
+      "link": "https://www.g4media.ro/pompieri-chile-condamnati-incendiu-138-morti-ore-suplimentare.html",
+      "published": "19.12.2026 19:04",
+      "published_ts": 1797707052,
+      "pillar": "Energie & Inputuri",
+      "pillars_all": [
+        "Energie & Inputuri"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "G4Media Economie",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Baloane cu țigări de contrabandă din Belarus au lovit un avion Ryanair staționat pe un aeroport din Lituania / Traficul aerian, suspendat timp de o oră",
+      "summary": "Baloane care transportau circa 3.000 de pachete de țigări de contrabandă dinspre Belarus au lovit coada unui avion al companiei Ryanair, staționat pe aeroportul Kaunas din Lituania, și au forțat un alt avion să-și amâne ...",
+      "link": "https://www.g4media.ro/baloane-contrabanda-belarus-avion-ryanair-lituania.html",
+      "published": "19.12.2026 18:48",
+      "published_ts": 1797706095,
+      "pillar": "Logistică & Port Constanța",
+      "pillars_all": [
+        "Logistică & Port Constanța",
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 68
+    },
     {
       "source": "G4Media Economie",
       "scope": "Național",
@@ -2520,27 +2665,6 @@
       "severity": 40
     },
     {
-      "source": "G4Media Economie",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "BBC, despre atacurile asupra navelor comerciale din apele României: Marea Neagră a devenit cea mai periculoasă rută maritimă din lume / 18 nave lovite în zece săptămâni în largul coastelor României și Bulgariei",
-      "summary": "Atacurile cu drone de vineri asupra celor trei nave comerciale din apele României sunt relatate pe larg de BBC, care le plasează în contextul îngrijorărilor tot mai mari din Europa privind intensificarea atacurilor ruseș...",
-      "link": "https://www.g4media.ro/bbc-marea-neagra-cea-mai-periculoasa-ruta-maritima-atacuri-nave-romania-bulgaria.html",
-      "published": "19.12.2026 17:18",
-      "published_ts": 1797700715,
-      "pillar": "Geopolitică & Marea Neagră",
-      "pillars_all": [
-        "Geopolitică & Marea Neagră",
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 68
-    },
-    {
       "source": "Economica.net",
       "scope": "Național",
       "category": "Economie Agrară",
@@ -2552,26 +2676,6 @@
       "pillar": "Logistică & Port Constanța",
       "pillars_all": [
         "Logistică & Port Constanța"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "G4Media Economie",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "DOCUMENT | Prioritate pentru pietoni și bicicliști pe străzile Academiei și Brezoianu din centrul Bucureștiului / La zece ani de la aprobare, Primăria Capitalei propune transferarea unei părți din proiect către Administrația Străzilor / Bicicliștii ar putea circula și pe contrasens pe străzile cu sens unic",
-      "summary": "La zece ani de la aprobarea indicatorilor tehnico-economici pentru amenajarea unui traseu prioritar pentru pietoni și bicicliști în centrul Bucureștiului, Primăria Capitalei propune transferarea către Administrația Străz...",
-      "link": "https://www.g4media.ro/prioritate-pietoni-biciclisti-academiei-brezoianu-centru-bucuresti.html",
-      "published": "19.12.2026 16:42",
-      "published_ts": 1797698577,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
       ],
       "crops": [
         "all"
@@ -2716,87 +2820,6 @@
       "pillars_all": [
         "Macro & Valutar (EUR/RON)",
         "Logistică & Port Constanța"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "G4Media Economie",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "Ursula von der Leyen: „Securitatea Mării Negre este o chestiune de securitate pentru întreaga Uniune Europeană” / 70 de milioane de euro pentru operațiuni de căutare și salvare în largul coastelor României și Bulgariei",
-      "summary": "Președinta Comisiei Europene, Ursula von der Leyen, a condamnat sâmbătă atacurile Rusiei asupra celor trei nave comerciale din apele teritoriale ale României, despre care a afirmat că amenință libertatea de navigație și ...",
-      "link": "https://www.g4media.ro/atacuri-rusesti-marea-neagra-romania-macron-von-der-leyen-germania.html",
-      "published": "19.12.2026 14:58",
-      "published_ts": 1797692339,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 68
-    },
-    {
-      "source": "Economica.net",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Rogobete: Voi reglementa funcționarea spitalelor din București, astfel încât pacienţii să beneficieze de paturi de ATI de sărbători și în unitățile care nu sunt de urgență",
-      "summary": "Ministrul Sănătăţii, Alexandru Rogobete, anunţă că intenţionează să reglementeze programul spitalelor, în perioada sărbătorilor de iarnă, astfel încât şi unităţile care nu sunt de urgenţă, dar au paturi ATI, să accepte t...",
-      "link": "https://www.economica.net/rogobete-voi-reglementa-functionarea-spitalelor-din-bucuresti-astfel-incat-pacientii-sa-beneficieze-de-paturi-de-ati-de-sarbatori-si-in-unitatile-care-nu-sunt-de-urgenta_1006728.html",
-      "published": "19.12.2026 14:54",
-      "published_ts": 1797692046,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Economica.net",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "UE „condamnă ferm” atacurile dronelor ruseşti asupra unor nave comerciale în apropierea României",
-      "summary": "Uniunea Europeană a condamnat ferm sâmbătă atacurile cu drone atribuite Rusiei împotriva unor nave comerciale în Marea Neagră, care au avut loc vineri în apropierea coastei României, relatează AFP.",
-      "link": "https://www.economica.net/ue-condamna-ferm-atacurile-dronelor-rusesti-asupra-unor-nave-comerciale-in-apropierea-romaniei_1006722.html",
-      "published": "19.12.2026 14:33",
-      "published_ts": 1797690835,
-      "pillar": "Geopolitică & Marea Neagră",
-      "pillars_all": [
-        "Geopolitică & Marea Neagră",
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 68
-    },
-    {
-      "source": "Economica.net",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Un consorțiu format din Bouygues Telecom, Free-Iliad Group şi Orange preia compania de telecomunicații SFR, într-o tranzacție de peste 20 de miliarde de euro",
-      "summary": "Operatorii francezi de telecomunicaţii Bouygues Telecom, Free-Iliad Group şi Orange au anunţat sâmbătă semnarea unui acord obligatoriu din punct de vedere juridic cu Altice France pentru achiziţionarea în comun a operato...",
-      "link": "https://www.economica.net/un-consortiu-format-din-bouygues-telecom-free-iliad-group-si-orange-preiau-compania-de-telecomunicatii-sfr-intr-o-tranzactie-de-peste-20-de-miliarde-de-euro_1006717.html",
-      "published": "19.12.2026 14:31",
-      "published_ts": 1797690693,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
       ],
       "crops": [
         "all"
@@ -2969,26 +2992,6 @@
       "signal": "Neutru / Monitorizare →",
       "tone": "neutral",
       "severity": 40
-    },
-    {
-      "source": "Profit.ro",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Dronele au avariat zeci de nave în Marea Neagră anul acesta. Sindicat: Cele mai multe intervenții pentru salvarea navigatorilor, în apele teritoriale românești",
-      "summary": "Nu mai puțin de 32 de nave au fost avariate în acest an în Marea Neagră în urma atacurilor cu drone. În zona economică exclusivă a României sau în zona contiguă au avut loc 19 dintre aceste incidente. Exclusiv în apele t...",
-      "link": "https://www.profit.ro/perspective/dronele-au-avariat-zeci-de-nave-in-marea-neagra-anul-acesta-sindicat-cele-mai-multe-interventii-pentru-salvarea-navigatorilor-in-apele-teritoriale-romanesti-23069744?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "published": "19.12.2026 12:41",
-      "published_ts": 1797684060,
-      "pillar": "Geopolitică & Marea Neagră",
-      "pillars_all": [
-        "Geopolitică & Marea Neagră"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 68
     },
     {
       "source": "Revista Ferma",
@@ -3236,27 +3239,6 @@
       "severity": 40
     },
     {
-      "source": "BBC World Geopolitics",
-      "scope": "Internațional",
-      "category": "Internațional",
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "published": "19.12.2026 05:13",
-      "published_ts": 1797657213,
-      "pillar": "Geopolitică & Marea Neagră",
-      "pillars_all": [
-        "Geopolitică & Marea Neagră",
-        "Logistică & Port Constanța"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
       "source": "Știri Agricole",
       "scope": "Național",
       "category": "Agricultură RO",
@@ -3275,6 +3257,27 @@
       "signal": "Neutru / Monitorizare →",
       "tone": "neutral",
       "severity": 40
+    },
+    {
+      "source": "BBC World Geopolitics",
+      "scope": "Internațional",
+      "category": "Internațional",
+      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+      "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+      "published": "19.12.2026 04:47",
+      "published_ts": 1797655667,
+      "pillar": "Energie & Inputuri",
+      "pillars_all": [
+        "Energie & Inputuri",
+        "Climă & Recolte"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 68
     },
     {
       "source": "Revista Ferma",
