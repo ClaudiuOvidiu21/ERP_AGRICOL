@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 06:40 UTC",
+  "updated_at": "19.12.2026 09:31 UTC",
   "fx": {
     "eur_ron": 5.3497,
     "eur_delta_pct": 0.01,
@@ -1906,27 +1906,27 @@
   },
   "polycrisis": {
     "pillar_scores": {
-      "Geopolitică & Marea Neagră": 42.8,
-      "Energie & Inputuri": 53.5,
-      "Macro & Valutar (EUR/RON)": 60.4,
-      "Climă & Recolte": 49.0,
-      "Logistică & Port Constanța": 55.7,
-      "Politici UE & Comerț": 56.3
+      "Geopolitică & Marea Neagră": 57.3,
+      "Energie & Inputuri": 45.1,
+      "Macro & Valutar (EUR/RON)": 61.2,
+      "Climă & Recolte": 43.9,
+      "Logistică & Port Constanța": 55.3,
+      "Politici UE & Comerț": 56.2
     },
-    "composite": 58.1,
-    "elevated_count": 3,
+    "composite": 61.9,
+    "elevated_count": 4,
     "regime": "Tensiune Ridicată"
   },
   "forecasts": {
-    "generated_at": "19.12.2026 06:40 UTC",
+    "generated_at": "19.12.2026 09:31 UTC",
     "methodology": "Model hibrid transparent: sentiment știri (agricultură, economie agrară, economie politică RO/UE) ponderat pe sensibilitatea fiecărei culturi + momentum bursier (MA20/MA60) + benzi de volatilitate istorică (±1σ).",
     "pillar_bias": {
-      "Geopolitică & Marea Neagră": 0.0,
+      "Geopolitică & Marea Neagră": 0.151,
       "Energie & Inputuri": 0.227,
-      "Macro & Valutar (EUR/RON)": 0.125,
-      "Climă & Recolte": 0.113,
-      "Logistică & Port Constanța": 0.068,
-      "Politici UE & Comerț": 0.045
+      "Macro & Valutar (EUR/RON)": 0.174,
+      "Climă & Recolte": 0.227,
+      "Logistică & Port Constanța": 0.052,
+      "Politici UE & Comerț": 0.109
     },
     "crops": {
       "grau": {
@@ -1935,60 +1935,60 @@
         "spot_est": 950.0,
         "spot_fob": 950.0,
         "news_count": 0,
-        "news_bias": 0.071,
+        "news_bias": 0.143,
         "momentum_pct": -8.25,
         "volatility_pct": 27.3,
         "sentiment": "Bearish (Scădere ↓)",
         "horizons": {
           "30d": {
-            "base_pct": -1.23,
-            "bull_pct": 6.41,
-            "bear_pct": -8.87,
-            "base_price": 938.0,
-            "bull_price": 1011.0,
-            "bear_price": 866.0,
-            "fob_base": 938.0
+            "base_pct": -0.9,
+            "bull_pct": 6.74,
+            "bear_pct": -8.54,
+            "base_price": 941.0,
+            "bull_price": 1014.0,
+            "bear_price": 869.0,
+            "fob_base": 941.0
           },
           "90d": {
-            "base_pct": -2.29,
-            "bull_pct": 11.36,
-            "bear_pct": -15.94,
-            "base_price": 928.0,
-            "bull_price": 1058.0,
-            "bear_price": 799.0,
-            "fob_base": 928.0
+            "base_pct": -1.67,
+            "bull_pct": 11.98,
+            "bear_pct": -15.32,
+            "base_price": 934.0,
+            "bull_price": 1064.0,
+            "bear_price": 804.0,
+            "fob_base": 934.0
           },
           "180d": {
-            "base_pct": -3.38,
-            "bull_pct": 16.27,
-            "bear_pct": -23.03,
-            "base_price": 918.0,
-            "bull_price": 1105.0,
-            "bear_price": 731.0,
-            "fob_base": 918.0
+            "base_pct": -2.46,
+            "bull_pct": 17.19,
+            "bear_pct": -22.11,
+            "base_price": 927.0,
+            "bull_price": 1113.0,
+            "bear_price": 740.0,
+            "fob_base": 927.0
           }
         },
         "drivers": [
           {
-            "title": "S-a prelungit cu 3 luni perioada de compensare de 85 de bani pentru fiecare litru de motorină",
+            "title": "Grupul bulgar Telelink Business Services achiziționează trei companii românești de IT: Linksoft, Cloud Perform și Beedigital",
+            "source": "Economedia",
+            "category": "Economie Agrară",
+            "tone": "bullish",
+            "pillar": "Geopolitică & Marea Neagră"
+          },
+          {
+            "title": "Rămâne Rusia fără bani? Subvenţiile acordate rafinăriilor ating niveluri record, punând presiune asupra bugetului",
             "source": "Economica.net",
             "category": "Economie Agrară",
             "tone": "bullish",
+            "pillar": "Geopolitică & Marea Neagră"
+          },
+          {
+            "title": "Lemken Solitair NT – tehnologie de semănat smart şi reglaje fără unelte",
+            "source": "Revista Ferma",
+            "category": "Agricultură RO",
+            "tone": "neutral",
             "pillar": "Logistică & Port Constanța"
-          },
-          {
-            "title": "Rusia amenință că va lua măsuri după ce Israelul a aprobat exporturi de tehnologie militară către Ucraina",
-            "source": "G4Media Economie",
-            "category": "Economie Politică",
-            "tone": "neutral",
-            "pillar": "Geopolitică & Marea Neagră"
-          },
-          {
-            "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-            "source": "BBC World Geopolitics",
-            "category": "Internațional",
-            "tone": "neutral",
-            "pillar": "Geopolitică & Marea Neagră"
           }
         ]
       },
@@ -1998,60 +1998,60 @@
         "spot_est": 850.0,
         "spot_fob": 850.0,
         "news_count": 0,
-        "news_bias": 0.078,
+        "news_bias": 0.146,
         "momentum_pct": -8.25,
         "volatility_pct": 27.3,
         "sentiment": "Bearish (Scădere ↓)",
         "horizons": {
           "30d": {
-            "base_pct": -1.2,
-            "bull_pct": 6.44,
-            "bear_pct": -8.84,
-            "base_price": 840.0,
-            "bull_price": 905.0,
-            "bear_price": 775.0,
-            "fob_base": 840.0
+            "base_pct": -0.88,
+            "bull_pct": 6.76,
+            "bear_pct": -8.52,
+            "base_price": 843.0,
+            "bull_price": 907.0,
+            "bear_price": 778.0,
+            "fob_base": 843.0
           },
           "90d": {
-            "base_pct": -2.23,
-            "bull_pct": 11.42,
-            "bear_pct": -15.88,
-            "base_price": 831.0,
-            "bull_price": 947.0,
-            "bear_price": 715.0,
-            "fob_base": 831.0
+            "base_pct": -1.64,
+            "bull_pct": 12.01,
+            "bear_pct": -15.29,
+            "base_price": 836.0,
+            "bull_price": 952.0,
+            "bear_price": 720.0,
+            "fob_base": 836.0
           },
           "180d": {
-            "base_pct": -3.29,
-            "bull_pct": 16.36,
-            "bear_pct": -22.94,
-            "base_price": 822.0,
-            "bull_price": 989.0,
-            "bear_price": 655.0,
-            "fob_base": 822.0
+            "base_pct": -2.42,
+            "bull_pct": 17.23,
+            "bear_pct": -22.07,
+            "base_price": 829.0,
+            "bull_price": 996.0,
+            "bear_price": 662.0,
+            "fob_base": 829.0
           }
         },
         "drivers": [
           {
-            "title": "S-a prelungit cu 3 luni perioada de compensare de 85 de bani pentru fiecare litru de motorină",
+            "title": "Grupul bulgar Telelink Business Services achiziționează trei companii românești de IT: Linksoft, Cloud Perform și Beedigital",
+            "source": "Economedia",
+            "category": "Economie Agrară",
+            "tone": "bullish",
+            "pillar": "Geopolitică & Marea Neagră"
+          },
+          {
+            "title": "Rămâne Rusia fără bani? Subvenţiile acordate rafinăriilor ating niveluri record, punând presiune asupra bugetului",
             "source": "Economica.net",
             "category": "Economie Agrară",
             "tone": "bullish",
+            "pillar": "Geopolitică & Marea Neagră"
+          },
+          {
+            "title": "Lemken Solitair NT – tehnologie de semănat smart şi reglaje fără unelte",
+            "source": "Revista Ferma",
+            "category": "Agricultură RO",
+            "tone": "neutral",
             "pillar": "Logistică & Port Constanța"
-          },
-          {
-            "title": "Rusia amenință că va lua măsuri după ce Israelul a aprobat exporturi de tehnologie militară către Ucraina",
-            "source": "G4Media Economie",
-            "category": "Economie Politică",
-            "tone": "neutral",
-            "pillar": "Geopolitică & Marea Neagră"
-          },
-          {
-            "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-            "source": "BBC World Geopolitics",
-            "category": "Internațional",
-            "tone": "neutral",
-            "pillar": "Geopolitică & Marea Neagră"
           }
         ]
       },
@@ -2061,58 +2061,58 @@
         "spot_est": 950.0,
         "spot_fob": 950.0,
         "news_count": 0,
-        "news_bias": 0.088,
+        "news_bias": 0.16,
         "momentum_pct": -3.52,
         "volatility_pct": 22.5,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": -0.26,
-            "bull_pct": 6.05,
-            "bear_pct": -6.57,
-            "base_price": 948.0,
-            "bull_price": 1007.0,
-            "bear_price": 888.0,
-            "fob_base": 948.0
+            "base_pct": 0.07,
+            "bull_pct": 6.38,
+            "bear_pct": -6.24,
+            "base_price": 951.0,
+            "bull_price": 1011.0,
+            "bear_price": 891.0,
+            "fob_base": 951.0
           },
           "90d": {
-            "base_pct": -0.48,
-            "bull_pct": 10.78,
-            "bear_pct": -11.74,
-            "base_price": 945.0,
-            "bull_price": 1052.0,
-            "bear_price": 838.0,
-            "fob_base": 945.0
+            "base_pct": 0.14,
+            "bull_pct": 11.4,
+            "bear_pct": -11.12,
+            "base_price": 951.0,
+            "bull_price": 1058.0,
+            "bear_price": 844.0,
+            "fob_base": 951.0
           },
           "180d": {
-            "base_pct": -0.71,
-            "bull_pct": 15.51,
-            "bear_pct": -16.93,
-            "base_price": 943.0,
-            "bull_price": 1097.0,
-            "bear_price": 789.0,
-            "fob_base": 943.0
+            "base_pct": 0.21,
+            "bull_pct": 16.43,
+            "bear_pct": -16.01,
+            "base_price": 952.0,
+            "bull_price": 1106.0,
+            "bear_price": 798.0,
+            "fob_base": 952.0
           }
         },
         "drivers": [
           {
-            "title": "S-a prelungit cu 3 luni perioada de compensare de 85 de bani pentru fiecare litru de motorină",
-            "source": "Economica.net",
-            "category": "Economie Agrară",
-            "tone": "bullish",
+            "title": "Lemken Solitair NT – tehnologie de semănat smart şi reglaje fără unelte",
+            "source": "Revista Ferma",
+            "category": "Agricultură RO",
+            "tone": "neutral",
             "pillar": "Logistică & Port Constanța"
           },
           {
-            "title": "Autostrada Moldovei A7: Încă 30 de kilometri ar putea fi dați în trafic miercuri. Recepția ar putea fi încheiată marți",
-            "source": "Economica.net",
+            "title": "Bucuresti.ro - Cât cheltuiește STB ca să-i prindă pe călătorii fără bilet",
+            "source": "Profit.ro",
             "category": "Economie Agrară",
             "tone": "neutral",
             "pillar": "Logistică & Port Constanța"
           },
           {
-            "title": "Wizz Air reia zborurile directe între Cluj-Napoca și București, după o pauză de opt ani",
-            "source": "Economedia",
-            "category": "Economie Agrară",
+            "title": "Atenționare de călătorie pentru Portugalia, transmisă de MAE: Greve la companiile aeriene Ryanair și easyJet",
+            "source": "G4Media Economie",
+            "category": "Economie Politică",
             "tone": "neutral",
             "pillar": "Logistică & Port Constanța"
           }
@@ -2124,58 +2124,58 @@
         "spot_est": 2400.0,
         "spot_fob": 2400.0,
         "news_count": 0,
-        "news_bias": 0.091,
+        "news_bias": 0.169,
         "momentum_pct": 0.63,
         "volatility_pct": 17.0,
-        "sentiment": "Neutru / Lateral →",
+        "sentiment": "Bullish (Creștere ↑)",
         "horizons": {
           "30d": {
-            "base_pct": 0.54,
-            "bull_pct": 5.3,
-            "bear_pct": -4.22,
-            "base_price": 2413.0,
-            "bull_price": 2527.0,
-            "bear_price": 2299.0,
-            "fob_base": 2413.0
+            "base_pct": 0.9,
+            "bull_pct": 5.66,
+            "bear_pct": -3.86,
+            "base_price": 2422.0,
+            "bull_price": 2536.0,
+            "bear_price": 2307.0,
+            "fob_base": 2422.0
           },
           "90d": {
-            "base_pct": 1.01,
-            "bull_pct": 9.51,
-            "bear_pct": -7.49,
-            "base_price": 2424.0,
-            "bull_price": 2628.0,
-            "bear_price": 2220.0,
-            "fob_base": 2424.0
+            "base_pct": 1.68,
+            "bull_pct": 10.18,
+            "bear_pct": -6.82,
+            "base_price": 2440.0,
+            "bull_price": 2644.0,
+            "bear_price": 2236.0,
+            "fob_base": 2440.0
           },
           "180d": {
-            "base_pct": 1.48,
-            "bull_pct": 13.72,
-            "bear_pct": -10.76,
-            "base_price": 2436.0,
-            "bull_price": 2729.0,
-            "bear_price": 2142.0,
-            "fob_base": 2436.0
+            "base_pct": 2.47,
+            "bull_pct": 14.71,
+            "bear_pct": -9.77,
+            "base_price": 2459.0,
+            "bull_price": 2753.0,
+            "bear_price": 2166.0,
+            "fob_base": 2459.0
           }
         },
         "drivers": [
           {
-            "title": "Rusia amenință că va lua măsuri după ce Israelul a aprobat exporturi de tehnologie militară către Ucraina",
-            "source": "G4Media Economie",
-            "category": "Economie Politică",
-            "tone": "neutral",
+            "title": "Grupul bulgar Telelink Business Services achiziționează trei companii românești de IT: Linksoft, Cloud Perform și Beedigital",
+            "source": "Economedia",
+            "category": "Economie Agrară",
+            "tone": "bullish",
             "pillar": "Geopolitică & Marea Neagră"
           },
           {
-            "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-            "source": "BBC World Geopolitics",
-            "category": "Internațional",
-            "tone": "neutral",
+            "title": "Rămâne Rusia fără bani? Subvenţiile acordate rafinăriilor ating niveluri record, punând presiune asupra bugetului",
+            "source": "Economica.net",
+            "category": "Economie Agrară",
+            "tone": "bullish",
             "pillar": "Geopolitică & Marea Neagră"
           },
           {
-            "title": "Vinzi ouă, lapte sau miere din gospodărie: înregistrarea DSVSA, cantitățile permise și tariful de la 14 lei",
-            "source": "Știri Agricole",
-            "category": "Agricultură RO",
+            "title": "Washingtonul a autorizat vânzarea de armament de 7 miliarde de dolari către Israel",
+            "source": "Economica.net",
+            "category": "Economie Agrară",
             "tone": "neutral",
             "pillar": "Geopolitică & Marea Neagră"
           }
@@ -2187,37 +2187,37 @@
         "spot_est": 2300.0,
         "spot_fob": 2300.0,
         "news_count": 0,
-        "news_bias": 0.114,
+        "news_bias": 0.181,
         "momentum_pct": 0.63,
         "volatility_pct": 18.0,
-        "sentiment": "Neutru / Lateral →",
+        "sentiment": "Bullish (Creștere ↑)",
         "horizons": {
           "30d": {
-            "base_pct": 0.64,
-            "bull_pct": 5.68,
-            "bear_pct": -4.4,
-            "base_price": 2315.0,
-            "bull_price": 2431.0,
-            "bear_price": 2199.0,
-            "fob_base": 2315.0
+            "base_pct": 0.95,
+            "bull_pct": 5.99,
+            "bear_pct": -4.09,
+            "base_price": 2322.0,
+            "bull_price": 2438.0,
+            "bear_price": 2206.0,
+            "fob_base": 2322.0
           },
           "90d": {
-            "base_pct": 1.2,
-            "bull_pct": 10.2,
-            "bear_pct": -7.8,
-            "base_price": 2328.0,
-            "bull_price": 2535.0,
-            "bear_price": 2121.0,
-            "fob_base": 2328.0
+            "base_pct": 1.77,
+            "bull_pct": 10.77,
+            "bear_pct": -7.23,
+            "base_price": 2341.0,
+            "bull_price": 2548.0,
+            "bear_price": 2134.0,
+            "fob_base": 2341.0
           },
           "180d": {
-            "base_pct": 1.76,
-            "bull_pct": 14.72,
-            "bear_pct": -11.2,
-            "base_price": 2340.0,
-            "bull_price": 2639.0,
-            "bear_price": 2042.0,
-            "fob_base": 2340.0
+            "base_pct": 2.61,
+            "bull_pct": 15.57,
+            "bear_pct": -10.35,
+            "base_price": 2360.0,
+            "bull_price": 2658.0,
+            "bear_price": 2062.0,
+            "fob_base": 2360.0
           }
         },
         "drivers": [
@@ -2229,16 +2229,16 @@
             "pillar": "Energie & Inputuri"
           },
           {
-            "title": "Decizia unei primării: Fermierii care nu și-au vaccinat oile nu mai au acces la pășunile comunei!",
-            "source": "Agrointeligența",
-            "category": "Agricultură RO",
+            "title": "Un nou parc eolian livrează energie electrică în rețea. Cei aproape 100 MW ai proiectului Ansthall din Galați au intrat în probe",
+            "source": "Economica.net",
+            "category": "Economie Agrară",
             "tone": "neutral",
             "pillar": "Energie & Inputuri"
           },
           {
-            "title": "Grupul românesc Simtel își extinde afacerile în Italia: două centrale agrivoltaice la cheie în Sicilia – Contracte de 30 mil. € în mai puțin de șase luni",
-            "source": "CursDeGuvernare",
-            "category": "Economie Politică",
+            "title": "Decizia unei primării: Fermierii care nu și-au vaccinat oile nu mai au acces la pășunile comunei!",
+            "source": "Agrointeligența",
+            "category": "Agricultură RO",
             "tone": "neutral",
             "pillar": "Energie & Inputuri"
           }
@@ -2250,37 +2250,37 @@
         "spot_est": 200.0,
         "spot_fob": 200.0,
         "news_count": 0,
-        "news_bias": 0.123,
+        "news_bias": 0.179,
         "momentum_pct": 0.0,
         "volatility_pct": 10.0,
-        "sentiment": "Neutru / Lateral →",
+        "sentiment": "Bullish (Creștere ↑)",
         "horizons": {
           "30d": {
-            "base_pct": 0.57,
-            "bull_pct": 3.37,
-            "bear_pct": -2.23,
-            "base_price": 201.0,
+            "base_pct": 0.83,
+            "bull_pct": 3.63,
+            "bear_pct": -1.97,
+            "base_price": 202.0,
             "bull_price": 207.0,
             "bear_price": 196.0,
-            "fob_base": 201.0
-          },
-          "90d": {
-            "base_pct": 1.05,
-            "bull_pct": 6.05,
-            "bear_pct": -3.95,
-            "base_price": 202.0,
-            "bull_price": 212.0,
-            "bear_price": 192.0,
             "fob_base": 202.0
           },
-          "180d": {
-            "base_pct": 1.55,
-            "bull_pct": 8.75,
-            "bear_pct": -5.65,
+          "90d": {
+            "base_pct": 1.53,
+            "bull_pct": 6.53,
+            "bear_pct": -3.47,
             "base_price": 203.0,
-            "bull_price": 217.0,
-            "bear_price": 189.0,
+            "bull_price": 213.0,
+            "bear_price": 193.0,
             "fob_base": 203.0
+          },
+          "180d": {
+            "base_pct": 2.26,
+            "bull_pct": 9.46,
+            "bear_pct": -4.94,
+            "base_price": 205.0,
+            "bull_price": 219.0,
+            "bear_price": 190.0,
+            "fob_base": 205.0
           }
         },
         "drivers": [
@@ -2313,37 +2313,37 @@
         "spot_est": 1300.0,
         "spot_fob": 1300.0,
         "news_count": 0,
-        "news_bias": 0.092,
+        "news_bias": 0.156,
         "momentum_pct": 0.0,
         "volatility_pct": 12.0,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": 0.43,
-            "bull_pct": 3.79,
-            "bear_pct": -2.93,
-            "base_price": 1306.0,
-            "bull_price": 1349.0,
-            "bear_price": 1262.0,
-            "fob_base": 1306.0
+            "base_pct": 0.72,
+            "bull_pct": 4.08,
+            "bear_pct": -2.64,
+            "base_price": 1309.0,
+            "bull_price": 1353.0,
+            "bear_price": 1266.0,
+            "fob_base": 1309.0
           },
           "90d": {
-            "base_pct": 0.79,
-            "bull_pct": 6.79,
-            "bear_pct": -5.21,
-            "base_price": 1310.0,
-            "bull_price": 1388.0,
-            "bear_price": 1232.0,
-            "fob_base": 1310.0
+            "base_pct": 1.34,
+            "bull_pct": 7.34,
+            "bear_pct": -4.66,
+            "base_price": 1317.0,
+            "bull_price": 1395.0,
+            "bear_price": 1239.0,
+            "fob_base": 1317.0
           },
           "180d": {
-            "base_pct": 1.16,
-            "bull_pct": 9.8,
-            "bear_pct": -7.48,
-            "base_price": 1315.0,
-            "bull_price": 1427.0,
-            "bear_price": 1203.0,
-            "fob_base": 1315.0
+            "base_pct": 1.98,
+            "bull_pct": 10.62,
+            "bear_pct": -6.66,
+            "base_price": 1326.0,
+            "bull_price": 1438.0,
+            "bear_price": 1213.0,
+            "fob_base": 1326.0
           }
         },
         "drivers": [
@@ -2362,9 +2362,9 @@
             "pillar": "Politici UE & Comerț"
           },
           {
-            "title": "Opinii: Industria auto riscă să ajungă la muzeu înainte să i se termine povestea la cinema",
-            "source": "Profit.ro",
-            "category": "Economie Agrară",
+            "title": "Cooperativele agricole din Franţa se unesc pentru a deveni mai puternice",
+            "source": "Revista Ferma",
+            "category": "Agricultură RO",
             "tone": "neutral",
             "pillar": "Politici UE & Comerț"
           }
@@ -2376,37 +2376,37 @@
         "spot_est": 900.0,
         "spot_fob": 900.0,
         "news_count": 0,
-        "news_bias": 0.127,
+        "news_bias": 0.191,
         "momentum_pct": 0.0,
         "volatility_pct": 19.0,
-        "sentiment": "Neutru / Lateral →",
+        "sentiment": "Bullish (Creștere ↑)",
         "horizons": {
           "30d": {
-            "base_pct": 0.59,
-            "bull_pct": 5.91,
-            "bear_pct": -4.73,
-            "base_price": 905.0,
-            "bull_price": 953.0,
-            "bear_price": 857.0,
-            "fob_base": 905.0
+            "base_pct": 0.88,
+            "bull_pct": 6.2,
+            "bear_pct": -4.44,
+            "base_price": 908.0,
+            "bull_price": 956.0,
+            "bear_price": 860.0,
+            "fob_base": 908.0
           },
           "90d": {
-            "base_pct": 1.09,
-            "bull_pct": 10.59,
-            "bear_pct": -8.41,
-            "base_price": 910.0,
-            "bull_price": 995.0,
-            "bear_price": 824.0,
-            "fob_base": 910.0
+            "base_pct": 1.64,
+            "bull_pct": 11.14,
+            "bear_pct": -7.86,
+            "base_price": 915.0,
+            "bull_price": 1000.0,
+            "bear_price": 829.0,
+            "fob_base": 915.0
           },
           "180d": {
-            "base_pct": 1.6,
-            "bull_pct": 15.28,
-            "bear_pct": -12.08,
-            "base_price": 914.0,
-            "bull_price": 1038.0,
-            "bear_price": 791.0,
-            "fob_base": 914.0
+            "base_pct": 2.41,
+            "bull_pct": 16.09,
+            "bear_pct": -11.27,
+            "base_price": 922.0,
+            "bull_price": 1045.0,
+            "bear_price": 799.0,
+            "fob_base": 922.0
           }
         },
         "drivers": [
@@ -2418,16 +2418,16 @@
             "pillar": "Energie & Inputuri"
           },
           {
-            "title": "Decizia unei primării: Fermierii care nu și-au vaccinat oile nu mai au acces la pășunile comunei!",
-            "source": "Agrointeligența",
-            "category": "Agricultură RO",
+            "title": "Un nou parc eolian livrează energie electrică în rețea. Cei aproape 100 MW ai proiectului Ansthall din Galați au intrat în probe",
+            "source": "Economica.net",
+            "category": "Economie Agrară",
             "tone": "neutral",
             "pillar": "Energie & Inputuri"
           },
           {
-            "title": "Grupul românesc Simtel își extinde afacerile în Italia: două centrale agrivoltaice la cheie în Sicilia – Contracte de 30 mil. € în mai puțin de șase luni",
-            "source": "CursDeGuvernare",
-            "category": "Economie Politică",
+            "title": "Decizia unei primării: Fermierii care nu și-au vaccinat oile nu mai au acces la pășunile comunei!",
+            "source": "Agrointeligența",
+            "category": "Agricultură RO",
             "tone": "neutral",
             "pillar": "Energie & Inputuri"
           }
@@ -2437,14 +2437,97 @@
   },
   "news": [
     {
+      "source": "G4Media Economie",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "ISE: Aplicația care ar putea să elibereze online permisele pescarilor din Delta Dunării, realizată cu fonduri europene, stă nefolosită de doi ani / Guvernatorul Deltei: ARBDD nu are nici acum cadrul legal",
+      "summary": "Pescarii comerciali din România își pot obține de aproape doi ani permisele, licențele și autorizațiile de pescuit fără să mai meargă la ghișeu, prin intermediul unei platforme online dezvoltate de Guvern cu fonduri euro...",
+      "link": "https://www.g4media.ro/ise-aplicatia-care-ar-putea-sa-elibereze-online-permisele-pescarilor-din-delta-dunarii-sta-nefolosita-de-doi-ani-guvernatorul-deltei-arbdd-nu-are-nici-acum-cadrul-legal.html",
+      "published": "19.12.2026 09:22",
+      "published_ts": 1797672131,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)",
+        "Geopolitică & Marea Neagră"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Revista Ferma",
+      "scope": "Național",
+      "category": "Agricultură RO",
+      "title": "Lemken Solitair NT – tehnologie de semănat smart şi reglaje fără unelte",
+      "summary": "Lemken Solitair NT &#8211; tehnologie de semănat smart şi reglaje fără unelte Cunoscută în special pentru utilajele de prelucrare convenţională a solului, Lemken a făcut un pas important spre agricultura conservativă. &#...",
+      "link": "https://revista-ferma.ro/lemken-solitair-nt-tehnologie-de-semanat-smart-si-reglaje-fara-unelte/",
+      "published": "19.12.2026 09:09",
+      "published_ts": 1797671363,
+      "pillar": "Logistică & Port Constanța",
+      "pillars_all": [
+        "Logistică & Port Constanța",
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
       "source": "Profit.ro",
       "scope": "Național",
       "category": "Economie Agrară",
-      "title": "Opinii: Industria auto riscă să ajungă la muzeu înainte să i se termine povestea la cinema",
-      "summary": "Există o ironie a istoriei: uneori, până să apuce cineva să-i scrie trecutul, o industrie începe deja să-l trăiască.",
-      "link": "https://www.profit.ro/opinii/opinii-industria-auto-risca-sa-ajunga-la-muzeu-inainte-sa-i-se-termine-povestea-la-cinema-23068184?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "published": "19.12.2026 06:30",
-      "published_ts": 1797661800,
+      "title": "Bucuresti.ro - Cât cheltuiește STB ca să-i prindă pe călătorii fără bilet",
+      "summary": "Societatea de Transport București (STB) a cheltuit În 2 ani și 8 luni aproape 51 de milioane de lei cu salariile controlorilor și a încasat doar 15,4 milioane de lei, fără TVA, din suprataxele aplicate călătorilor prinși...",
+      "link": "https://www.profit.ro/de-weekend/bucuresti-ro-cat-cheltuieste-stb-ca-sa-i-prinda-pe-calatorii-fara-bilet-23067206?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "published": "19.12.2026 09:03",
+      "published_ts": 1797670980,
+      "pillar": "Logistică & Port Constanța",
+      "pillars_all": [
+        "Logistică & Port Constanța",
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "G4Media Economie",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Atenționare de călătorie pentru Portugalia, transmisă de MAE: Greve la companiile aeriene Ryanair și easyJet",
+      "summary": "Ministerul Afacerilor Externe (MAE) a emis sâmbătă o atenționare de călătorie pentru românii care se află, tranzitează sau intenționează să ajungă în Portugalia, în contextul unor greve anunțate în rândul personalului co...",
+      "link": "https://www.g4media.ro/atentionare-de-calatorie-pentru-portugalia-transmisa-de-mae-greve-la-companiile-aeriene-ryanair-si-easyjet.html",
+      "published": "19.12.2026 09:02",
+      "published_ts": 1797670957,
+      "pillar": "Logistică & Port Constanța",
+      "pillars_all": [
+        "Logistică & Port Constanța"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Revista Ferma",
+      "scope": "Național",
+      "category": "Agricultură RO",
+      "title": "Cooperativele agricole din Franţa se unesc pentru a deveni mai puternice",
+      "summary": "Cooperativele agricole din Franţa se unesc pentru a deveni mai puternice Agricultura franceză traversează un nou val de consolidare, în care cooperativele agricole îşi unesc forţele pentru a face faţă concurenţei, [&#823...",
+      "link": "https://revista-ferma.ro/cooperativele-agricole-din-franta-se-unesc-pentru-a-deveni-mai-puternice/",
+      "published": "19.12.2026 09:02",
+      "published_ts": 1797670945,
       "pillar": "Politici UE & Comerț",
       "pillars_all": [
         "Politici UE & Comerț"
@@ -2457,18 +2540,485 @@
       "severity": 40
     },
     {
+      "source": "Economedia",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Outcome1.AI, startup-ul care dezvoltă angajați digitali, atrage o investiție de 350.000 de euro de la BCR Seed Starter",
+      "summary": "Outcome1.AI, startup-ul european de Frontier AI fondat de Bogdan Putinică și Alex Balint, a inchis o nouă investiție de 350.000 de euro din partea BCR Seed Starter, vehiculul de corporate venture capital al Băncii Comerc...",
+      "link": "https://economedia.ro/outcome1-ai-startup-ul-care-dezvolta-angajati-digitali-atrage-o-investitie-de-350-000-de-euro-de-la-bcr-seed-starter.html",
+      "published": "19.12.2026 09:00",
+      "published_ts": 1797670836,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "AgroTV România",
+      "scope": "Național",
+      "category": "Agricultură RO",
+      "title": "Cine plătește impozitul pe casa părinților decedați?",
+      "summary": "Amânarea dezbaterii moștenirii nu suspendă obligațiile fiscale, iar întârzierile la plată pot atrage majorări. Moștenitorii care finalizează succesiunea după doi ani de la deces trebuie să achite un impozit de 1% din val...",
+      "link": "https://agro-tv.ro/cine-plateste-impozitul-pe-casa-parintilor-decedati/",
+      "published": "19.12.2026 09:00",
+      "published_ts": 1797670817,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Profit.ro",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Impozitul local pe spectacole culturale, propus să fie eliminat și păstrat doar pentru evenimentele sportive - proiect",
+      "summary": "Impozitul local pe spectacole pentru sectorul cultural și de divertisment ar urma să fie eliminat și păstrat doar pentru evenimentele sportive, potrivit unei inițiative legislative consultate de Profit.ro.",
+      "link": "https://www.profit.ro/perspective/schimbari-legislative-pentru-firme/impozitul-local-pe-spectacole-culturale-propus-sa-fie-eliminat-si-pastrat-doar-pentru-evenimentele-sportive-proiect-23068665?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "published": "19.12.2026 08:46",
+      "published_ts": 1797669960,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)",
+        "Logistică & Port Constanța"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "G4Media Economie",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Peste 50 de milioane de euro alocați de Comisia Europeană pentru cercetătorii europeni / Instituțiile participante trebuie să își asume continuarea angajării cercetătorilor și după încheierea finanțării europene",
+      "summary": "Comisia Europeană alocă 51,32 milioane de euro, în 2027, pentru atragerea cercetătorilor postdoctorali și susținerea carierelor științifice, prin programul „MSCA Choose Europe for Science”. Beneficiarii pot primi până la...",
+      "link": "https://www.g4media.ro/peste-50-de-milioane-de-euro-pentru-cercetatorii-europeni-institutiile-participante-trebuie-sa-isi-asume-continuarea-angajarii-cercetatorilor-si-dupa-incheierea-finantarii-europene.html",
+      "published": "19.12.2026 08:31",
+      "published_ts": 1797669083,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)",
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Economedia",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Grupul bulgar Telelink Business Services achiziționează trei companii românești de IT: Linksoft, Cloud Perform și Beedigital",
+      "summary": "Compania Telelink Business Services Group AD (TBS), listată la Bursa de Valori din Bulgaria, a achiziționat Linksoft BSD SRL, Cloud Perform Software SRL și Beedigital Solutions SRL de la fondatorii acestora. RTPR a asist...",
+      "link": "https://economedia.ro/grupul-bulgar-telelink-business-services-achizitioneaza-trei-companii-romanesti-de-it-linksoft-cloud-perform-si-beedigital.html",
+      "published": "19.12.2026 08:30",
+      "published_ts": 1797669057,
+      "pillar": "Geopolitică & Marea Neagră",
+      "pillars_all": [
+        "Geopolitică & Marea Neagră"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 68
+    },
+    {
+      "source": "Profit.ro",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Hit.ro - Apple declară oficial învechite două modele iPhone foarte cunoscute",
+      "summary": "Apple a decis să retragă definitiv suportul oficial pentru reparațiile a două modele iPhone care au fost foarte populare, inclusiv în România.",
+      "link": "https://www.profit.ro/povesti-cu-profit/it-c/hit-ro-apple-declara-oficial-invechite-doua-modele-iphone-foarte-cunoscute-23067191?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "published": "19.12.2026 08:28",
+      "published_ts": 1797668880,
+      "pillar": "Logistică & Port Constanța",
+      "pillars_all": [
+        "Logistică & Port Constanța"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
       "source": "Economica.net",
       "scope": "Național",
       "category": "Economie Agrară",
-      "title": "S-a prelungit cu 3 luni perioada de compensare de 85 de bani pentru fiecare litru de motorină",
-      "summary": "Guvernul a aprobat o hotărâre prin care prelungeşte cu trei luni perioada de acordare a compensării de 85 de bani pentru fiecare litru de motorină achiziţionată de transportatorii rutieri.",
-      "link": "https://www.economica.net/s-a-prelungit-cu-3-luni-perioada-de-compensare-de-85-de-bani-pentru-fiecare-litru-de-motorina_1006624.html",
-      "published": "19.12.2026 06:27",
-      "published_ts": 1797661650,
+      "title": "Washingtonul a autorizat vânzarea de armament de 7 miliarde de dolari către Israel",
+      "summary": "Guvernul american a autorizat vineri vânzarea de armament către Israel în sumă totală de aproape 7 miliarde de dolari, afirmă New York Times şi o senatoare americană, relatează AFP, transmite Agerpres.",
+      "link": "https://www.economica.net/washingtonul-a-autorizat-vanzarea-de-armament-de-7-miliarde-de-dolari-catre-israel_1006647.html",
+      "published": "19.12.2026 08:27",
+      "published_ts": 1797668853,
+      "pillar": "Geopolitică & Marea Neagră",
+      "pillars_all": [
+        "Geopolitică & Marea Neagră",
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Economedia",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "BID deschide un apel de interes pentru bănci și IFN-uri pentru a implementa BID Agri, dedicat finanțării agriculturii",
+      "summary": "Banca de Investiții și Dezvoltare (BID) deschide apelul de exprimare a interesului pentru băncile comerciale și instituțiile financiare nebancare care doresc să implementeze BID Agri, un nou instrument de garanție de por...",
+      "link": "https://economedia.ro/bid-deschide-un-apel-de-interes-pentru-banci-si-ifn-uri-pentru-a-implementa-bid-agri-dedicat-finantarii-agriculturii.html",
+      "published": "19.12.2026 08:00",
+      "published_ts": 1797667221,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 68
+    },
+    {
+      "source": "Economica.net",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Guvernul a suplimentat cu 160.000 de lei bugetul Avocatului Poporului",
+      "summary": "Guvernul a aprobat vineri suplimentarea bugetului Avocatului Poporului cu 160.000 lei, din Fondul de rezervă bugetară, pentru asigurarea resurselor financiare necesare funcţionării instituţiei până la sfârşitul acestui a...",
+      "link": "https://www.economica.net/guvernul-a-suplimentat-cu-160-000-de-lei-bugetul-avocatului-poporului_1006639.html",
+      "published": "19.12.2026 07:54",
+      "published_ts": 1797666844,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "CursDeGuvernare",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Ministrul Finanțelor, despre bugetul anului 2027: „Prin decizie politică, zona socială a fost prioritizată, vom adapta zona de investiții”",
+      "summary": "Actualul guvern prioritizează ”zona socială”, iar acest lucru se va reflecta și în bugetul pentru anul viitor, în care investițiile, în scădere, trebuie adaptate ”astfel încât ajustarea (fiscală) să-și atingă scopul și s...",
+      "link": "https://cursdeguvernare.ro/guvernul-niculescu-prioritizeaza-cheltuielile-sociale-investitiile-scad.html",
+      "published": "19.12.2026 07:45",
+      "published_ts": 1797666359,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune scădere preț ↓",
+      "tone": "bearish",
+      "severity": 63
+    },
+    {
+      "source": "Economica.net",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Guvernul a aprobat repartizarea a peste 192 de milioane de lei către 74 de instituții de cultură",
+      "summary": "Guvernul a aprobat, vineri, repartizarea sumei de 192,59 de milioane de lei către 49 de unităţi administrativ-teritoriale din 34 de judeţe, transmite Agerpres.",
+      "link": "https://www.economica.net/guvernul-a-aprobat-repartizarea-a-peste-192-de-milioane-de-lei-catre-74-de-institutii-de-cultura_1006637.html",
+      "published": "19.12.2026 07:42",
+      "published_ts": 1797666178,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Economedia",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Dezvoltatorul de mâini bionice Origin BCI a atras o finanțare de aproape 250.000 de euro de la Nucleo Ventures",
+      "summary": "Origin BCI, startup românesc care dezvoltă mâini bionice cu simț tactil, a atras o finanțare de până la 250.000 de euro de la Nucleo Ventures. Din această sumă, 100.000 de euro sunt grant catalitic, nerambursabil, iar 15...",
+      "link": "https://economedia.ro/dezvoltatorul-de-maini-bionice-origin-bci-a-atras-o-finantare-de-aproape-250-000-de-euro-de-la-nucleo-ventures.html",
+      "published": "19.12.2026 07:30",
+      "published_ts": 1797665423,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "G4Media Economie",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Capitalizarea bursieră a Anthropic depășește 2 trilioane de dolari după ce acțiunile sale au crescut cu 12%",
+      "summary": "Acțiunile Anthropic au încheiat ședința de tranzacționare de vineri în creștere cu 12%, propulsând capitalizarea bursieră a companiei de inteligență artificială peste pragul de 2 trilioane de dolari pentru prima dată, tr...",
+      "link": "https://www.g4media.ro/capitalizarea-bursiera-a-anthropic-depaseste-2-trilioane-de-dolari-dupa-ce-actiunile-sale-au-crescut-cu-12.html",
+      "published": "19.12.2026 07:27",
+      "published_ts": 1797665257,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 80
+    },
+    {
+      "source": "BBC World Geopolitics",
+      "scope": "Internațional",
+      "category": "Internațional",
+      "title": "US says thousands of Somali refugees could be deported",
+      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "published": "19.12.2026 07:27",
+      "published_ts": 1797665243,
+      "pillar": "Logistică & Port Constanța",
+      "pillars_all": [
+        "Logistică & Port Constanța"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Economica.net",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Un nou parc eolian livrează energie electrică în rețea. Cei aproape 100 MW ai proiectului Ansthall din Galați au intrat în probe",
+      "summary": "Parcul eolian Ansthall de 96 MW, construit de dezvoltatorul suedez OX2 pentru grecii de a Helleniq Renewables, a început să producă energie electrică, potrivit unui anunț al OX2.",
+      "link": "https://www.economica.net/un-nou-parc-eolian-livreaza-energie-electrica-in-retea-cei-aproape-100-mw-ai-proiectului-ansthall-din-galati-au-intrat-in-probe_1006412.html",
+      "published": "19.12.2026 07:21",
+      "published_ts": 1797664894,
+      "pillar": "Energie & Inputuri",
+      "pillars_all": [
+        "Energie & Inputuri"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "CursDeGuvernare",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Ordonanța trenuleț, adoptată. Impactul – 8,8 mld. lei, echivalentul a 0,4% din PIB. Ministrul Nazare: Bugetul 2027 e construit pe un deficit de 5,3% din PIB",
+      "summary": "Ordonanţa trenuleț privind măsurile fiscal-bugetare, cu un impact de 8,8 miliarde de lei, respectiv 0,4% din PIB, a fost adoptată în ședința de vineri seara, a anunţat ministrul Finanţelor, Alexandru Nazare, în briefingu...",
+      "link": "https://cursdeguvernare.ro/ordonanta-trenulet-adoptata-impactul.html",
+      "published": "19.12.2026 07:20",
+      "published_ts": 1797664837,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)",
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 68
+    },
+    {
+      "source": "CursDeGuvernare",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Subvenția de 85 de bani la fiecare litru de motorină, prelungită încă 3 luni",
+      "summary": "Guvernul a aprobat o hotărâre prin care prelungeşte cu trei luni perioada de acordare a compensării de 85 de bani pentru fiecare litru de motorină achiziţionată de transportatorii rutieri. Bugetul total al schemei de aju...",
+      "link": "https://cursdeguvernare.ro/subventia-85-bani-litrul-motorina-prelungita-inca-3-luni.html",
+      "published": "19.12.2026 07:15",
+      "published_ts": 1797664504,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)",
+        "Logistică & Port Constanța"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 68
+    },
+    {
+      "source": "CursDeGuvernare",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Strategia de prevenire și combatere a extremismului violent, aprobată – încearcă să împiedice radicalizarea și să dezvolte competențele de identificare a dezinformării",
+      "summary": "Guvernul a aprobat vineri Strategia națională pentru prevenirea și combaterea extremismului violent, precum și constituirea Comitetului interministerial ce va asigura coordonarea și monitorizarea implementării Strategiei...",
+      "link": "https://cursdeguvernare.ro/strategia-pentru-prevenirea-si-combaterea-extremismului-violent-aprobata.html",
+      "published": "19.12.2026 07:10",
+      "published_ts": 1797664254,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Profit.ro",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Vinul zilei: un roșu sec românesc, cu arome de fructe și condimente, textură catifelată și aciditate vioaie. Un cupaj de Pinot Noir, Cabernet Sauvignon și Merlot, potrivit alături de brânzeturi sau preparate din miel, pui și vită",
+      "summary": "Recomandarea de astăzi, Navicella Roșu 2022, este un vin roșu sec de la Crama Jelna, obținut din Pinot Noir, Cabernet Sauvignon și Merlot.",
+      "link": "https://www.profit.ro/povesti-cu-profit/retail/vinul-zilei-rosu-sec-romanesc-arome-fructe-condimente-textura-catifelata-aciditate-vioaie-cupaj-pinot-noir-cabernet-sauvignon-merlot-potrivit-alaturi-branzeturi-preparate-miel-pui-vita-23066936?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "published": "19.12.2026 07:05",
+      "published_ts": 1797663900,
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Profit.ro",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "FOTO Armata Franței și-a cumpărat Dacia Bigster 4x4 pentru Operațiunea Sentinelle. Franța pune umărul la sprijinirea uzinei Dacia Mioveni, cu o achiziție importantă de SUV-uri",
+      "summary": "Franța pune umărul la sprijinirea uzinei Dacia Mioveni, cu o achiziție importantă de SUV-uri Dacia Bigster. Mașinile au motorizarea „Tribrid” cu tracțiune 4x4 și GPL, relevă datele Profit.ro.",
+      "link": "https://www.profit.ro/povesti-cu-profit/auto-transporturi/foto-armata-frantei-si-a-cumparat-dacia-bigster-4x4-pentru-operatiunea-sentinelle-franta-pune-umarul-la-sprijinirea-uzinei-dacia-mioveni-cu-o-achizitie-importanta-de-suv-uri-23063809?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "published": "19.12.2026 07:00",
+      "published_ts": 1797663600,
       "pillar": "Logistică & Port Constanța",
       "pillars_all": [
         "Logistică & Port Constanța",
-        "Energie & Inputuri"
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "G4Media Economie",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Statele Unite ar plănui o posibilă operațiune în Cuba pentru extragerea liderilor comuniști (surse CNN)",
+      "summary": "La nivel înalt, sunt în curs de elaborare planuri militare pentru o posibilă operațiune a SUA în Cuba, potrivit a trei oficiali americani în funcție și unui fost oficial familiarizați cu discuțiile, însă obiectivele și m...",
+      "link": "https://www.g4media.ro/statele-unite-ar-planui-o-posibila-operatiune-in-cuba-pentru-extragerea-liderilor-comunisti-surse-cnn.html",
+      "published": "19.12.2026 06:47",
+      "published_ts": 1797662847,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Economica.net",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Cât costă majorarea alocațiilor pentru copii, decisă de Guvern",
+      "summary": "Impactul bugetar al majorării alocaţiilor pentru copii este estimat la un miliard de lei, a declarat vineri ministrul Finanţelor, Alexandru Nazare, care a precizat, de asemenea, că Ministerul Finanţelor a inclus în econo...",
+      "link": "https://www.economica.net/cat-costa-majorarea-alocatiilor-pentru-copii_1006629.html",
+      "published": "19.12.2026 06:43",
+      "published_ts": 1797662591,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)",
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 68
+    },
+    {
+      "source": "Profit.ro",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Inflația continuă să îi lovească și pe japonezi. Banca Japoniei, nevoită să majoreze dobânda la un nou record al ultimilor 31 de ani",
+      "summary": "Banca Japoniei (BOJ) a majorat dobânda de politică monetară cu 25 de puncte de bază, la 1,5%, cel mai ridicat nivel din ultimii 31 de ani, în condițiile în care inflația de bază a atins maximul ultimelor 12 luni.",
+      "link": "https://www.profit.ro/perspective/inflatia-continua-sa-ii-loveasca-si-pe-japonezi-banca-japoniei-nevoita-sa-majoreze-dobanda-la-un-nou-record-al-ultimilor-31-de-ani-23068463?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "published": "19.12.2026 06:43",
+      "published_ts": 1797662580,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 92
+    },
+    {
+      "source": "Economica.net",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Rămâne Rusia fără bani? Subvenţiile acordate rafinăriilor ating niveluri record, punând presiune asupra bugetului",
+      "summary": "Subvenţiile acordate de Rusia producătorilor de carburanţi au crescut de peste două ori în 2026 şi se îndreaptă către un record anual, determinând autorităţile să analizeze modificarea mecanismului de calcul al acestor p...",
+      "link": "https://www.economica.net/ramane-rusia-fara-bani-subventiile-acordate-rafinariilor-ating-niveluri-record-punand-presiune-asupra-bugetului_1006626.html",
+      "published": "19.12.2026 06:40",
+      "published_ts": 1797662420,
+      "pillar": "Geopolitică & Marea Neagră",
+      "pillars_all": [
+        "Geopolitică & Marea Neagră",
+        "Macro & Valutar (EUR/RON)"
       ],
       "crops": [
         "all"
@@ -2519,47 +3069,6 @@
       "severity": 40
     },
     {
-      "source": "Profit.ro",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Pe Profit Insider: Expansiune în România",
-      "summary": "Expansiune în România. Detalii pe PROFIT INSIDER, un instrument de business pe bază de abonament prin intermediul căruia sunt furnizate informații exclusive privind modificările fiscale și legislative pregătite de autori...",
-      "link": "https://www.profit.ro/stiri/economie/pe-profit-insider-expansiune-in-romania-23068163?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "published": "19.12.2026 05:52",
-      "published_ts": 1797659533,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "G4Media Economie",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "Japonia anunță cheltuieli militare record",
-      "summary": "Guvernul japonez a aprobat vineri un plan de investiții militare în valoare de 66.300 de miliarde de yeni (aproximativ 410 miliarde de dolari) pentru următorii cinci ani. Producția de drone de luptă și dezvoltarea tehnol...",
-      "link": "https://www.g4media.ro/japonia-anunta-cheltuieli-militare-record.html",
-      "published": "19.12.2026 05:24",
-      "published_ts": 1797657877,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)",
-        "Climă & Recolte"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
       "source": "BBC World Geopolitics",
       "scope": "Internațional",
       "category": "Internațional",
@@ -2572,27 +3081,6 @@
       "pillars_all": [
         "Geopolitică & Marea Neagră",
         "Logistică & Port Constanța"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "G4Media Economie",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "Ungaria, desemnată „Țara anului 2026” de revista The Economist pentru schimbarea politică și reformele începute de Péter Magyar",
-      "summary": "Revista britanică The Economist a desemnat Ungaria „Țara anului 2026”, invocând schimbarea politică produsă în urma alegerilor parlamentare din aprilie și reformele inițiate de guvernul condus de premierul Péter Magyar, ...",
-      "link": "https://www.g4media.ro/ungaria-desemnata-tara-anului-2026-de-revista-the-economist-pentru-schimbarea-politica-si-reformele-incepute-de-peter-magyar.html",
-      "published": "19.12.2026 05:05",
-      "published_ts": 1797656728,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)",
-        "Politici UE & Comerț"
       ],
       "crops": [
         "all"
@@ -2703,291 +3191,6 @@
       "severity": 40
     },
     {
-      "source": "G4Media Economie",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "Zile libere pentru salariaţii din instituţiile şi autorităţile publice în 2027: 8 ianuarie, 31 mai şi 29 noiembrie",
-      "summary": "Guvernul a stabilit vineri că 8 ianuarie, 31 mai şi 29 noiembrie 2027 sunt zile libere pentru salariaţii din instituţiile şi autorităţile publice, având în vedere că acestea sunt situate între sărbătorile legale şi zilel...",
-      "link": "https://www.g4media.ro/zile-libere-pentru-salariatii-din-institutiile-si-autoritatile-publice-in-2027-8-ianuarie-31-mai-si-29-noiembrie.html",
-      "published": "18.12.2026 21:13",
-      "published_ts": 1797628392,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Profit.ro",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Guvernul Niculescu scoate, pe final de an, încă 5 miliarde lei de la Fondul de rezervă. Avocatul Poporului nu mai avea bani pentru chiria și utilitățile sediului",
-      "summary": "Guvernul a aprobat transferul de la Fondul de rezervă bugetară a încă 5 miliarde lei, din care aproape 4 miliarde credite bugetare pentru sistemul de sănătate. Au fost alocați însă bani și pentru Avocatul Poporului care ...",
-      "link": "https://www.profit.ro/stiri/politic/guvernul-niculescu-scoate-pe-final-de-an-inca-5-miliarde-lei-de-la-fondul-de-rezerva-avocatul-poporului-nu-mai-avea-bani-pentru-chiria-si-utilitatile-sediului-23067921?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "published": "18.12.2026 21:00",
-      "published_ts": 1797627600,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 68
-    },
-    {
-      "source": "Economica.net",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Noi zile libere pentru bugetari în 2027, stabilite de Guvern",
-      "summary": "Guvernul a stabilit vineri că 8 ianuarie, 31 mai şi 29 noiembrie 2027 sunt zile libere pentru salariaţii din instituţiile şi autorităţile publice, având în vedere că acestea sunt situate între sărbătorile legale şi zilel...",
-      "link": "https://www.economica.net/noi-zile-libere-pentru-bugetari-in-2027-stabilite-de-guvern_1006617.html",
-      "published": "18.12.2026 20:58",
-      "published_ts": 1797627490,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "G4Media Economie",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "Bugetul pentru subvenţia la motorină, suplimentat cu 118 milioane de lei / Măsura vizează sprijinirea producătorilor agricoli din sectorul primar",
-      "summary": "Ministerul Agriculturii şi Dezvoltării Rurale (MADR) suplimentează cu 118 milioane de lei bugetul schemei de ajutor de stat pentru reducerea accizei la motorina utilizată în agricultură, astfel încât fermierii să primeas...",
-      "link": "https://www.g4media.ro/bugetul-pentru-subventia-la-motorina-suplimentat-cu-118-milioane-de-lei-masura-vizeaza-sprijinirea-producatorilor-agricoli-din-sectorul-primar.html",
-      "published": "18.12.2026 20:53",
-      "published_ts": 1797627237,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț",
-        "Energie & Inputuri"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Profit.ro",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "FOTO Costurile pentru construcția Muzeului de Istorie a Transilvaniei au crescut cu 23 milioane lei în doar 2 ani",
-      "summary": "Guvernul a aprobat o creștere de circa 22,9 milioane lei față de valoarea din 2024 pentru complexul muzeal Galeria Istorică a Transilvaniei, finanțat exclusiv de la bugetul de stat, prin bugetul Ministerului Culturii.",
-      "link": "https://www.profit.ro/stiri/life/foto-costurile-pentru-constructia-muzeului-de-istorie-a-transilvaniei-au-crescut-cu-23-milioane-lei-in-doar-2-ani-23067566?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "published": "18.12.2026 20:52",
-      "published_ts": 1797627120,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 80
-    },
-    {
-      "source": "Profit.ro",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Demisă după dosar de corupție. Prefectul de Ilfov, sub control judiciar, a fost eliberat din funcție și de Guvern",
-      "summary": "Prefectul de Ilfov, Simona Neculai, a fost eliberat din funcție conform unei hotărâri adoptate de Guvern.",
-      "link": "https://www.profit.ro/stiri/politic/demisa-dupa-dosar-de-coruptie-prefectul-de-ilfov-sub-control-judiciar-a-fost-eliberat-din-functie-si-de-guvern-23067791?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "published": "18.12.2026 20:40",
-      "published_ts": 1797626400,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "G4Media Economie",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "Ministerul Dezvoltării: A fost alocat 1 miliard de lei pentru continuarea investiţiilor şi plata lucrărilor din programele naţionale",
-      "summary": "Guvernul a aprobat, în şedinţa de vineri, suplimentarea bugetului Ministerului Dezvoltării, Lucrărilor Publice şi Administraţiei pentru acest an cu suma de 1 miliard de lei, din Fondul de rezervă bugetară, pentru achitar...",
-      "link": "https://www.g4media.ro/ministrul-dezvoltarii-am-alocat-1-miliard-de-lei-pentru-continuarea-investitiilor-si-plata-lucrarilor-din-programele-nationale.html",
-      "published": "18.12.2026 20:39",
-      "published_ts": 1797626359,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Economica.net",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Autostrada Moldovei A7: Încă 30 de kilometri ar putea fi dați în trafic miercuri. Recepția ar putea fi încheiată marți",
-      "summary": "Miercuri se deschide un nou sector din Autostrada Moldovei A7, 30 de kilometri între Bacău Nord și Roman Sud, anunță vineri Horațiu Cosma, fost secretar de stat la Transporturi. Informația nu a fost confirmată încă de CN...",
-      "link": "https://www.economica.net/autostrada-moldovei-a7-i_1006593.html",
-      "published": "18.12.2026 20:13",
-      "published_ts": 1797624811,
-      "pillar": "Logistică & Port Constanța",
-      "pillars_all": [
-        "Logistică & Port Constanța"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Economica.net",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Guvernul a adoptat ordonanța trenuleț. Nazare: Este absolut necesară pentru credibilizarea bugetului pe care îl avem în pregătire",
-      "summary": "Guvernul a adoptat vineri Ordonanţa privind măsurile fiscal-bugetare, care va avea un impact de 8,8 miliarde de lei, respectiv 0,4% din PIB, a anunţat ministrul Finanţelor, Alexandru Nazare, în briefingul care a urmat şe...",
-      "link": "https://www.economica.net/guvernul-a-adoptat-ordonanta-trenulet-nazare-este-absolut-necesara-pentru-credibilizarea-bugetului-pe-care-il-avem-in-pregatire_1006612.html",
-      "published": "18.12.2026 20:10",
-      "published_ts": 1797624604,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)",
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Economica.net",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Taxa de solidaritate aplicată industriei farmaceutice a fost eliminată",
-      "summary": "Guvernul a aprobat prin ordonanţa \"trenuleţ\" eliminarea taxei de solidaritate aplicată industriei farmaceutice, în procent de 2%, a anunţat ministrul Sănătăţii, Alexandru Rogobete.",
-      "link": "https://www.economica.net/taxa-de-solidaritate-aplicata-industriei-farmaceutice-a-fost-eliminata_1006608.html",
-      "published": "18.12.2026 20:00",
-      "published_ts": 1797624051,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Economica.net",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Guvernul a adoptat soluțiile de plată pentru drepturile salariale restante către judecători și procurori în valoare de 21 de miliarde de lei. Perioada de eșalonare a fost redusă",
-      "summary": "Guvernul a adoptat astăzi, la propunerea Ministerului Finanțelor, ordonanța de urgență care stabilește două mecanisme de plată a drepturilor salariale restante din sistemul justiției, în valoare totală de peste 21 de mil...",
-      "link": "https://www.economica.net/guvernul-a-adoptat-solutiile-de-plata-pentru-drepturile-salariale-restante-catre-judecatori-si-procurori-in-valoare-de-21-de-miliarde-de-lei-perioada-de-esalonare-a-fost-redusa_1006607.html",
-      "published": "18.12.2026 20:00",
-      "published_ts": 1797624031,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)",
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Profit.ro",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "DECIZIE Guvernul renunță să impună taxă de solidaritate producătorilor de medicamente. Ministru: În schimb sunt majorate prețurile la medicamentele ieftine, pentru a nu dispărea de pe raftul farmaciilor",
-      "summary": "Guvernul a hotărât eliminarea taxei de solidaritate de 2% ce urma a fi aplicată în 2027 industriei farmaceutice, în schimb stabilind indexarea medicamentelor până în 50 lei și actualizarea cu rata de schimb euro-leu a ce...",
-      "link": "https://www.profit.ro/stiri/social/decizie-guvernul-renunta-impuna-taxa-solidaritate-producatorilor-medicamente-ministru-schimb-majorate-preturile-medicamentele-ieftine-disparea-raftul-farmaciilor-23067683?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "published": "18.12.2026 19:40",
-      "published_ts": 1797622800,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Economedia",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Guvernul eșalonează pe 12 ani plata restanțelor salariale din Justiție, de peste 21 de miliarde de lei. Beneficiarii pot opta să primească doar jumătate din bani în patru ani",
-      "summary": "Guvernul a adoptat vineri, 18 decembrie, ordonanța de urgență care stabilește două mecanisme de plată a drepturilor salariale restante din sistemul justiției, în valoare totală de peste 21 de miliarde de lei. Față de pro...",
-      "link": "https://economedia.ro/guvernul-esaloneaza-pe-12-ani-plata-restantelor-salariale-din-justitie-de-peste-21-de-miliarde-de-lei-beneficiarii-pot-opta-sa-primeasca-doar-jumatate-din-bani-in-patru-ani.html",
-      "published": "18.12.2026 19:39",
-      "published_ts": 1797622757,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)",
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 68
-    },
-    {
-      "source": "Economedia",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Ce prevede Ordonanța trenuleț, versiunea adoptată: Dispare taxa de 2% pentru industria farmaceutică, investițiile publice nu mai trebuie prioritizate. Facilitatea pentru salariul minim se prelungește tot anul 2027, dar scade la 100 de lei din iulie",
-      "summary": "Guvernul a adoptat în ședința de vineri, 18 decembrie, o nouă formă a ordonanței-trenuleț pentru 2027, actualizată față de proiectul publicat inițial de Ministerul Finanțelor în transparență decizională. Printre cele mai...",
-      "link": "https://economedia.ro/ce-prevede-ordonanta-trenulet-versiunea-adoptata-dispare-taxa-de-2-pentru-industria-farmaceutica-investitiile-publice-nu-mai-trebuie-prioritizate-facilitatea-pentru-salariul-minim-se-prelungeste-t.html",
-      "published": "18.12.2026 19:37",
-      "published_ts": 1797622635,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)",
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune scădere preț ↓",
-      "tone": "bearish",
-      "severity": 85
-    },
-    {
       "source": "Revista Ferma",
       "scope": "Național",
       "category": "Agricultură RO",
@@ -2999,26 +3202,6 @@
       "pillar": "Politici UE & Comerț",
       "pillars_all": [
         "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Economedia",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Wizz Air reia zborurile directe între Cluj-Napoca și București, după o pauză de opt ani",
-      "summary": "Compania aeriană Wizz Air va relua zborurile directe între Cluj-Napoca și București, după o întrerupere de opt ani, potrivit unui anunț făcut de Aeroportul Internațional „Avram Iancu” Cluj și Consiliul Județean Cluj. Rut...",
-      "link": "https://economedia.ro/wizz-air-reia-zborurile-directe-intre-cluj-napoca-si-bucuresti-dupa-o-pauza-de-opt-ani.html",
-      "published": "18.12.2026 17:57",
-      "published_ts": 1797616647,
-      "pillar": "Logistică & Port Constanța",
-      "pillars_all": [
-        "Logistică & Port Constanța"
       ],
       "crops": [
         "all"
@@ -3108,26 +3291,6 @@
       "signal": "Presiune creștere preț ↑",
       "tone": "bullish",
       "severity": 92
-    },
-    {
-      "source": "Economedia",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Bolojan, după deschiderea a două noi tronsoane din Autostrada Transilvania: Următoarea prioritate este continuarea lucrărilor în zona Zalăului și pe Valea Oltului",
-      "summary": "Fiecare kilometru de autostradă înseamnă timp câștigat, oportunități economice și o mai bună conectare a regiunilor țării, a declarat vineri președintele PNL, Ilie Bolojan, fost premier, în contextul deschiderii a două n...",
-      "link": "https://economedia.ro/bolojan-dupa-deschiderea-a-doua-noi-tronsoane-din-autostrada-transilvania-urmatoarea-prioritate-este-continuarea-lucrarilor-in-zona-zalaului-si-pe-valea-oltului.html",
-      "published": "18.12.2026 17:48",
-      "published_ts": 1797616133,
-      "pillar": "Logistică & Port Constanța",
-      "pillars_all": [
-        "Logistică & Port Constanța"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
     },
     {
       "source": "Agrointeligența",
@@ -3491,169 +3654,6 @@
       "pillars_all": [
         "Politici UE & Comerț",
         "Logistică & Port Constanța"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "AgroTV România",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "România înregistrează un deficit comercial de 32,7 miliarde de euro",
-      "summary": "România a încheiat anul 2025 cu un deficit comercial de 32,7 miliarde de euro, din care aproape 4 miliarde de euro provin din comerțul cu alimente și animale vii. Pentru o țară care se numără printre principalii producăt...",
-      "link": "https://agro-tv.ro/romania-inregistreaza-un-deficit-comercial-de-327-miliarde-de-euro/",
-      "published": "18.12.2026 13:00",
-      "published_ts": 1797598820,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 68
-    },
-    {
-      "source": "CursDeGuvernare",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "Grupul românesc Simtel își extinde afacerile în Italia: două centrale agrivoltaice la cheie în Sicilia – Contracte de 30 mil. € în mai puțin de șase luni",
-      "summary": "Simtel (SMTL), grup de inginerie și tehnologie listat la BVB și unul dintre cei mai importanți jucători din domeniul energiei regenerabile din România, a anunțat vineri semnarea, de către Simtel Italia, filiala prin inte...",
-      "link": "https://cursdeguvernare.ro/grupul-romanesc-simtel-isi-extinde-afacerile-in-italia-doua-centrale-agrivoltaice-la-cheie-in-sicilia-contracte-de-30-mil-e-in-mai-putin-de-sase-luni.html",
-      "published": "18.12.2026 12:59",
-      "published_ts": 1797598762,
-      "pillar": "Energie & Inputuri",
-      "pillars_all": [
-        "Energie & Inputuri",
-        "Logistică & Port Constanța"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Știri Agricole",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Ciuperci champignon în pivniță: compostul, temperatura și câte kilograme scoți pe metru pătrat",
-      "summary": "Cum se cultivă champignonul: compost în faza I, II și III, incubare, strat de acoperire, temperaturi și CO2 pe faze, valuri de recoltă și producție pe metru pătrat, din Penn State Extension, USDA și studii publicate.",
-      "link": "https://www.stiriagricole.ro/champignon-in-pivnita-compost-temperatura-kg-pe-metru-patrat-67542.html",
-      "published": "18.12.2026 12:20",
-      "published_ts": 1797596400,
-      "pillar": "Climă & Recolte",
-      "pillars_all": [
-        "Climă & Recolte"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Agrobiznes RO",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Cultivatorii de usturoi din Buzău au beneficiat de subvenții de aproape 1,7 milioane de euro în 2026",
-      "summary": "Direcția pentru Agricultură Județeană (DAJ) Buzău a efectuat în anul 2026 plăți de aproape 1,7 milioane de euro către cultivatorii de usturoi, în cadrul programului de susținere a producției, transmite agerpres.ro. Fermi...",
-      "link": "https://agrobiznes.ro/66254-cultivatorii-de-usturoi-din-buzau-au-beneficiat-de-subventii-de-aproape-17-milioane-de-euro-in-2026/",
-      "published": "18.12.2026 12:06",
-      "published_ts": 1797595594,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)",
-        "Climă & Recolte"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Revista Ferma",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Motorină fără acciză, direct de la pompă, după 1 ianuarie!",
-      "summary": "Motorină fără acciză, direct de la pompă, după 1 ianuarie! Fermierii vor putea cumpăra motorină fără acciză direct de la pompă începând de anul viitor, a anunțat ministrul Agriculturii, Florin [&#8230;] Motorină fără acc...",
-      "link": "https://revista-ferma.ro/motorina-fara-acciza-direct-de-la-pompa-dupa-1-ianuarie/",
-      "published": "18.12.2026 11:41",
-      "published_ts": 1797594086,
-      "pillar": "Energie & Inputuri",
-      "pillars_all": [
-        "Energie & Inputuri",
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Știri Agricole",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Râia și păduchii la porci iarna: semne, tratament și timpul de așteptare până la tăiere",
-      "summary": "Cum recunoști râia sarcoptică și păduchii la porc, de ce sunt mai grei iarna, de ce tratamentul îl stabilește medicul veterinar și ce înseamnă timpul de așteptare până la tăiere, cu un exemplu de calcul înainte de Ignat.",
-      "link": "https://www.stiriagricole.ro/raia-paduchii-porci-iarna-semne-timp-asteptare-taiere-67541.html",
-      "published": "18.12.2026 11:10",
-      "published_ts": 1797592200,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "CursDeGuvernare",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "Banca de Investiții și Dezvoltare pregătește lansarea BID Agri, un nou instrument de garantare dedicat agriculturii",
-      "summary": "Banca de Investiții și Dezvoltare (BID) a anunțat vineri că a deschis apelul de exprimare a interesului pentru băncile comerciale și instituțiile financiare nebancare care doresc să implementeze BID Agri, un nou instrume...",
-      "link": "https://cursdeguvernare.ro/banca-de-investitii-si-dezvoltare-pregateste-lansarea-bid-agri-un-nou-instrument-de-garantare-dedicat-agriculturii.html",
-      "published": "18.12.2026 10:48",
-      "published_ts": 1797590902,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 68
-    },
-    {
-      "source": "CursDeGuvernare",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "Primul parc fotovoltaic plutitor al Hidroelectrica – „Nufărul”, de pe lacul Ipotești, pe Olt, are o capacitate instalată de 10 MWp",
-      "summary": "Waldevar Floating PV a finalizat, înainte de termen, proiectul pilot &#8222;Nufărul , primul parc fotovoltaic flotant al Hidroelectrica, care are o capacitate instalată de 10 MWp și este amplasat pe lacul de acumulare de...",
-      "link": "https://cursdeguvernare.ro/nufarul-primul-parc-fotovoltaic-plutitor-hidroelectrica.html",
-      "published": "18.12.2026 10:44",
-      "published_ts": 1797590690,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
       ],
       "crops": [
         "all"
