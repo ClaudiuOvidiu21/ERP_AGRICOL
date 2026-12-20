@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 09:30 UTC",
+  "updated_at": "20.12.2026 12:39 UTC",
   "fx": {
     "eur_ron": 5.3497,
     "eur_delta_pct": 0.01,
@@ -1907,26 +1907,26 @@
   "polycrisis": {
     "pillar_scores": {
       "Geopolitică & Marea Neagră": 57.3,
-      "Energie & Inputuri": 58.7,
-      "Macro & Valutar (EUR/RON)": 57.8,
-      "Climă & Recolte": 51.3,
-      "Logistică & Port Constanța": 53.7,
-      "Politici UE & Comerț": 53.5
+      "Energie & Inputuri": 49.0,
+      "Macro & Valutar (EUR/RON)": 57.4,
+      "Climă & Recolte": 52.3,
+      "Logistică & Port Constanța": 52.1,
+      "Politici UE & Comerț": 52.8
     },
-    "composite": 61.6,
-    "elevated_count": 3,
+    "composite": 56.6,
+    "elevated_count": 2,
     "regime": "Tensiune Ridicată"
   },
   "forecasts": {
-    "generated_at": "20.12.2026 09:30 UTC",
+    "generated_at": "20.12.2026 12:39 UTC",
     "methodology": "Model hibrid transparent: sentiment știri (agricultură, economie agrară, economie politică RO/UE) ponderat pe sensibilitatea fiecărei culturi + momentum bursier (MA20/MA60) + benzi de volatilitate istorică (±1σ).",
     "pillar_bias": {
-      "Geopolitică & Marea Neagră": 0.185,
-      "Energie & Inputuri": 0.114,
-      "Macro & Valutar (EUR/RON)": 0.046,
-      "Climă & Recolte": 0.097,
+      "Geopolitică & Marea Neagră": 0.135,
+      "Energie & Inputuri": 0.0,
+      "Macro & Valutar (EUR/RON)": 0.059,
+      "Climă & Recolte": 0.227,
       "Logistică & Port Constanța": 0.0,
-      "Politici UE & Comerț": 0.023
+      "Politici UE & Comerț": 0.0
     },
     "crops": {
       "grau": {
@@ -1934,6 +1934,69 @@
         "name": "Grâu",
         "spot_est": 950.0,
         "spot_fob": 950.0,
+        "news_count": 1,
+        "news_bias": 0.415,
+        "momentum_pct": -8.25,
+        "volatility_pct": 27.3,
+        "sentiment": "Neutru / Lateral →",
+        "horizons": {
+          "30d": {
+            "base_pct": 0.36,
+            "bull_pct": 8.0,
+            "bear_pct": -7.28,
+            "base_price": 953.0,
+            "bull_price": 1026.0,
+            "bear_price": 881.0,
+            "fob_base": 953.0
+          },
+          "90d": {
+            "base_pct": 0.67,
+            "bull_pct": 14.32,
+            "bear_pct": -12.98,
+            "base_price": 956.0,
+            "bull_price": 1086.0,
+            "bear_price": 827.0,
+            "fob_base": 956.0
+          },
+          "180d": {
+            "base_pct": 0.98,
+            "bull_pct": 20.63,
+            "bear_pct": -18.67,
+            "base_price": 959.0,
+            "bull_price": 1146.0,
+            "bear_price": 773.0,
+            "fob_base": 959.0
+          }
+        },
+        "drivers": [
+          {
+            "title": "Vești bune din agricultură: grâul de toamnă are suficientă apă în toată țara",
+            "source": "Economica.net",
+            "category": "Economie Agrară",
+            "tone": "bullish",
+            "pillar": "Macro & Valutar (EUR/RON)"
+          },
+          {
+            "title": "„Legoland”: Rețeaua secretă prin care serviciile de informații europene sabotează mașina de război a Rusiei – Ce state sunt implicate",
+            "source": "CursDeGuvernare",
+            "category": "Economie Politică",
+            "tone": "bullish",
+            "pillar": "Geopolitică & Marea Neagră"
+          },
+          {
+            "title": "Președintele Dan și România, într-un document al Rusiei transmis ONU – Moscova avertizează statele europene care acordă asistență militară Ucrainei",
+            "source": "CursDeGuvernare",
+            "category": "Economie Politică",
+            "tone": "bullish",
+            "pillar": "Geopolitică & Marea Neagră"
+          }
+        ]
+      },
+      "orz": {
+        "id": "orz",
+        "name": "Orz",
+        "spot_est": 850.0,
+        "spot_fob": 850.0,
         "news_count": 0,
         "news_bias": 0.088,
         "momentum_pct": -8.25,
@@ -1944,91 +2007,28 @@
             "base_pct": -1.15,
             "bull_pct": 6.49,
             "bear_pct": -8.79,
-            "base_price": 939.0,
-            "bull_price": 1012.0,
-            "bear_price": 866.0,
-            "fob_base": 939.0
-          },
-          "90d": {
-            "base_pct": -2.14,
-            "bull_pct": 11.51,
-            "bear_pct": -15.79,
-            "base_price": 930.0,
-            "bull_price": 1059.0,
-            "bear_price": 800.0,
-            "fob_base": 930.0
-          },
-          "180d": {
-            "base_pct": -3.16,
-            "bull_pct": 16.49,
-            "bear_pct": -22.81,
-            "base_price": 920.0,
-            "bull_price": 1107.0,
-            "bear_price": 733.0,
-            "fob_base": 920.0
-          }
-        },
-        "drivers": [
-          {
-            "title": "„Legoland”: Rețeaua secretă prin care serviciile de informații europene sabotează mașina de război a Rusiei – Ce state sunt implicate",
-            "source": "CursDeGuvernare",
-            "category": "Economie Politică",
-            "tone": "bullish",
-            "pillar": "Geopolitică & Marea Neagră"
-          },
-          {
-            "title": "The Guardian: CIA a avertizat serviciile secrete europene că Rusia ar putea ataca un stat NATO pentru a testa unitatea Alianței / Una dintre temeri este că un conflict militar direct ar putea izbucni în urma unei succesiuni de acțiuni și riposte",
-            "source": "G4Media Economie",
-            "category": "Economie Politică",
-            "tone": "bullish",
-            "pillar": "Geopolitică & Marea Neagră"
-          },
-          {
-            "title": "Schimbare importantă pentru șoferi, de azi: Nu vor mai fi amendați dacă nu au actele la ei",
-            "source": "Economica.net",
-            "category": "Economie Agrară",
-            "tone": "neutral",
-            "pillar": "Logistică & Port Constanța"
-          }
-        ]
-      },
-      "orz": {
-        "id": "orz",
-        "name": "Orz",
-        "spot_est": 850.0,
-        "spot_fob": 850.0,
-        "news_count": 0,
-        "news_bias": 0.082,
-        "momentum_pct": -8.25,
-        "volatility_pct": 27.3,
-        "sentiment": "Bearish (Scădere ↓)",
-        "horizons": {
-          "30d": {
-            "base_pct": -1.18,
-            "bull_pct": 6.46,
-            "bear_pct": -8.82,
             "base_price": 840.0,
             "bull_price": 905.0,
             "bear_price": 775.0,
             "fob_base": 840.0
           },
           "90d": {
-            "base_pct": -2.2,
-            "bull_pct": 11.45,
-            "bear_pct": -15.85,
-            "base_price": 831.0,
-            "bull_price": 947.0,
-            "bear_price": 715.0,
-            "fob_base": 831.0
+            "base_pct": -2.14,
+            "bull_pct": 11.51,
+            "bear_pct": -15.79,
+            "base_price": 832.0,
+            "bull_price": 948.0,
+            "bear_price": 716.0,
+            "fob_base": 832.0
           },
           "180d": {
-            "base_pct": -3.24,
-            "bull_pct": 16.41,
-            "bear_pct": -22.89,
-            "base_price": 822.0,
-            "bull_price": 989.0,
-            "bear_price": 655.0,
-            "fob_base": 822.0
+            "base_pct": -3.16,
+            "bull_pct": 16.49,
+            "bear_pct": -22.81,
+            "base_price": 823.0,
+            "bull_price": 990.0,
+            "bear_price": 656.0,
+            "fob_base": 823.0
           }
         },
         "drivers": [
@@ -2040,16 +2040,16 @@
             "pillar": "Geopolitică & Marea Neagră"
           },
           {
-            "title": "The Guardian: CIA a avertizat serviciile secrete europene că Rusia ar putea ataca un stat NATO pentru a testa unitatea Alianței / Una dintre temeri este că un conflict militar direct ar putea izbucni în urma unei succesiuni de acțiuni și riposte",
-            "source": "G4Media Economie",
+            "title": "Președintele Dan și România, într-un document al Rusiei transmis ONU – Moscova avertizează statele europene care acordă asistență militară Ucrainei",
+            "source": "CursDeGuvernare",
             "category": "Economie Politică",
             "tone": "bullish",
             "pillar": "Geopolitică & Marea Neagră"
           },
           {
-            "title": "Schimbare importantă pentru șoferi, de azi: Nu vor mai fi amendați dacă nu au actele la ei",
-            "source": "Economica.net",
-            "category": "Economie Agrară",
+            "title": "FOTO, VIDEO Un fost militar ucrainean, evacuat în premieră cu o dronă dintr-un teritoriu ocupat de Rusia / A fost transportat în hamuri peste Nipru, la 70 de metri înălțime, la o temperatură de minus 11 grade",
+            "source": "G4Media Economie",
+            "category": "Economie Politică",
             "tone": "neutral",
             "pillar": "Logistică & Port Constanța"
           }
@@ -2061,37 +2061,37 @@
         "spot_est": 950.0,
         "spot_fob": 950.0,
         "news_count": 1,
-        "news_bias": 0.411,
+        "news_bias": 0.422,
         "momentum_pct": -3.52,
         "volatility_pct": 22.5,
         "sentiment": "Bullish (Creștere ↑)",
         "horizons": {
           "30d": {
-            "base_pct": 1.23,
-            "bull_pct": 7.54,
-            "bear_pct": -5.08,
+            "base_pct": 1.29,
+            "bull_pct": 7.6,
+            "bear_pct": -5.02,
             "base_price": 962.0,
             "bull_price": 1022.0,
             "bear_price": 902.0,
             "fob_base": 962.0
           },
           "90d": {
-            "base_pct": 2.29,
-            "bull_pct": 13.55,
-            "bear_pct": -8.97,
-            "base_price": 972.0,
-            "bull_price": 1079.0,
-            "bear_price": 865.0,
-            "fob_base": 972.0
+            "base_pct": 2.39,
+            "bull_pct": 13.65,
+            "bear_pct": -8.87,
+            "base_price": 973.0,
+            "bull_price": 1080.0,
+            "bear_price": 866.0,
+            "fob_base": 973.0
           },
           "180d": {
-            "base_pct": 3.38,
-            "bull_pct": 19.6,
-            "bear_pct": -12.84,
-            "base_price": 982.0,
-            "bull_price": 1136.0,
-            "bear_price": 828.0,
-            "fob_base": 982.0
+            "base_pct": 3.52,
+            "bull_pct": 19.74,
+            "bear_pct": -12.7,
+            "base_price": 983.0,
+            "bull_price": 1138.0,
+            "bear_price": 829.0,
+            "fob_base": 983.0
           }
         },
         "drivers": [
@@ -2103,18 +2103,18 @@
             "pillar": "Climă & Recolte"
           },
           {
-            "title": "Schimbare importantă pentru șoferi, de azi: Nu vor mai fi amendați dacă nu au actele la ei",
-            "source": "Economica.net",
-            "category": "Economie Agrară",
+            "title": "FOTO, VIDEO Un fost militar ucrainean, evacuat în premieră cu o dronă dintr-un teritoriu ocupat de Rusia / A fost transportat în hamuri peste Nipru, la 70 de metri înălțime, la o temperatură de minus 11 grade",
+            "source": "G4Media Economie",
+            "category": "Economie Politică",
             "tone": "neutral",
             "pillar": "Logistică & Port Constanța"
           },
           {
-            "title": "A reînceput trimiterea de gaze către Ungaria",
+            "title": "Final de mandat pentru António Guterres la ONU: Care sunt principalele sale realizări și de ce lipsește un succesor",
             "source": "Economedia",
             "category": "Economie Agrară",
             "tone": "neutral",
-            "pillar": "Logistică & Port Constanța"
+            "pillar": "Climă & Recolte"
           }
         ]
       },
@@ -2124,37 +2124,37 @@
         "spot_est": 2400.0,
         "spot_fob": 2400.0,
         "news_count": 0,
-        "news_bias": 0.096,
+        "news_bias": 0.106,
         "momentum_pct": 0.62,
         "volatility_pct": 17.0,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": 0.56,
-            "bull_pct": 5.32,
-            "bear_pct": -4.2,
-            "base_price": 2413.0,
-            "bull_price": 2528.0,
-            "bear_price": 2299.0,
-            "fob_base": 2413.0
+            "base_pct": 0.61,
+            "bull_pct": 5.37,
+            "bear_pct": -4.15,
+            "base_price": 2415.0,
+            "bull_price": 2529.0,
+            "bear_price": 2300.0,
+            "fob_base": 2415.0
           },
           "90d": {
-            "base_pct": 1.04,
-            "bull_pct": 9.54,
-            "bear_pct": -7.46,
-            "base_price": 2425.0,
-            "bull_price": 2629.0,
-            "bear_price": 2221.0,
-            "fob_base": 2425.0
+            "base_pct": 1.13,
+            "bull_pct": 9.63,
+            "bear_pct": -7.37,
+            "base_price": 2427.0,
+            "bull_price": 2631.0,
+            "bear_price": 2223.0,
+            "fob_base": 2427.0
           },
           "180d": {
-            "base_pct": 1.54,
-            "bull_pct": 13.78,
-            "bear_pct": -10.7,
-            "base_price": 2437.0,
-            "bull_price": 2731.0,
-            "bear_price": 2143.0,
-            "fob_base": 2437.0
+            "base_pct": 1.67,
+            "bull_pct": 13.91,
+            "bear_pct": -10.57,
+            "base_price": 2440.0,
+            "bull_price": 2734.0,
+            "bear_price": 2146.0,
+            "fob_base": 2440.0
           }
         },
         "drivers": [
@@ -2166,8 +2166,8 @@
             "pillar": "Geopolitică & Marea Neagră"
           },
           {
-            "title": "The Guardian: CIA a avertizat serviciile secrete europene că Rusia ar putea ataca un stat NATO pentru a testa unitatea Alianței / Una dintre temeri este că un conflict militar direct ar putea izbucni în urma unei succesiuni de acțiuni și riposte",
-            "source": "G4Media Economie",
+            "title": "Președintele Dan și România, într-un document al Rusiei transmis ONU – Moscova avertizează statele europene care acordă asistență militară Ucrainei",
+            "source": "CursDeGuvernare",
             "category": "Economie Politică",
             "tone": "bullish",
             "pillar": "Geopolitică & Marea Neagră"
@@ -2187,47 +2187,40 @@
         "spot_est": 2300.0,
         "spot_fob": 2300.0,
         "news_count": 0,
-        "news_bias": 0.096,
+        "news_bias": 0.084,
         "momentum_pct": 0.62,
         "volatility_pct": 18.0,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": 0.56,
-            "bull_pct": 5.6,
-            "bear_pct": -4.48,
-            "base_price": 2313.0,
-            "bull_price": 2429.0,
-            "bear_price": 2197.0,
-            "fob_base": 2313.0
+            "base_pct": 0.51,
+            "bull_pct": 5.55,
+            "bear_pct": -4.53,
+            "base_price": 2312.0,
+            "bull_price": 2428.0,
+            "bear_price": 2196.0,
+            "fob_base": 2312.0
           },
           "90d": {
-            "base_pct": 1.05,
-            "bull_pct": 10.05,
-            "bear_pct": -7.95,
-            "base_price": 2324.0,
-            "bull_price": 2531.0,
-            "bear_price": 2117.0,
-            "fob_base": 2324.0
+            "base_pct": 0.94,
+            "bull_pct": 9.94,
+            "bear_pct": -8.06,
+            "base_price": 2322.0,
+            "bull_price": 2529.0,
+            "bear_price": 2115.0,
+            "fob_base": 2322.0
           },
           "180d": {
-            "base_pct": 1.54,
-            "bull_pct": 14.5,
-            "bear_pct": -11.42,
-            "base_price": 2335.0,
-            "bull_price": 2634.0,
-            "bear_price": 2037.0,
-            "fob_base": 2335.0
+            "base_pct": 1.39,
+            "bull_pct": 14.35,
+            "bear_pct": -11.57,
+            "base_price": 2332.0,
+            "bull_price": 2630.0,
+            "bear_price": 2034.0,
+            "fob_base": 2332.0
           }
         },
         "drivers": [
-          {
-            "title": "Reguli la plată în Pilonul II și III de pensii în 2027: Românii vor putea să-și retragă toți banii deodată și după 5 ianuarie. Retragerea a maximum 30% din bani, doar după autorizarea noilor fonduri de plată",
-            "source": "Profit.ro",
-            "category": "Economie Agrară",
-            "tone": "bullish",
-            "pillar": "Energie & Inputuri"
-          },
           {
             "title": "Populario este hibridul de porumb de la Soufflet Agro care îți dă producție, chiar și în condiții complicate",
             "source": "Agrointeligența",
@@ -2236,9 +2229,16 @@
             "pillar": "Climă & Recolte"
           },
           {
-            "title": "O firmă românească vine cu a doua cea mai ieftină ofertă de curent electric pentru populație, după Hidroelectrica. Are preț fix vreme de trei ani",
-            "source": "Economica.net",
+            "title": "Final de mandat pentru António Guterres la ONU: Care sunt principalele sale realizări și de ce lipsește un succesor",
+            "source": "Economedia",
             "category": "Economie Agrară",
+            "tone": "neutral",
+            "pillar": "Climă & Recolte"
+          },
+          {
+            "title": "António Guterres își încheie mandatul la conducerea ONU după zece ani, fără să aibă încă un succesor / Consiliul de Securitate, în impas după 11 runde de vot / Ce lasă în urmă unul dintre cei mai vehemenți critici ai industriei combustibililor fosili",
+            "source": "G4Media Economie",
+            "category": "Economie Politică",
             "tone": "neutral",
             "pillar": "Energie & Inputuri"
           }
@@ -2249,61 +2249,61 @@
         "name": "Sfeclă de zahăr",
         "spot_est": 200.0,
         "spot_fob": 200.0,
-        "news_count": 0,
-        "news_bias": 0.075,
+        "news_count": 1,
+        "news_bias": 0.031,
         "momentum_pct": 0.0,
         "volatility_pct": 10.0,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": 0.35,
-            "bull_pct": 3.15,
-            "bear_pct": -2.45,
-            "base_price": 201.0,
+            "base_pct": 0.14,
+            "bull_pct": 2.94,
+            "bear_pct": -2.66,
+            "base_price": 200.0,
             "bull_price": 206.0,
             "bear_price": 195.0,
-            "fob_base": 201.0
+            "fob_base": 200.0
           },
           "90d": {
-            "base_pct": 0.65,
-            "bull_pct": 5.65,
-            "bear_pct": -4.35,
+            "base_pct": 0.26,
+            "bull_pct": 5.26,
+            "bear_pct": -4.74,
             "base_price": 201.0,
             "bull_price": 211.0,
             "bear_price": 191.0,
             "fob_base": 201.0
           },
           "180d": {
-            "base_pct": 0.95,
-            "bull_pct": 8.15,
-            "bear_pct": -6.25,
-            "base_price": 202.0,
-            "bull_price": 216.0,
-            "bear_price": 188.0,
-            "fob_base": 202.0
+            "base_pct": 0.39,
+            "bull_pct": 7.59,
+            "bear_pct": -6.81,
+            "base_price": 201.0,
+            "bull_price": 215.0,
+            "bear_price": 186.0,
+            "fob_base": 201.0
           }
         },
         "drivers": [
           {
-            "title": "Reguli la plată în Pilonul II și III de pensii în 2027: Românii vor putea să-și retragă toți banii deodată și după 5 ianuarie. Retragerea a maximum 30% din bani, doar după autorizarea noilor fonduri de plată",
-            "source": "Profit.ro",
-            "category": "Economie Agrară",
-            "tone": "bullish",
-            "pillar": "Energie & Inputuri"
-          },
-          {
-            "title": "Scandalul Nvidia. Verificări la companiile taiwaneze incluse pe lista neagră a administrației Trump",
-            "source": "Profit.ro",
-            "category": "Economie Agrară",
-            "tone": "bullish",
+            "title": "Vinul de casă la masa de Crăciun: la ce temperatură îl servești, când îl decantezi și cu ce îl potrivești",
+            "source": "Știri Agricole",
+            "category": "Agricultură RO",
+            "tone": "neutral",
             "pillar": "Politici UE & Comerț"
           },
           {
-            "title": "O firmă românească vine cu a doua cea mai ieftină ofertă de curent electric pentru populație, după Hidroelectrica. Are preț fix vreme de trei ani",
-            "source": "Economica.net",
+            "title": "Cină în fosta sală de autopsii. Cum a fost transformată morga unui fost azil din Milano într-un restaurant cu paste și pizza",
+            "source": "Economedia",
             "category": "Economie Agrară",
             "tone": "neutral",
-            "pillar": "Energie & Inputuri"
+            "pillar": "Politici UE & Comerț"
+          },
+          {
+            "title": "Ouăle: cât țin, cum verifici prospețimea în apă și ce înseamnă codul de pe coajă",
+            "source": "Știri Agricole",
+            "category": "Agricultură RO",
+            "tone": "neutral",
+            "pillar": "Politici UE & Comerț"
           }
         ]
       },
@@ -2313,47 +2313,40 @@
         "spot_est": 1300.0,
         "spot_fob": 1300.0,
         "news_count": 0,
-        "news_bias": 0.061,
+        "news_bias": 0.081,
         "momentum_pct": 0.0,
         "volatility_pct": 12.0,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": 0.28,
-            "bull_pct": 3.64,
-            "bear_pct": -3.08,
-            "base_price": 1304.0,
-            "bull_price": 1347.0,
-            "bear_price": 1260.0,
-            "fob_base": 1304.0
+            "base_pct": 0.37,
+            "bull_pct": 3.73,
+            "bear_pct": -2.99,
+            "base_price": 1305.0,
+            "bull_price": 1348.0,
+            "bear_price": 1261.0,
+            "fob_base": 1305.0
           },
           "90d": {
-            "base_pct": 0.53,
-            "bull_pct": 6.53,
-            "bear_pct": -5.47,
-            "base_price": 1307.0,
-            "bull_price": 1385.0,
-            "bear_price": 1229.0,
-            "fob_base": 1307.0
+            "base_pct": 0.69,
+            "bull_pct": 6.69,
+            "bear_pct": -5.31,
+            "base_price": 1309.0,
+            "bull_price": 1387.0,
+            "bear_price": 1231.0,
+            "fob_base": 1309.0
           },
           "180d": {
-            "base_pct": 0.78,
-            "bull_pct": 9.42,
-            "bear_pct": -7.86,
-            "base_price": 1310.0,
-            "bull_price": 1422.0,
-            "bear_price": 1198.0,
-            "fob_base": 1310.0
+            "base_pct": 1.02,
+            "bull_pct": 9.66,
+            "bear_pct": -7.62,
+            "base_price": 1313.0,
+            "bull_price": 1426.0,
+            "bear_price": 1201.0,
+            "fob_base": 1313.0
           }
         },
         "drivers": [
-          {
-            "title": "Scandalul Nvidia. Verificări la companiile taiwaneze incluse pe lista neagră a administrației Trump",
-            "source": "Profit.ro",
-            "category": "Economie Agrară",
-            "tone": "bullish",
-            "pillar": "Politici UE & Comerț"
-          },
           {
             "title": "Populario este hibridul de porumb de la Soufflet Agro care îți dă producție, chiar și în condiții complicate",
             "source": "Agrointeligența",
@@ -2362,9 +2355,16 @@
             "pillar": "Climă & Recolte"
           },
           {
-            "title": "Wikipedia a crescut dintr-o enciclopedie în care articolele apăreau prea greu",
-            "source": "Profit.ro",
+            "title": "Cină în fosta sală de autopsii. Cum a fost transformată morga unui fost azil din Milano într-un restaurant cu paste și pizza",
+            "source": "Economedia",
             "category": "Economie Agrară",
+            "tone": "neutral",
+            "pillar": "Politici UE & Comerț"
+          },
+          {
+            "title": "Vinul de casă la masa de Crăciun: la ce temperatură îl servești, când îl decantezi și cu ce îl potrivești",
+            "source": "Știri Agricole",
+            "category": "Agricultură RO",
             "tone": "neutral",
             "pillar": "Politici UE & Comerț"
           }
@@ -2376,47 +2376,40 @@
         "spot_est": 900.0,
         "spot_fob": 900.0,
         "news_count": 0,
-        "news_bias": 0.081,
+        "news_bias": 0.098,
         "momentum_pct": 0.0,
         "volatility_pct": 19.0,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": 0.38,
-            "bull_pct": 5.7,
-            "bear_pct": -4.94,
-            "base_price": 903.0,
-            "bull_price": 951.0,
+            "base_pct": 0.45,
+            "bull_pct": 5.77,
+            "bear_pct": -4.87,
+            "base_price": 904.0,
+            "bull_price": 952.0,
             "bear_price": 856.0,
-            "fob_base": 903.0
+            "fob_base": 904.0
           },
           "90d": {
-            "base_pct": 0.7,
-            "bull_pct": 10.2,
-            "bear_pct": -8.8,
-            "base_price": 906.0,
-            "bull_price": 992.0,
-            "bear_price": 821.0,
-            "fob_base": 906.0
+            "base_pct": 0.84,
+            "bull_pct": 10.34,
+            "bear_pct": -8.66,
+            "base_price": 908.0,
+            "bull_price": 993.0,
+            "bear_price": 822.0,
+            "fob_base": 908.0
           },
           "180d": {
-            "base_pct": 1.03,
-            "bull_pct": 14.71,
-            "bear_pct": -12.65,
-            "base_price": 909.0,
-            "bull_price": 1032.0,
-            "bear_price": 786.0,
-            "fob_base": 909.0
+            "base_pct": 1.23,
+            "bull_pct": 14.91,
+            "bear_pct": -12.45,
+            "base_price": 911.0,
+            "bull_price": 1034.0,
+            "bear_price": 788.0,
+            "fob_base": 911.0
           }
         },
         "drivers": [
-          {
-            "title": "Reguli la plată în Pilonul II și III de pensii în 2027: Românii vor putea să-și retragă toți banii deodată și după 5 ianuarie. Retragerea a maximum 30% din bani, doar după autorizarea noilor fonduri de plată",
-            "source": "Profit.ro",
-            "category": "Economie Agrară",
-            "tone": "bullish",
-            "pillar": "Energie & Inputuri"
-          },
           {
             "title": "Populario este hibridul de porumb de la Soufflet Agro care îți dă producție, chiar și în condiții complicate",
             "source": "Agrointeligența",
@@ -2425,9 +2418,16 @@
             "pillar": "Climă & Recolte"
           },
           {
-            "title": "O firmă românească vine cu a doua cea mai ieftină ofertă de curent electric pentru populație, după Hidroelectrica. Are preț fix vreme de trei ani",
-            "source": "Economica.net",
+            "title": "Final de mandat pentru António Guterres la ONU: Care sunt principalele sale realizări și de ce lipsește un succesor",
+            "source": "Economedia",
             "category": "Economie Agrară",
+            "tone": "neutral",
+            "pillar": "Climă & Recolte"
+          },
+          {
+            "title": "António Guterres își încheie mandatul la conducerea ONU după zece ani, fără să aibă încă un succesor / Consiliul de Securitate, în impas după 11 runde de vot / Ce lasă în urmă unul dintre cei mai vehemenți critici ai industriei combustibililor fosili",
+            "source": "G4Media Economie",
+            "category": "Economie Politică",
             "tone": "neutral",
             "pillar": "Energie & Inputuri"
           }
@@ -2436,6 +2436,476 @@
     }
   },
   "news": [
+    {
+      "source": "Economedia",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Cină în fosta sală de autopsii. Cum a fost transformată morga unui fost azil din Milano într-un restaurant cu paste și pizza",
+      "summary": "Fosta sală de autopsii a spitalului psihiatric Paolo Pini din Milano a fost transformată într-un restaurant neobișnuit. Localul funcționează pe strada Ippocrate nr. 45, în cartierul Affori, chiar în incinta parcului fost...",
+      "link": "https://economedia.ro/cina-in-fosta-sala-de-autopsii-cum-a-fost-transformata-morga-unui-fost-azil-din-milano-intr-un-restaurant-cu-paste-si-pizza.html",
+      "published": "20.12.2026 12:30",
+      "published_ts": 1797769840,
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "G4Media Economie",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "MOTIVARE Tribunalul Caraș-Severin a închis în noiembrie dosarul lui Ion Bejeriță aplicând deciziile ÎCCJ privind prescripția, nu jurisprudența CJUE / Lia Savonea susține că instanța supremă aplică deciziile europene",
+      "summary": "După ce Comisia Europeană a inițiat mecanismul premergător declanșării procedurii de infringement în cazul României din cauza nerespectării deciziilor Curții de Justiție a UE privind prescripția, șefa ÎCCJ, judecătoarea ...",
+      "link": "https://www.g4media.ro/motivare-tribunalul-caras-severin-a-aplicat-deciziile-iccj-privind-prescriptia-nu-ale-cjue-si-a-incetat-procesul-penal-fata-de-pasagerul-nordis-ion-bejerita-dupa-anuntul-comisiei-europene-privind.html",
+      "published": "20.12.2026 12:22",
+      "published_ts": 1797769329,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)",
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Știri Agricole",
+      "scope": "Național",
+      "category": "Agricultură RO",
+      "title": "Vinul de casă la masa de Crăciun: la ce temperatură îl servești, când îl decantezi și cu ce îl potrivești",
+      "summary": "Ce spun sursele oenologice despre temperatura de servire a vinului alb, roze și roșu, despre decantarea vinurilor roșii vechi și despre potrivirea cu mâncărurile de Crăciun: grăsimea, sarea, zahărul. Cu un exemplu pentru...",
+      "link": "https://www.stiriagricole.ro/vin-de-casa-craciun-temperatura-servire-decantare-potrivire-67624.html",
+      "published": "20.12.2026 12:20",
+      "published_ts": 1797769200,
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "sfecla"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "G4Media Economie",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "FOTO, VIDEO Un fost militar ucrainean, evacuat în premieră cu o dronă dintr-un teritoriu ocupat de Rusia / A fost transportat în hamuri peste Nipru, la 70 de metri înălțime, la o temperatură de minus 11 grade",
+      "summary": "Armata ucraineană a folosit pentru prima dată o dronă pentru a evacua un cetățean ucrainean dintr-un teritoriu ocupat de Rusia. Un fost militar, care a trăit peste patru ani sub ocupație rusă, a fost transportat pe calea...",
+      "link": "https://www.g4media.ro/ucraina-evacuare-drona-militar-nipru-teritoriu-ocupat-rusia.html",
+      "published": "20.12.2026 12:10",
+      "published_ts": 1797768615,
+      "pillar": "Logistică & Port Constanța",
+      "pillars_all": [
+        "Logistică & Port Constanța",
+        "Geopolitică & Marea Neagră"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Economica.net",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Un conac din Transilvania din 1750 e scos la vânzare cu 235.000 de euro",
+      "summary": "O fiică de baron și un colonel de husari au locuit cândva în acest conac din Covasna, construit în urmă cu aproape trei secole. Proprietatea are 5.600 de metri pătrați de teren, pivniță boltită, terase și un vechi cuptor...",
+      "link": "https://www.economica.net/un-conac-din-transilvania-din-1750-e-scos-la-vanzare-cu-235-000-de-euro_1006836.html",
+      "published": "20.12.2026 12:03",
+      "published_ts": 1797768205,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Profit.ro",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "FOTO Nouă sală polivalentă în România, estimată la 110 milioane euro. Primăria Iași a lansat licitația pentru construcția noii săli de aproape 10.000 locuri",
+      "summary": "Primăria Iași a lansat licitația pentru execuția lucrărilor de construcție a noii săli polivalente din municipiu, urmând ca noua sală să aibă o capacitate de aproape 10.000 locuri.",
+      "link": "https://www.profit.ro/stiri/social/foto-noua-sala-polivalenta-in-romania-estimata-la-110-milioane-euro-primaria-iasi-a-lansat-licitatia-pentru-constructia-noii-sali-de-aproape-10-000-locuri-23072210?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "published": "20.12.2026 12:02",
+      "published_ts": 1797768120,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)",
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Economedia",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Final de mandat pentru António Guterres la ONU: Care sunt principalele sale realizări și de ce lipsește un succesor",
+      "summary": "António Guterres își încheie, după 10 ani, mandatul ca secretar general al ONU pe 31 decembrie. Fostul prim-ministru portughez a făcut din acțiunile climatice o prioritate a mandatului său, devenind unul dintre cei mai v...",
+      "link": "https://economedia.ro/final-de-mandat-pentru-antonio-guterres-la-onu-care-sunt-principalele-sale-realizari-si-de-ce-lipseste-un-succesor.html",
+      "published": "20.12.2026 11:45",
+      "published_ts": 1797767159,
+      "pillar": "Climă & Recolte",
+      "pillars_all": [
+        "Climă & Recolte",
+        "Logistică & Port Constanța"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "CursDeGuvernare",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Ministrul Finanțelor anunță că săptămâna viitoare va fi aprobat bugetul pentru 2027. Autoritățile locale vor primi cu 1,3 mld. lei mai mult din cote și echilibrare",
+      "summary": "Elaborarea bugetului avansează, după încărcarea datelor ordonatorilor principali de credite din administraţia centrală &#8211; în acest weekend se lucrează la integrarea acestora, astfel încât proiectul bugetului din 202...",
+      "link": "https://cursdeguvernare.ro/ministrul-nazare-anunta-saptamana-viitoare-va-fi-aprobat-bugetul.html",
+      "published": "20.12.2026 11:18",
+      "published_ts": 1797765500,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)",
+        "Geopolitică & Marea Neagră"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "CursDeGuvernare",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Președintele Dan și România, într-un document al Rusiei transmis ONU – Moscova avertizează statele europene care acordă asistență militară Ucrainei",
+      "summary": "Moscova avertizează România și alte state europene care sprijină Ucraina în războiul contra Rusiei, precizând că „nu se consideră obligată să respecte drepturile care ar putea deriva din presupusa lor neutralitate”, într...",
+      "link": "https://cursdeguvernare.ro/presedintele-dan-document-rusiei-transmis-onu.html",
+      "published": "20.12.2026 11:10",
+      "published_ts": 1797765011,
+      "pillar": "Geopolitică & Marea Neagră",
+      "pillars_all": [
+        "Geopolitică & Marea Neagră",
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 68
+    },
+    {
+      "source": "Știri Agricole",
+      "scope": "Național",
+      "category": "Agricultură RO",
+      "title": "Ouăle: cât țin, cum verifici prospețimea în apă și ce înseamnă codul de pe coajă",
+      "summary": "Codul de pe coajă (0 ecologic, 1 aer liber, 2 la sol, 3 cuști, apoi RO și numărul unității), ce arată și ce nu arată testul în apă, regula UE de 28 de zile de la ouat (Reg. 853/2004, modificat în 2022) și păstrarea la fr...",
+      "link": "https://www.stiriagricole.ro/ouale-cat-tin-testul-in-apa-codul-de-pe-coaja-67564.html",
+      "published": "20.12.2026 11:10",
+      "published_ts": 1797765000,
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "CursDeGuvernare",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Sectorul construcțiilor, pe primul loc după numărul companiilor aflate în insolvență iminentă, cu o durată medie de încasare a creanțelor de peste 800 de zile – Studiu",
+      "summary": "Sectorul construcțiilor, care generează aproape 9% din PIB-ul României, se află pe primul loc în economie după numărul companiilor aflate în insolvență iminentă, cu o durată medie de încasare a creanțelor de peste 800 de...",
+      "link": "https://cursdeguvernare.ro/sectorul-constructiilor-pe-primul-loc-dupa-numarul-companiilor-insolventa-iminenta.html",
+      "published": "20.12.2026 11:05",
+      "published_ts": 1797764747,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "G4Media Economie",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "O angajată a unei companii de transport feroviar, depistată la serviciu cu 0,62 mg/l alcool pur în aerul expirat / Polițiștii au verificat 430 de trenuri și 479 de stații de cale ferată",
+      "summary": "O angajată a unei companii de transport feroviar a fost depistată sub influența alcoolului în timpul serviciului, în urma unui control efectuat de polițiștii de la Transporturi din Bihor, potrivit unui comunicat transmis...",
+      "link": "https://www.g4media.ro/angajata-transport-feroviar-alcool-serviciu-control-politie-bihor.html",
+      "published": "20.12.2026 10:54",
+      "published_ts": 1797764068,
+      "pillar": "Logistică & Port Constanța",
+      "pillars_all": [
+        "Logistică & Port Constanța"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Economedia",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Alexandru Nazare: Bugetul pe 2027 ar putea fi gata săptămâna viitoare",
+      "summary": "Ministerul Finanțelor se află într-o etapă avansată a elaborării bugetului, toate datele fiind încărcate de ordonatorii principali de credite din administrația centrală, și lucrează în acest weekend la integrarea acestor...",
+      "link": "https://economedia.ro/alexandru-nazare-bugetul-pe-2027-ar-putea-fi-gata-saptamana-viitoare.html",
+      "published": "20.12.2026 10:45",
+      "published_ts": 1797763511,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)",
+        "Geopolitică & Marea Neagră"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "G4Media Economie",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Alexandru Nazare anunță că proiectul de buget pe 2027 ar urma să fie finalizat săptămâna viitoare / Bugetele locale vor primi cu 1,3 miliarde de lei mai mult / Cotele din impozitul pe venit rămân neschimbate / Ministrul Finanțelor spune că investițiile în trenuri metropolitane și centuri ocolitoare trebuie protejate",
+      "summary": "Ministerul Finanțelor se află într-o etapă avansată a elaborării bugetului pentru 2027, iar obiectivul este finalizarea proiectului în cursul săptămânii viitoare, a anunțat duminică ministrul Finanțelor, Alexandru Nazare...",
+      "link": "https://www.g4media.ro/buget-2027-alexandru-nazare-bugete-locale-impozit-venit.html",
+      "published": "20.12.2026 10:43",
+      "published_ts": 1797763388,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Economica.net",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Vești bune din agricultură: grâul de toamnă are suficientă apă în toată țara",
+      "summary": "Gradul de aprovizionare cu apă în cultura grâului de toamnă va fi satisfăcător şi apropiat de optim în aproape toată ţara în următoarele zile, deficite de umiditate în sol fiind doar izolat în nordul şi estul Moldovei, p...",
+      "link": "https://www.economica.net/vesti-bune-din-agricultura-graul-de-toamna-are-suficienta-apa-in-toata-tara_1006831.html",
+      "published": "20.12.2026 10:39",
+      "published_ts": 1797763174,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)",
+        "Climă & Recolte"
+      ],
+      "crops": [
+        "grau"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 68
+    },
+    {
+      "source": "Profit.ro",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Schimbare de trend în China. Mărci celebre precum Hermès și Chanel pierd teren în fața brandurilor locale",
+      "summary": "Mărcile chinezești câștigă teren în centrele comerciale de lux din China, amenințând dominația brandurilor europene. Brandurile de lux chinezești ocupă tot mai mult spațiile rezervate anterior unor case de modă europene,...",
+      "link": "https://www.profit.ro/perspective/schimbare-de-trend-in-china-marci-celebre-precum-hermes-si-chanel-pierd-teren-in-fata-brandurilor-locale-23071864?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "published": "20.12.2026 10:34",
+      "published_ts": 1797762840,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "G4Media Economie",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "450 de ingineri sârbi vor inspecta voluntar casele din Barič începând de luni / Conform primelor estimări ale experților, un număr mare de case avariate ar putea fi reparate / Două dintre victimele exploziei încă neidentificate",
+      "summary": "450 de ingineri s-au înscris pentru a evalua starea clădirilor avariate din Barič și așezările înconjurătoare. Primele echipe vor ieși pe teren luni, după ce duminică vor participa la o instruire. Decanul Facultății de I...",
+      "link": "https://www.g4media.ro/450-de-ingineri-sarbi-vor-inspecta-voluntar-casele-din-baric-incepand-de-luni-conform-primelor-estimari-ale-expertilor-un-numar-mare-de-case-avariate-ar-putea-fi-reparate-doua-dintre-victimele-ex.html",
+      "published": "20.12.2026 10:27",
+      "published_ts": 1797762456,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Profit.ro",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Scutire de plată pentru elevi, studenți și masteranzi la taxa de promovare turistică în capitală, pentru perioadele în care cazarea este prestată în scop educațional",
+      "summary": "Elevii, studenții și masteranzii din capitală vor fi scutiți de plata taxei de promovare turistică, pentru perioadele în care se cazează în scop educațional.",
+      "link": "https://www.profit.ro/taxe-si-consultanta/scutire-de-plata-pentru-elevi-studenti-si-masteranzi-la-taxa-de-promovare-turistica-in-capitala-pentru-perioadele-in-care-cazarea-este-prestata-in-scop-educational-23072024?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "published": "20.12.2026 10:08",
+      "published_ts": 1797761280,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Economica.net",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Taxă nouă în București, marți se ia decizia. Cine va fi exceptat de la plată",
+      "summary": "Consilierii generali ai Capitalei vor dezbate, marți, proiectul de hotărâre care prevede instituirea unei taxe speciale pentru promovarea turistică a municipiului București pentru anul 2027, prin aplicarea unui sume fixe...",
+      "link": "https://www.economica.net/taxa-noua-in-bucuresti-marti-se-ia-decizia-cine-va-fi-exceptat-de-la-plata_1006810.html",
+      "published": "20.12.2026 09:48",
+      "published_ts": 1797760095,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "G4Media Economie",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "António Guterres își încheie mandatul la conducerea ONU după zece ani, fără să aibă încă un succesor / Consiliul de Securitate, în impas după 11 runde de vot / Ce lasă în urmă unul dintre cei mai vehemenți critici ai industriei combustibililor fosili",
+      "summary": "António Guterres își încheie, pe 31 decembrie, cel de-al doilea mandat de secretar general al Organizației Națiunilor Unite (ONU), după zece ani în care a făcut din combaterea schimbărilor climatice una dintre priorități...",
+      "link": "https://www.g4media.ro/antonio-guterres-final-mandat-onu-succesor-impas.html",
+      "published": "20.12.2026 09:37",
+      "published_ts": 1797759422,
+      "pillar": "Energie & Inputuri",
+      "pillars_all": [
+        "Energie & Inputuri",
+        "Climă & Recolte"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Economica.net",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Confruntat cu blocada navală a SUA, Iranul caută rute alternative pentru a-și exporta petrolul",
+      "summary": "Preşedintele iranian Masud Pezeshkian a declarat duminică că guvernul său caută rute alternative pentru exportul petrolului, la aproape o săptămână după ce Teheranul a anunţat că a început să ia măsuri pentru a sparge bl...",
+      "link": "https://www.economica.net/confruntat-cu-blocada-navala-a-sua-iranul-cauta-rute-alternative-pentru-a-si-exporta-petrolul_1006797.html",
+      "published": "20.12.2026 09:35",
+      "published_ts": 1797759350,
+      "pillar": "Geopolitică & Marea Neagră",
+      "pillars_all": [
+        "Geopolitică & Marea Neagră",
+        "Energie & Inputuri"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Profit.ro",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Bucuresti.ro - Metrorex modernizează sistemul de acces în mai multe stații, investiție de peste 100 de milioane de lei",
+      "summary": "Metrorex a semnat contractul pentru modernizarea sistemului de acces și taxare în mai multe stații de pe magistralele 3 și 4. Investiția se ridică la peste 100 de milioane de lei, iar durata lucrărilor este de aproximati...",
+      "link": "https://www.profit.ro/de-weekend/bucuresti-ro-metrorex-modernizeaza-sistemul-de-acces-in-mai-multe-statii-investitie-de-peste-100-de-milioane-de-lei-23067265?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "published": "20.12.2026 09:32",
+      "published_ts": 1797759120,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Profit.ro",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "ANUNȚ Bugetul 2027, finalizat săptămâna viitoare. Sumele din cote la bugetele locale cresc cu 1,3 miliarde lei față de 2026. Nazare: Trebuie utilizat mai bine spațiul fiscal pentru proiectele de dezvoltare",
+      "summary": "În proiectul de buget pentru 2027, sumele din cote și din echilibrare care ajung la bugetele locale cresc cu aproximativ 1,3 miliarde de lei față de 2026, iar nicio comunitate nu coboară sub minimul garantat, a anunțat m...",
+      "link": "https://www.profit.ro/taxe-si-consultanta/anunt-bugetul-2027-finalizat-saptamana-viitoare-sumele-cote-bugetele-locale-cresc-1-3-miliarde-lei-fata-2026-nazare-utilizat-bine-spatiul-fiscal-proiectele-dezvoltare-23071883?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "published": "20.12.2026 09:22",
+      "published_ts": 1797758520,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune scădere preț ↓",
+      "tone": "bearish",
+      "severity": 63
+    },
     {
       "source": "Economica.net",
       "scope": "Național",
@@ -2491,26 +2961,6 @@
       "pillars_all": [
         "Logistică & Port Constanța",
         "Energie & Inputuri"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "G4Media Economie",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "Serbia cere ajutor internațional în ancheta exploziei fabricii de Prva Iskra din Barič/ FBI și-a oferit sprijinul, procurorii Eurojust ajung luni la Belgrad",
-      "summary": "Belgradul a solicitat ajutor internațional în ancheta exploziilor devastatoare care au distrus o fabrică de muniție din Barič. 16 oameni au murit, 1700 au fost rănite și o întreagă localitate a fost practic distrusă în u...",
-      "link": "https://www.g4media.ro/serbia-cere-ajutor-international-in-ancheta-exploziei-fabricii-de-prva-iskra-din-baric-fbi-si-a-oferit-sprijinul-procurorii-eurojust-ajung-luni-la-belgrad.html",
-      "published": "20.12.2026 08:53",
-      "published_ts": 1797756803,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
       ],
       "crops": [
         "all"
@@ -2602,47 +3052,6 @@
       "severity": 40
     },
     {
-      "source": "Economica.net",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "O firmă românească vine cu a doua cea mai ieftină ofertă de curent electric pentru populație, după Hidroelectrica. Are preț fix vreme de trei ani",
-      "summary": "Nova Power and Gas, companie controlată de omul de afaceri român Teofil Mureșan, vine cu o foarte interesantă ofertă de energie electrică pentru populație. Prețul este fix vreme de trei ani și este al doilea cel mai mic ...",
-      "link": "https://www.economica.net/o-firma-romaneasca-vine-cu-a-doua-cea-mai-ieftina-oferta-de-curent-electric-pentru-populatie-dupa-hidroelectrica-are-pret-fix-vreme-de-trei-ani_1006783.html",
-      "published": "20.12.2026 08:27",
-      "published_ts": 1797755272,
-      "pillar": "Energie & Inputuri",
-      "pillars_all": [
-        "Energie & Inputuri"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Profit.ro",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Asiguratorii, obligați să achite prime tot mai mari pentru accidentările fotbaliștilor. S-a ajuns la aproape un miliard de euro în ultimul sezon european",
-      "summary": "Plățile la care sunt obligate companiile de asigurări să le suporte în urma accidentărilor jucătorilor din cele cinci ligi de fotbal masculin de top din Europa au crescut vertiginos până la aproape 1 miliard de euro (936...",
-      "link": "https://www.profit.ro/profitul-tau/sport/asiguratorii-obligati-sa-achite-prime-tot-mai-mari-pentru-accidentarile-fotbalistilor-s-a-ajuns-la-aproape-un-miliard-de-euro-in-ultimul-sezon-european-23071704?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "published": "20.12.2026 08:22",
-      "published_ts": 1797754920,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)",
-        "Logistică & Port Constanța"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
       "source": "Economedia",
       "scope": "Național",
       "category": "Economie Agrară",
@@ -2663,106 +3072,6 @@
       "severity": 40
     },
     {
-      "source": "G4Media Economie",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "Autostrada Moldovei. Circulația pe A7 între Bacău și Roman ar urma să se deschidă pe 23 decembrie, cu 13 luni de întârziere / De la București la Roman, în mai puțin de trei ore / Când se va putea circula până la Pașcani",
-      "summary": "Circulația pe cei 30,3 km ai Autostrăzii Moldovei (A7), între nodurile rutiere Bacău Nord și Roman Sud, ar urma să fie deschisă miercuri, 23 decembrie, cel mai probabil în cursul după-amiezii, cu 13 luni întârziere față ...",
-      "link": "https://www.g4media.ro/autostrada-a7-bacau-roman-deschidere-23-decembrie-2026.html",
-      "published": "20.12.2026 07:34",
-      "published_ts": 1797752057,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Profit.ro",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Wikipedia a crescut dintr-o enciclopedie în care articolele apăreau prea greu",
-      "summary": "Wikipedia a fost lansată la 15 ianuarie 2001, dar proiectul nu pornise direct cu ideea unei enciclopedii editate atât de liber.",
-      "link": "https://www.profit.ro/povesti-cu-profit/it-c/wikipedia-a-crescut-dintr-o-enciclopedie-in-care-articolele-apareau-prea-greu-23066927?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "published": "20.12.2026 07:32",
-      "published_ts": 1797751920,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Economedia",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Defic Globe extinde portofoliul din România cu două noi parcuri solare / Undă verde de la ANRE",
-      "summary": "Două companii de proiect ale turcilor de la Defic Globe au primit autorizația de înființare pentru două parcuri fotovoltaice de dimensiuni mai mici, în sudul țării, transmite e-nergia. Solis Renewable a primit autorizați...",
-      "link": "https://economedia.ro/defic-globe-extinde-portofoliul-din-romania-cu-doua-noi-parcuri-solare-unda-verde-de-la-anre.html",
-      "published": "20.12.2026 07:30",
-      "published_ts": 1797751804,
-      "pillar": "Logistică & Port Constanța",
-      "pillars_all": [
-        "Logistică & Port Constanța"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Profit.ro",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Reguli la plată în Pilonul II și III de pensii în 2027: Românii vor putea să-și retragă toți banii deodată și după 5 ianuarie. Retragerea a maximum 30% din bani, doar după autorizarea noilor fonduri de plată",
-      "summary": "Românii care au contribuit la Pilonul II (pensii obligatorii administrate privat) și Pilonul III (pensii private facultative) și îndeplinesc condițiile de pensionare vor putea să-și retragă în continuare toți banii deoda...",
-      "link": "https://www.profit.ro/povesti-cu-profit/financiar/reguli-plata-pilonul-ii-iii-pensii-2027-romanii-vor-putea-retraga-toti-banii-deodata-dupa-5-ianuarie-retragerea-maximum-30-bani-dupa-autorizarea-noilor-fonduri-plata-23071631?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "published": "20.12.2026 07:28",
-      "published_ts": 1797751680,
-      "pillar": "Energie & Inputuri",
-      "pillars_all": [
-        "Energie & Inputuri"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 80
-    },
-    {
-      "source": "Profit.ro",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Scandalul Nvidia. Verificări la companiile taiwaneze incluse pe lista neagră a administrației Trump",
-      "summary": "Companiile taiwaneze incluse pe lista neagră comercială a administrației Trump vor fi verificate de către ministerul Economiei din Taiwan, ca urmare a intensificării eforturilor Statelor Unite de a combate contrabanda cu...",
-      "link": "https://www.profit.ro/povesti-cu-profit/it-c/scandalul-nvidia-verificari-la-companiile-taiwaneze-incluse-pe-lista-neagra-a-administratiei-trump-23071565?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "published": "20.12.2026 07:17",
-      "published_ts": 1797751020,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 68
-    },
-    {
       "source": "Revista Ferma",
       "scope": "Național",
       "category": "Agricultură RO",
@@ -2774,68 +3083,6 @@
       "pillar": "Politici UE & Comerț",
       "pillars_all": [
         "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "G4Media Economie",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "The Guardian: CIA a avertizat serviciile secrete europene că Rusia ar putea ataca un stat NATO pentru a testa unitatea Alianței / Una dintre temeri este că un conflict militar direct ar putea izbucni în urma unei succesiuni de acțiuni și riposte",
-      "summary": "CIA, serviciul american de informații externe, i-a avertizat pe omologii săi europeni, la sfârșitul verii, că Rusia ar putea lansa o incursiune militară limitată pe teritoriul unui stat membru NATO pentru a testa capacit...",
-      "link": "https://www.g4media.ro/cia-avertisment-europa-posibil-atac-rusia-nato-sabotaj.html",
-      "published": "20.12.2026 07:06",
-      "published_ts": 1797750418,
-      "pillar": "Geopolitică & Marea Neagră",
-      "pillars_all": [
-        "Geopolitică & Marea Neagră",
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 68
-    },
-    {
-      "source": "Profit.ro",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "România a depășit 1.500 de km de autostradă, dar a ratat ținta de 200 km inaugurați în 2026. Ar urma să treacă peste Olanda sau Grecia, dar densitatea drumurilor de mare viteză va rămâne cu mult sub media europeană",
-      "summary": "România a ajuns la un total de aproximativ 1.560 kilometri de autostradă, odată cu segmentele inaugurate pe A0, pe A7, pe A3, și mai are în construcție, teoretic, alți 850 kilometri, care vor fi finalizați, dacă sunt res...",
-      "link": "https://www.profit.ro/povesti-cu-profit/auto-transporturi/romania-depasit-1-500-km-autostrada-ratat-tinta-200-km-inaugurati-2026-ar-urma-treaca-peste-olanda-grecia-densitatea-drumurilor-mare-viteza-ramane-mult-media-europeana-23067047?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "published": "20.12.2026 07:00",
-      "published_ts": 1797750000,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Economica.net",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Dacia Hipster are deja un rival – elvețienii de la Micro prezintă Microverdi VIDEO",
-      "summary": "Elvețienii de la Micro accelerează către producția de serie a unui mini-SUV electric de circa 15.000 de euro numit Microverdi, în timp ce Dacia încă evaluează lansarea pe piață a conceptului Hipster.",
-      "link": "https://www.economica.net/microverdi-mini-suv-electric-15000-euro-hipster_1006745.html",
-      "published": "20.12.2026 06:28",
-      "published_ts": 1797748121,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)",
-        "Climă & Recolte"
       ],
       "crops": [
         "all"
@@ -2865,26 +3112,6 @@
       "severity": 68
     },
     {
-      "source": "Economedia",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Mașina sau trenul până la târgurile de Crăciun? Calculatorul Economedia compară timpul și costul drumului din 41 de orașe",
-      "summary": "Cât costă să ajungi la târgurile de Crăciun din Brașov, Sibiu, Craiova, Cluj-Napoca, Iași, Timișoara și Oradea? Economedia a pregătit un calculator interactiv care compară călătoria cu mașina și cu trenul, în funcție de ...",
-      "link": "https://economedia.ro/masina-sau-trenul-pana-la-targurile-de-craciun-calculatorul-economedia-compara-timpul-si-costul-drumului-din-41-de-orase.html",
-      "published": "20.12.2026 06:00",
-      "published_ts": 1797746413,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
       "source": "BBC World Geopolitics",
       "scope": "Internațional",
       "category": "Internațional",
@@ -2896,47 +3123,6 @@
       "pillar": "Politici UE & Comerț",
       "pillars_all": [
         "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "G4Media Economie",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "FOTO Furtuna Diane: Valuri de peste 25 m, prognozate în Atlantic, pe coasta Portugaliei / Cod roșu și condiții rare pentru formarea legendarului val „Big Mama”, de 30 de metri, la Nazaré / Turiștii, avertizați să nu se apropie de ocean",
-      "summary": "Furtuna Diane, o depresiune atlantică, ar putea genera în acest weekend valuri de peste 25 de metri în apropierea coastelor Portugaliei, în zona stațiunii Nazaré, una dintre cele mai cunoscute destinații din lume pentru ...",
-      "link": "https://www.g4media.ro/furtuna-diane-portugalia-valuri-uriase-nazare-cod-rosu-big-mama.html",
-      "published": "20.12.2026 05:14",
-      "published_ts": 1797743671,
-      "pillar": "Logistică & Port Constanța",
-      "pillars_all": [
-        "Logistică & Port Constanța",
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Economedia",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "România prin ochii unei jurnaliste din SUA. Vizită în satul Viscri, la Casa Regelui Charles și degustarea gastronomiei locale",
-      "summary": "Zburând spre București, jurnalista Jeri Clausing stătea lângă un american care locuia de mai mulți ani în România, împreună cu soția sa româncă. Înainte de aterizarea în România, locul în care aceasta și-a petrecut vacan...",
-      "link": "https://economedia.ro/romania-prin-ochii-unei-jurnaliste-din-sua-vizita-in-satul-viscri-la-casa-regelui-charles-si-degustarea-gastronomiei-locale.html",
-      "published": "20.12.2026 04:00",
-      "published_ts": 1797739253,
-      "pillar": "Energie & Inputuri",
-      "pillars_all": [
-        "Energie & Inputuri"
       ],
       "crops": [
         "all"
@@ -2979,47 +3165,6 @@
       "pillars_all": [
         "Macro & Valutar (EUR/RON)",
         "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "G4Media Economie",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "Clima, energia și securitatea nu mai pot fi separate. De ce are România nevoie de diplomație climatică și cum își poate proteja economia, infrastructura și resursele – analiză InfoClima",
-      "summary": "România riscă să piardă influență în negocierile internaționale și oportunități de atragere a investițiilor dacă nu își definește propriile priorități în domeniul diplomației climatice, în condițiile în care tranziția că...",
-      "link": "https://www.g4media.ro/romania-diplomatie-climatica-energie-securitate-resurse-infoclima.html",
-      "published": "19.12.2026 19:49",
-      "published_ts": 1797709767,
-      "pillar": "Climă & Recolte",
-      "pillars_all": [
-        "Climă & Recolte",
-        "Logistică & Port Constanța"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "G4Media Economie",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "Șapte pompieri din Chile ce au provocat un incendiu devastator, în care au murit 138 de oameni, al doilea cel mai mortal incendiu de vegetație de pe glob, produs în 2024, condamnați la pedepse cu închisoarea de până la 38 de ani",
-      "summary": "Un tribunal chilian a condamnat vineri șapte pompieri la pedepse cuprinse între 21 și 38 de ani de închisoare pentru provocarea unui incendiu devastator în 2024, în urma căruia au murit 138 de oameni. Pompierii au urmări...",
-      "link": "https://www.g4media.ro/pompieri-chile-condamnati-incendiu-138-morti-ore-suplimentare.html",
-      "published": "19.12.2026 19:04",
-      "published_ts": 1797707052,
-      "pillar": "Energie & Inputuri",
-      "pillars_all": [
-        "Energie & Inputuri"
       ],
       "crops": [
         "all"
@@ -3234,26 +3379,6 @@
       "signal": "Neutru / Monitorizare →",
       "tone": "neutral",
       "severity": 40
-    },
-    {
-      "source": "CursDeGuvernare",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "Ministrul Finanțelor, despre bugetul anului 2027: „Prin decizie politică, zona socială a fost prioritizată, vom adapta zona de investiții”",
-      "summary": "Actualul guvern prioritizează ”zona socială”, iar acest lucru se va reflecta și în bugetul pentru anul viitor, în care investițiile, în scădere, trebuie adaptate ”astfel încât ajustarea (fiscală) să-și atingă scopul și s...",
-      "link": "https://cursdeguvernare.ro/guvernul-niculescu-prioritizeaza-cheltuielile-sociale-investitiile-scad.html",
-      "published": "19.12.2026 07:45",
-      "published_ts": 1797666359,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune scădere preț ↓",
-      "tone": "bearish",
-      "severity": 63
     },
     {
       "source": "AgroTV România",
@@ -3532,128 +3657,6 @@
       "pillar": "Politici UE & Comerț",
       "pillars_all": [
         "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Știri Agricole",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Tractor second-hand din Germania sau Olanda: ce TVA plătești, ce acte îți trebuie și cum îl înregistrezi acasă",
-      "summary": "Cine plătește TVA la un tractor folosit adus din Germania sau Olanda: persoana fizică (de regulă 19% sau 21% în țara vânzătorului), firma înregistrată în scopuri de TVA (21% prin taxare inversă) și agricultorul în regim ...",
-      "link": "https://www.stiriagricole.ro/tractor-second-hand-germania-olanda-tva-acte-rar-inregistrare-67544.html",
-      "published": "18.12.2026 14:40",
-      "published_ts": 1797604800,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Agrobiznes RO",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Opt tineri fermieri au fost numiți consilieri onorifici ai ministrului Agriculturii din România",
-      "summary": "Opt tineri fermieri din comunitatea „Tineri Lideri pentru Agricultură” (TLA), program dezvoltat de Clubul Fermierilor Români, au fost numiți, pe 18 decembrie 2026, prin ordin de ministru, consilieri onorifici ai ministru...",
-      "link": "https://agrobiznes.ro/66258-opt-tineri-fermieri-au-fost-numiti-consilieri-onorifici-ai-ministrului-agriculturii-din-romania/",
-      "published": "18.12.2026 14:00",
-      "published_ts": 1797602400,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Știri Agricole",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Vinzi ouă, lapte sau miere din gospodărie: înregistrarea DSVSA, cantitățile permise și tariful de la 14 lei",
-      "summary": "Ordinul ANSVSA nr. 111/2008, la zi: vânzarea directă de ouă, lapte crud și miere cere înregistrare la DSVSA (număr VD, cel mult 30 de zile, tarif de la 14 lei, fără TVA). Plafoane: 300 l/zi lapte de vacă, 100 l/zi alte s...",
-      "link": "https://www.stiriagricole.ro/vanzare-directa-oua-lapte-miere-inregistrare-dsvsa-cantitati-tarif-67543.html",
-      "published": "18.12.2026 13:30",
-      "published_ts": 1797600600,
-      "pillar": "Geopolitică & Marea Neagră",
-      "pillars_all": [
-        "Geopolitică & Marea Neagră"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Agrobiznes RO",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "MADR: România şi Grecia vor să consolideze cooperarea în domeniul agriculturii şi irigaţiilor",
-      "summary": "România şi Grecia urmăresc aprofundarea parteneriatului strategic în sectorul agricol, prin schimbul de bune practici şi identificarea unor noi oportunităţi de cooperare în beneficiul fermierilor din cele două state, cu ...",
-      "link": "https://agrobiznes.ro/66256-madr-romania-si-grecia-vor-sa-consolideze-cooperarea-in-domeniul-agriculturii-si-irigatiilor/",
-      "published": "18.12.2026 13:10",
-      "published_ts": 1797599413,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț",
-        "Logistică & Port Constanța"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Știri Agricole",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Ciuperci champignon în pivniță: compostul, temperatura și câte kilograme scoți pe metru pătrat",
-      "summary": "Cum se cultivă champignonul: compost în faza I, II și III, incubare, strat de acoperire, temperaturi și CO2 pe faze, valuri de recoltă și producție pe metru pătrat, din Penn State Extension, USDA și studii publicate.",
-      "link": "https://www.stiriagricole.ro/champignon-in-pivnita-compost-temperatura-kg-pe-metru-patrat-67542.html",
-      "published": "18.12.2026 12:20",
-      "published_ts": 1797596400,
-      "pillar": "Climă & Recolte",
-      "pillars_all": [
-        "Climă & Recolte"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Agrobiznes RO",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Cultivatorii de usturoi din Buzău au beneficiat de subvenții de aproape 1,7 milioane de euro în 2026",
-      "summary": "Direcția pentru Agricultură Județeană (DAJ) Buzău a efectuat în anul 2026 plăți de aproape 1,7 milioane de euro către cultivatorii de usturoi, în cadrul programului de susținere a producției, transmite agerpres.ro. Fermi...",
-      "link": "https://agrobiznes.ro/66254-cultivatorii-de-usturoi-din-buzau-au-beneficiat-de-subventii-de-aproape-17-milioane-de-euro-in-2026/",
-      "published": "18.12.2026 12:06",
-      "published_ts": 1797595594,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)",
-        "Climă & Recolte"
       ],
       "crops": [
         "all"
