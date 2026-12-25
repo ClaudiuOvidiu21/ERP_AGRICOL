@@ -1,5 +1,5 @@
 {
-  "updated_at": "25.12.2026 12:42 UTC",
+  "updated_at": "25.12.2026 15:37 UTC",
   "fx": {
     "eur_ron": 5.3489,
     "eur_delta_pct": 0.0,
@@ -1906,27 +1906,27 @@
   },
   "polycrisis": {
     "pillar_scores": {
-      "Geopolitică & Marea Neagră": 60.7,
+      "Geopolitică & Marea Neagră": 61.7,
       "Energie & Inputuri": 34.4,
-      "Macro & Valutar (EUR/RON)": 59.9,
-      "Climă & Recolte": 57.1,
-      "Logistică & Port Constanța": 59.5,
-      "Politici UE & Comerț": 55.6
+      "Macro & Valutar (EUR/RON)": 58.6,
+      "Climă & Recolte": 55.8,
+      "Logistică & Port Constanța": 58.3,
+      "Politici UE & Comerț": 55.0
     },
-    "composite": 66.4,
+    "composite": 66.0,
     "elevated_count": 5,
     "regime": "Tensiune Ridicată"
   },
   "forecasts": {
-    "generated_at": "25.12.2026 12:42 UTC",
+    "generated_at": "25.12.2026 15:37 UTC",
     "methodology": "Model hibrid transparent: sentiment știri (agricultură, economie agrară, economie politică RO/UE) ponderat pe sensibilitatea fiecărei culturi + momentum bursier (MA20/MA60) + benzi de volatilitate istorică (±1σ).",
     "pillar_bias": {
-      "Geopolitică & Marea Neagră": 0.343,
+      "Geopolitică & Marea Neagră": 0.269,
       "Energie & Inputuri": 0.0,
-      "Macro & Valutar (EUR/RON)": 0.166,
-      "Climă & Recolte": -0.099,
-      "Logistică & Port Constanța": 0.139,
-      "Politici UE & Comerț": 0.004
+      "Macro & Valutar (EUR/RON)": 0.007,
+      "Climă & Recolte": -0.115,
+      "Logistică & Port Constanța": 0.084,
+      "Politici UE & Comerț": 0.028
     },
     "crops": {
       "grau": {
@@ -1935,37 +1935,37 @@
         "spot_est": 950.0,
         "spot_fob": 950.0,
         "news_count": 4,
-        "news_bias": -0.032,
+        "news_bias": -0.057,
         "momentum_pct": -7.21,
         "volatility_pct": 26.7,
         "sentiment": "Bearish (Scădere ↓)",
         "horizons": {
           "30d": {
-            "base_pct": -1.51,
-            "bull_pct": 5.95,
-            "bear_pct": -8.97,
-            "base_price": 936.0,
-            "bull_price": 1007.0,
-            "bear_price": 865.0,
-            "fob_base": 936.0
+            "base_pct": -1.63,
+            "bull_pct": 5.83,
+            "bear_pct": -9.09,
+            "base_price": 935.0,
+            "bull_price": 1005.0,
+            "bear_price": 864.0,
+            "fob_base": 935.0
           },
           "90d": {
-            "base_pct": -2.81,
-            "bull_pct": 10.52,
-            "bear_pct": -16.14,
-            "base_price": 923.0,
-            "bull_price": 1050.0,
-            "bear_price": 797.0,
-            "fob_base": 923.0
+            "base_pct": -3.02,
+            "bull_pct": 10.31,
+            "bear_pct": -16.35,
+            "base_price": 921.0,
+            "bull_price": 1048.0,
+            "bear_price": 795.0,
+            "fob_base": 921.0
           },
           "180d": {
-            "base_pct": -4.14,
-            "bull_pct": 15.05,
-            "bear_pct": -23.33,
-            "base_price": 911.0,
-            "bull_price": 1093.0,
-            "bear_price": 728.0,
-            "fob_base": 911.0
+            "base_pct": -4.45,
+            "bull_pct": 14.74,
+            "bear_pct": -23.64,
+            "base_price": 908.0,
+            "bull_price": 1090.0,
+            "bear_price": 725.0,
+            "fob_base": 908.0
           }
         },
         "drivers": [
@@ -1998,37 +1998,37 @@
         "spot_est": 850.0,
         "spot_fob": 850.0,
         "news_count": 3,
-        "news_bias": 0.04,
+        "news_bias": 0.018,
         "momentum_pct": -7.21,
         "volatility_pct": 26.7,
         "sentiment": "Bearish (Scădere ↓)",
         "horizons": {
           "30d": {
-            "base_pct": -1.18,
-            "bull_pct": 6.28,
-            "bear_pct": -8.64,
-            "base_price": 840.0,
+            "base_pct": -1.28,
+            "bull_pct": 6.18,
+            "bear_pct": -8.74,
+            "base_price": 839.0,
             "bull_price": 903.0,
-            "bear_price": 777.0,
-            "fob_base": 840.0
+            "bear_price": 776.0,
+            "fob_base": 839.0
           },
           "90d": {
-            "base_pct": -2.19,
-            "bull_pct": 11.14,
-            "bear_pct": -15.52,
-            "base_price": 831.0,
-            "bull_price": 945.0,
-            "bear_price": 718.0,
-            "fob_base": 831.0
+            "base_pct": -2.38,
+            "bull_pct": 10.95,
+            "bear_pct": -15.71,
+            "base_price": 830.0,
+            "bull_price": 943.0,
+            "bear_price": 716.0,
+            "fob_base": 830.0
           },
           "180d": {
-            "base_pct": -3.22,
-            "bull_pct": 15.97,
-            "bear_pct": -22.41,
-            "base_price": 823.0,
-            "bull_price": 986.0,
-            "bear_price": 660.0,
-            "fob_base": 823.0
+            "base_pct": -3.5,
+            "bull_pct": 15.69,
+            "bear_pct": -22.69,
+            "base_price": 820.0,
+            "bull_price": 983.0,
+            "bear_price": 657.0,
+            "fob_base": 820.0
           }
         },
         "drivers": [
@@ -2061,37 +2061,37 @@
         "spot_est": 950.0,
         "spot_fob": 950.0,
         "news_count": 3,
-        "news_bias": 0.159,
+        "news_bias": 0.138,
         "momentum_pct": -2.15,
         "volatility_pct": 21.7,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": 0.33,
-            "bull_pct": 6.39,
-            "bear_pct": -5.73,
-            "base_price": 953.0,
-            "bull_price": 1011.0,
-            "bear_price": 896.0,
-            "fob_base": 953.0
+            "base_pct": 0.23,
+            "bull_pct": 6.29,
+            "bear_pct": -5.83,
+            "base_price": 952.0,
+            "bull_price": 1010.0,
+            "bear_price": 895.0,
+            "fob_base": 952.0
           },
           "90d": {
-            "base_pct": 0.61,
-            "bull_pct": 11.44,
-            "bear_pct": -10.22,
-            "base_price": 956.0,
-            "bull_price": 1059.0,
-            "bear_price": 853.0,
-            "fob_base": 956.0
+            "base_pct": 0.43,
+            "bull_pct": 11.26,
+            "bear_pct": -10.4,
+            "base_price": 954.0,
+            "bull_price": 1057.0,
+            "bear_price": 851.0,
+            "fob_base": 954.0
           },
           "180d": {
-            "base_pct": 0.9,
-            "bull_pct": 16.49,
-            "bear_pct": -14.69,
-            "base_price": 959.0,
-            "bull_price": 1107.0,
-            "bear_price": 810.0,
-            "fob_base": 959.0
+            "base_pct": 0.64,
+            "bull_pct": 16.23,
+            "bear_pct": -14.95,
+            "base_price": 956.0,
+            "bull_price": 1104.0,
+            "bear_price": 808.0,
+            "fob_base": 956.0
           }
         },
         "drivers": [
@@ -2123,41 +2123,48 @@
         "name": "Floarea-soarelui",
         "spot_est": 2400.0,
         "spot_fob": 2400.0,
-        "news_count": 1,
-        "news_bias": 0.04,
+        "news_count": 2,
+        "news_bias": 0.02,
         "momentum_pct": 1.41,
         "volatility_pct": 17.0,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": 0.45,
-            "bull_pct": 5.21,
-            "bear_pct": -4.31,
-            "base_price": 2411.0,
-            "bull_price": 2525.0,
-            "bear_price": 2297.0,
-            "fob_base": 2411.0
+            "base_pct": 0.36,
+            "bull_pct": 5.12,
+            "bear_pct": -4.4,
+            "base_price": 2409.0,
+            "bull_price": 2523.0,
+            "bear_price": 2294.0,
+            "fob_base": 2409.0
           },
           "90d": {
-            "base_pct": 0.84,
-            "bull_pct": 9.34,
-            "bear_pct": -7.66,
-            "base_price": 2420.0,
-            "bull_price": 2624.0,
-            "bear_price": 2216.0,
-            "fob_base": 2420.0
+            "base_pct": 0.67,
+            "bull_pct": 9.17,
+            "bear_pct": -7.83,
+            "base_price": 2416.0,
+            "bull_price": 2620.0,
+            "bear_price": 2212.0,
+            "fob_base": 2416.0
           },
           "180d": {
-            "base_pct": 1.24,
-            "bull_pct": 13.48,
-            "bear_pct": -11.0,
-            "base_price": 2430.0,
-            "bull_price": 2724.0,
-            "bear_price": 2136.0,
-            "fob_base": 2430.0
+            "base_pct": 0.98,
+            "bull_pct": 13.22,
+            "bear_pct": -11.26,
+            "base_price": 2424.0,
+            "bull_price": 2717.0,
+            "bear_price": 2130.0,
+            "fob_base": 2424.0
           }
         },
         "drivers": [
+          {
+            "title": "România importă din Ucraina, prin portul Constanța, zeci de mii de tone de ulei de floarea-soarelui",
+            "source": "Profit.ro",
+            "category": "Economie Agrară",
+            "tone": "neutral",
+            "pillar": "Logistică & Port Constanța"
+          },
           {
             "title": "Piața cerealelor înainte de Crăciun: la ce prețuri încheie anul grâul, porumbul și oleaginoasele la Constanța",
             "source": "Agrointeligența",
@@ -2166,16 +2173,9 @@
             "pillar": "Climă & Recolte"
           },
           {
-            "title": "Sentimentul pro-european se consolidează în Ungaria după înfrângerea categorică în alegeri a lui Viktor Orban, iar rezervele față de Ucraina se atenuează",
+            "title": "Proteste violente ale opoziției de dreapta din Israel împotriva guvernului minoritar condus de Gadi Eisenkot. Liderul opoziției, Benjamin Netanyahu, acuzat că împinge țara înspre un război civil",
             "source": "G4Media Economie",
             "category": "Economie Politică",
-            "tone": "bullish",
-            "pillar": "Geopolitică & Marea Neagră"
-          },
-          {
-            "title": "Demand for cash jumps in Canada after cyber-attack warning",
-            "source": "BBC Business",
-            "category": "Internațional",
             "tone": "bullish",
             "pillar": "Geopolitică & Marea Neagră"
           }
@@ -2187,37 +2187,37 @@
         "spot_est": 2300.0,
         "spot_fob": 2300.0,
         "news_count": 2,
-        "news_bias": -0.175,
+        "news_bias": -0.19,
         "momentum_pct": 1.41,
         "volatility_pct": 18.0,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": -0.54,
-            "bull_pct": 4.5,
-            "bear_pct": -5.58,
-            "base_price": 2288.0,
-            "bull_price": 2404.0,
-            "bear_price": 2172.0,
-            "fob_base": 2288.0
+            "base_pct": -0.61,
+            "bull_pct": 4.43,
+            "bear_pct": -5.65,
+            "base_price": 2286.0,
+            "bull_price": 2402.0,
+            "bear_price": 2170.0,
+            "fob_base": 2286.0
           },
           "90d": {
-            "base_pct": -1.01,
-            "bull_pct": 7.99,
-            "bear_pct": -10.01,
-            "base_price": 2277.0,
-            "bull_price": 2484.0,
-            "bear_price": 2070.0,
-            "fob_base": 2277.0
+            "base_pct": -1.13,
+            "bull_pct": 7.87,
+            "bear_pct": -10.13,
+            "base_price": 2274.0,
+            "bull_price": 2481.0,
+            "bear_price": 2067.0,
+            "fob_base": 2274.0
           },
           "180d": {
-            "base_pct": -1.48,
-            "bull_pct": 11.48,
-            "bear_pct": -14.44,
-            "base_price": 2266.0,
-            "bull_price": 2564.0,
-            "bear_price": 1968.0,
-            "fob_base": 2266.0
+            "base_pct": -1.67,
+            "bull_pct": 11.29,
+            "bear_pct": -14.63,
+            "base_price": 2262.0,
+            "bull_price": 2560.0,
+            "bear_price": 1964.0,
+            "fob_base": 2262.0
           }
         },
         "drivers": [
@@ -2250,36 +2250,36 @@
         "spot_est": 200.0,
         "spot_fob": 200.0,
         "news_count": 0,
-        "news_bias": 0.02,
+        "news_bias": -0.005,
         "momentum_pct": 0.0,
         "volatility_pct": 10.0,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": 0.09,
-            "bull_pct": 2.89,
-            "bear_pct": -2.71,
+            "base_pct": -0.02,
+            "bull_pct": 2.78,
+            "bear_pct": -2.82,
             "base_price": 200.0,
             "bull_price": 206.0,
-            "bear_price": 195.0,
+            "bear_price": 194.0,
             "fob_base": 200.0
           },
           "90d": {
-            "base_pct": 0.17,
-            "bull_pct": 5.17,
-            "bear_pct": -4.83,
+            "base_pct": -0.04,
+            "bull_pct": 4.96,
+            "bear_pct": -5.04,
             "base_price": 200.0,
             "bull_price": 210.0,
             "bear_price": 190.0,
             "fob_base": 200.0
           },
           "180d": {
-            "base_pct": 0.25,
-            "bull_pct": 7.45,
-            "bear_pct": -6.95,
+            "base_pct": -0.07,
+            "bull_pct": 7.13,
+            "bear_pct": -7.27,
             "base_price": 200.0,
-            "bull_price": 215.0,
-            "bear_price": 186.0,
+            "bull_price": 214.0,
+            "bear_price": 185.0,
             "fob_base": 200.0
           }
         },
@@ -2313,37 +2313,37 @@
         "spot_est": 1300.0,
         "spot_fob": 1300.0,
         "news_count": 0,
-        "news_bias": 0.04,
+        "news_bias": 0.005,
         "momentum_pct": 0.0,
         "volatility_pct": 12.0,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": 0.18,
-            "bull_pct": 3.54,
-            "bear_pct": -3.18,
-            "base_price": 1302.0,
-            "bull_price": 1346.0,
-            "bear_price": 1259.0,
-            "fob_base": 1302.0
+            "base_pct": 0.02,
+            "bull_pct": 3.38,
+            "bear_pct": -3.34,
+            "base_price": 1300.0,
+            "bull_price": 1344.0,
+            "bear_price": 1257.0,
+            "fob_base": 1300.0
           },
           "90d": {
-            "base_pct": 0.34,
-            "bull_pct": 6.34,
-            "bear_pct": -5.66,
-            "base_price": 1304.0,
-            "bull_price": 1382.0,
-            "bear_price": 1226.0,
-            "fob_base": 1304.0
+            "base_pct": 0.04,
+            "bull_pct": 6.04,
+            "bear_pct": -5.96,
+            "base_price": 1301.0,
+            "bull_price": 1379.0,
+            "bear_price": 1223.0,
+            "fob_base": 1301.0
           },
           "180d": {
-            "base_pct": 0.51,
-            "bull_pct": 9.15,
-            "bear_pct": -8.13,
-            "base_price": 1307.0,
-            "bull_price": 1419.0,
-            "bear_price": 1194.0,
-            "fob_base": 1307.0
+            "base_pct": 0.06,
+            "bull_pct": 8.7,
+            "bear_pct": -8.58,
+            "base_price": 1301.0,
+            "bull_price": 1413.0,
+            "bear_price": 1188.0,
+            "fob_base": 1301.0
           }
         },
         "drivers": [
@@ -2376,37 +2376,37 @@
         "spot_est": 900.0,
         "spot_fob": 900.0,
         "news_count": 0,
-        "news_bias": 0.014,
+        "news_bias": -0.022,
         "momentum_pct": 0.0,
         "volatility_pct": 19.0,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": 0.07,
-            "bull_pct": 5.39,
-            "bear_pct": -5.25,
-            "base_price": 901.0,
-            "bull_price": 949.0,
-            "bear_price": 853.0,
-            "fob_base": 901.0
+            "base_pct": -0.1,
+            "bull_pct": 5.22,
+            "bear_pct": -5.42,
+            "base_price": 899.0,
+            "bull_price": 947.0,
+            "bear_price": 851.0,
+            "fob_base": 899.0
           },
           "90d": {
-            "base_pct": 0.12,
-            "bull_pct": 9.62,
-            "bear_pct": -9.38,
-            "base_price": 901.0,
-            "bull_price": 987.0,
-            "bear_price": 816.0,
-            "fob_base": 901.0
+            "base_pct": -0.19,
+            "bull_pct": 9.31,
+            "bear_pct": -9.69,
+            "base_price": 898.0,
+            "bull_price": 984.0,
+            "bear_price": 813.0,
+            "fob_base": 898.0
           },
           "180d": {
-            "base_pct": 0.18,
-            "bull_pct": 13.86,
-            "bear_pct": -13.5,
-            "base_price": 902.0,
-            "bull_price": 1025.0,
-            "bear_price": 778.0,
-            "fob_base": 902.0
+            "base_pct": -0.28,
+            "bull_pct": 13.4,
+            "bear_pct": -13.96,
+            "base_price": 897.0,
+            "bull_price": 1021.0,
+            "bear_price": 774.0,
+            "fob_base": 897.0
           }
         },
         "drivers": [
@@ -2436,6 +2436,210 @@
     }
   },
   "news": [
+    {
+      "source": "G4Media Economie",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Proteste violente ale opoziției de dreapta din Israel împotriva guvernului minoritar condus de Gadi Eisenkot. Liderul opoziției, Benjamin Netanyahu, acuzat că împinge țara înspre un război civil",
+      "summary": "Peste 130 de foști membri ai Knessetului și foști miniștri au semnat o declarație prin care condamnă atacurile violente repetate asupra arabilor israelieni, comise în ultimele săptămâni de către protestatari de dreapta a...",
+      "link": "https://www.g4media.ro/proteste-violente-ale-opozitiei-de-dreapta-din-israel-impotriva-guvernului-minoritar-condus-de-gadi-eisenkot-liderul-opozitiei-benjamin-netanyahu-acuzat-ca-impinge-tara-inspre-un-razboi-civil.html",
+      "published": "25.12.2026 14:43",
+      "published_ts": 1798209792,
+      "pillar": "Geopolitică & Marea Neagră",
+      "pillars_all": [
+        "Geopolitică & Marea Neagră",
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 80
+    },
+    {
+      "source": "Economedia",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Primă de Crăciun de 1.000 de euro pentru fiecare dintre cei 70 de angajați ai unei companii din Italia. Afacerea de familie a pornit într-un garaj, în urmă cu peste 50 de ani",
+      "summary": "O companie de familie din Italia le-a oferit angajaților câte 1.000 de euro de Crăciun, pe lângă salarii și bonusurile acordate în mod obișnuit. Firma a alocat în total 70.000 de euro pentru a-i recompensa pe cei 70 de s...",
+      "link": "https://economedia.ro/prima-de-craciun-de-1-000-de-euro-pentru-fiecare-dintre-cei-70-de-angajati-ai-unei-companii-din-italia-afacerea-de-familie-a-pornit-intr-un-garaj-in-urma-cu-peste-50-de-ani.html",
+      "published": "25.12.2026 14:19",
+      "published_ts": 1798208363,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "G4Media Economie",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Fost premier suedez: Racheta doborâtă în Finlanda e probabil una dintre cele lansate asupra Kievului și care s-a abătut de la traiectorie / Ministerul de Externe al Finlandei l-a convocat pe ambasadorul rus cu privire la încălcarea spațiului aerian din 23 decembrie",
+      "summary": "Carl Bildt, fost premier al Suediei și copreședinte al Consiliului European pentru Relații Externe a lansat o ipoteză privind originea rachetei rusești doborâte deasupra Finlandei. „Se pare că este probabil ca racheta de...",
+      "link": "https://www.g4media.ro/fost-premier-suedez-racheta-doborata-in-finlanda-e-probabil-una-dintre-cele-lansate-asupra-kievului-si-care-s-a-abatut-de-la-traiectorie-liderii-statelor-baltice-declaratie-comuna-in-care-anunta-c.html",
+      "published": "25.12.2026 14:14",
+      "published_ts": 1798208046,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "BBC World Geopolitics",
+      "scope": "Internațional",
+      "category": "Internațional",
+      "title": "China warns of global economic chaos over US chip law",
+      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "published": "25.12.2026 14:01",
+      "published_ts": 1798207280,
+      "pillar": "Geopolitică & Marea Neagră",
+      "pillars_all": [
+        "Geopolitică & Marea Neagră"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 68
+    },
+    {
+      "source": "Economedia",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Vânzarea ochelarilor inteligenți Meta a fost interzisă în Țările de Jos",
+      "summary": "Meta trebuie să înceteze imediat vânzarea ochelarilor săi inteligenți în Țările de Jos, a hotărât o instanță europeană, transmite BBC. Gigantul tehnologic a fost „responsabil pentru comercializarea ochelarilor fără măsur...",
+      "link": "https://economedia.ro/vanzarea-ochelarilor-inteligenti-meta-a-fost-interzisa-in-tarile-de-jos.html",
+      "published": "25.12.2026 13:59",
+      "published_ts": 1798207163,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Profit.ro",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "România importă din Ucraina, prin portul Constanța, zeci de mii de tone de ulei de floarea-soarelui",
+      "summary": "România a importat din Ucraina, prin portul Constanța, peste 46.800 tone de ulei de floarea-soarelui, în intervalul iulie-noiembrie.",
+      "link": "https://www.profit.ro/profitul-tau/romania-importa-din-ucraina-prin-portul-constanta-zeci-de-mii-de-tone-de-ulei-de-floarea-soarelui-23087685?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "published": "25.12.2026 13:49",
+      "published_ts": 1798206540,
+      "pillar": "Logistică & Port Constanța",
+      "pillars_all": [
+        "Logistică & Port Constanța",
+        "Geopolitică & Marea Neagră"
+      ],
+      "crops": [
+        "floare"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "G4Media Economie",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Iranul deschide un coridor special pentru navele din China în Strâmtoarea Ormuz, în ciuda blocadei americane",
+      "summary": "Teheranul a luat măsuri speciale pentru a permite navelor chineze să treacă în siguranță prin strâmtoarea strategică Ormuz, în ciuda blocadei navale americane, a relatat presa de stat iraniană. „Din cauza blocadei impuse...",
+      "link": "https://www.g4media.ro/iranul-deschide-un-coridor-special-pentru-navele-din-china-in-stramtoarea-ormuz-in-ciuda-blocadei-americane.html",
+      "published": "25.12.2026 13:41",
+      "published_ts": 1798206100,
+      "pillar": "Geopolitică & Marea Neagră",
+      "pillars_all": [
+        "Geopolitică & Marea Neagră",
+        "Logistică & Port Constanța"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Știri Agricole",
+      "scope": "Național",
+      "category": "Agricultură RO",
+      "title": "Calificare în agricultură pentru fondurile AFIR: câte ore îți trebuie și ce contează din străinătate",
+      "summary": "Ghidurile AFIR DR-12 și DR-30 cer minimum 8 clase și un curs de inițiere sub Nivelul I sau 12 luni de experiență în ultimii 10 ani, inclusiv din străinătate, cu traducere legalizată. Nivelul I înseamnă minimum 180 de ore...",
+      "link": "https://www.stiriagricole.ro/calificare-agricultura-fonduri-afir-cate-ore-experienta-strainatate-nivel-1-67615.html",
+      "published": "25.12.2026 13:30",
+      "published_ts": 1798205400,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune scădere preț ↓",
+      "tone": "bearish",
+      "severity": 63
+    },
+    {
+      "source": "BBC World Geopolitics",
+      "scope": "Internațional",
+      "category": "Internațional",
+      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+      "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "published": "25.12.2026 13:03",
+      "published_ts": 1798203828,
+      "pillar": "Geopolitică & Marea Neagră",
+      "pillars_all": [
+        "Geopolitică & Marea Neagră",
+        "Logistică & Port Constanța"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Economedia",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Vin românesc și experiențe la cramă: recomandări pentru masa și cadourile de Crăciun",
+      "summary": "Românii consumă din nou mai mult vin, în timp ce în restul lumii consumul scade, spune Marinela Ardelean, expert în vin, jurat la concursuri internaționale, fondatoarea Wines of Romania și realizatoarea emisiunii „Români...",
+      "link": "https://economedia.ro/vin-romanesc-si-experiente-la-crama-recomandari-pentru-masa-si-cadourile-de-craciun.html",
+      "published": "25.12.2026 13:03",
+      "published_ts": 1798203807,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune scădere preț ↓",
+      "tone": "bearish",
+      "severity": 74
+    },
     {
       "source": "G4Media Economie",
       "scope": "Național",
@@ -2540,6 +2744,26 @@
       "severity": 40
     },
     {
+      "source": "Știri Agricole",
+      "scope": "Național",
+      "category": "Agricultură RO",
+      "title": "Kiwi și kaki în România: ce soiuri rezistă la ger, unde le plantezi și în câți ani rodesc",
+      "summary": "Kiwi cu păr merge în zonele de piersic, kiwi mini în zonele de prun, iar trei selecții românești de kiwi mini rodesc din anul 2-3. Kaki: fără livezi comerciale în România, lăstari afectați la -18 °C. Soiuri din Catalogul...",
+      "link": "https://www.stiriagricole.ro/kiwi-kaki-romania-soiuri-rezistente-ger-ani-pana-la-rod-67626.html",
+      "published": "25.12.2026 12:20",
+      "published_ts": 1798201200,
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
       "source": "Profit.ro",
       "scope": "Național",
       "category": "Economie Agrară",
@@ -2552,27 +2776,6 @@
       "pillars_all": [
         "Logistică & Port Constanța",
         "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "BBC World Geopolitics",
-      "scope": "Internațional",
-      "category": "Internațional",
-      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-      "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
-      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "published": "25.12.2026 12:09",
-      "published_ts": 1798200592,
-      "pillar": "Geopolitică & Marea Neagră",
-      "pillars_all": [
-        "Geopolitică & Marea Neagră",
-        "Logistică & Port Constanța"
       ],
       "crops": [
         "all"
@@ -2685,26 +2888,6 @@
       "severity": 40
     },
     {
-      "source": "Economedia",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Masa de Crăciun, mai scumpă în România: creșteri de preț la carne, brânză, ciocolată și vin. Cum au evoluat prețurile în Europa?",
-      "summary": "De la carne de pasăre a brânză și vin, prețurile produselor alimentare de sărbători au evoluat în moduri diferite în acest an, arată o analiză Euronews, care urmărește datele privind prețurile și sondajele în rândul cons...",
-      "link": "https://economedia.ro/masa-de-craciun-mai-scumpa-in-romania-cresteri-de-pret-la-carne-branza-ciocolata-si-vin-cum-au-evoluat-preturile-in-europa.html",
-      "published": "25.12.2026 11:28",
-      "published_ts": 1798198102,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 68
-    },
-    {
       "source": "Economica.net",
       "scope": "Național",
       "category": "Economie Agrară",
@@ -2766,46 +2949,6 @@
       "severity": 68
     },
     {
-      "source": "G4Media Economie",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "EXCLUSIV. O angajată subofițer în cadrul unității militare din Jandarmerie care asigură misiuni de pază și gardă de onoare, trimisă în judecată pentru corupție/Și-ar fi mărit, cu acte false, indemnizația de creștere a copilului de la 2.077 de lei la 4.596 de lei lunar",
-      "summary": "Două persoane fizice și o societate comercială au fost trimise în judecată pentru întocmirea unor acte false care au dus la prejudicierea bugetului unei unități militare din cadrul Jandarmeriei Române cu peste 50.000 de ...",
-      "link": "https://www.g4media.ro/exclusiv-o-angajata-subofiter-in-cadrul-unitatii-militare-din-jandarmerie-care-asigura-misiuni-de-paza-si-garda-de-onoare-trimisa-in-judecata-pentru-coruptie-si-ar-fi-marit-cu-acte-false-indemniza.html",
-      "published": "25.12.2026 10:59",
-      "published_ts": 1798196362,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 80
-    },
-    {
-      "source": "Economedia",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Olympus pregătește extinderea fabricii de lactate de la Brașov. Investiția este în curs de autorizare",
-      "summary": "Grupul grec Hellenic Dairies continuă investiţiile la Braşov şi este în curs de autorizare a lucrărilor pentru extinderea uneia dintre halele de producţie, scrie publicația locală Bună ziua, Brașov. Fabrica de Lapte Braş...",
-      "link": "https://economedia.ro/olympus-pregateste-extinderea-fabricii-de-lactate-de-la-brasov-investitia-este-in-curs-de-autorizare.html",
-      "published": "25.12.2026 10:50",
-      "published_ts": 1798195800,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
       "source": "Agrointeligența",
       "scope": "Național",
       "category": "Agricultură RO",
@@ -2824,48 +2967,6 @@
       "signal": "Neutru / Monitorizare →",
       "tone": "neutral",
       "severity": 40
-    },
-    {
-      "source": "Economedia",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "UE a importat peste 400.000 de tone de condimente în 2025. Ghimbirul și boiaua, în topul preferințelor",
-      "summary": "Uniunea Europeană (UE) a importat anul trecut 407.400 tone de condimente din ţări din afara blocului comunitar (UE), un avans de 2,9% faţă de 2024 şi de 51,1% comparativ cu 2015, arată datele publicate de Oficiul de stat...",
-      "link": "https://economedia.ro/ue-a-importat-peste-400-000-de-tone-de-condimente-in-2025-ghimbirul-si-boiaua-in-topul-preferintelor.html",
-      "published": "25.12.2026 10:38",
-      "published_ts": 1798195110,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)",
-        "Logistică & Port Constanța"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Economica.net",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Japonia: Principalul portal online de servicii guvernamentale, vizat de un atac cibernetic",
-      "summary": "Datele personale a aproximativ 300.000 de japonezi ar putea să fi fost expuse în urma unui atac cibernetic care a vizat principalul portal de servicii guvernamentale online din Japonia, utilizat în principal în scopuri f...",
-      "link": "https://www.economica.net/japonia-principalul-portal-online-de-servicii-guvernamentale-vizat-de-un-atac-cibernetic_1008217.html",
-      "published": "25.12.2026 10:30",
-      "published_ts": 1798194643,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)",
-        "Logistică & Port Constanța"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 68
     },
     {
       "source": "Profit.ro",
@@ -2909,27 +3010,6 @@
       "severity": 40
     },
     {
-      "source": "G4Media Economie",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "Ghimbirul și boiaua, cele mai importate condimente în UE. Scorțișoara, abia pe locul 5",
-      "summary": "Uniunea Europeană (UE) a importat anul trecut 407.400 tone de condimente din ţări din afara blocului comunitar (UE), un avans de 2,9% faţă de 2024 şi de 51,1% comparativ cu 2015, arată datele publicate de Oficiul de stat...",
-      "link": "https://www.g4media.ro/ghimbirul-si-boiaua-cele-mai-importate-condimente-in-ue-scortisoara-abia-pe-locul-5.html",
-      "published": "25.12.2026 09:43",
-      "published_ts": 1798191788,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)",
-        "Logistică & Port Constanța"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
       "source": "Revista Ferma",
       "scope": "Național",
       "category": "Agricultură RO",
@@ -2948,48 +3028,6 @@
       "signal": "Neutru / Monitorizare →",
       "tone": "neutral",
       "severity": 40
-    },
-    {
-      "source": "Economica.net",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Eurostat: Importurile UE de condimente au crescut cu 51% în ultimul deceniu",
-      "summary": "Uniunea Europeană (UE) a importat anul trecut 407.400 tone de condimente din ţări din afara blocului comunitar (UE), un avans de 2,9% faţă de 2024 şi de 51,1% comparativ cu 2015, arată datele publicate de Oficiul de stat...",
-      "link": "https://www.economica.net/eurostat-importurile-ue-de-condimente-au-crescut-cu-51-in-ultimul-deceniu_1008209.html",
-      "published": "25.12.2026 09:13",
-      "published_ts": 1798190030,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)",
-        "Logistică & Port Constanța"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "G4Media Economie",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "Sentimentul pro-european se consolidează în Ungaria după înfrângerea categorică în alegeri a lui Viktor Orban, iar rezervele față de Ucraina se atenuează",
-      "summary": "Analiză NÉPSZABADSÁG (Ungaria), via Rador: Dintre cele 27 de state membre ale Uniunii Europene, Ungaria a înregistrat cea mai mare creștere a încrederii în UE în ultimele luni. În timp ce în primăvară 51% dintre unguri a...",
-      "link": "https://www.g4media.ro/sentimentul-pro-european-se-consolideaza-in-ungaria-dupa-infrangerea-categorica-in-alegeri-a-lui-viktor-orban-iar-rezervele-fata-de-ucraina-se-atenueaza.html",
-      "published": "25.12.2026 08:54",
-      "published_ts": 1798188888,
-      "pillar": "Geopolitică & Marea Neagră",
-      "pillars_all": [
-        "Geopolitică & Marea Neagră",
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 92
     },
     {
       "source": "Agrobiznes RO",
@@ -3027,46 +3065,6 @@
       ],
       "crops": [
         "porumb"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Profit.ro",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Zooland.ro - Corbii și ciorile seamănă, dar nu sunt la fel. Cum poți să le deosebești",
-      "summary": "Corbii și ciorile seamănă la prima vedere, iar atunci când îi observi de la distanță, diferențele pot fi greu de remarcat. Totuși, câteva detalii legate de forma cozii, dimensiunea ciocului și felul în care zboară te pot...",
-      "link": "https://www.profit.ro/de-weekend/zooland-ro-corbii-si-ciorile-seamana-dar-nu-sunt-la-fel-cum-poti-sa-le-deosebesti-23071668?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "published": "25.12.2026 08:46",
-      "published_ts": 1798188360,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Profit.ro",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Casa-gradina.ro - Soluții pentru a scăpa de gheața de pe scări fără sare",
-      "summary": "Temperaturile scăzute transformă adesea scările, aleile și trotuarele în adevărate capcane pentru cei care ies din casă. Un strat subțire de gheață poate fi greu de observat, dar suficient pentru a provoca o alunecare și...",
-      "link": "https://www.profit.ro/de-weekend/casa-gradina-ro-solutii-pentru-a-scapa-de-gheata-de-pe-scari-fara-sare-23071665?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "published": "25.12.2026 08:24",
-      "published_ts": 1798187040,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
       ],
       "signal": "Neutru / Monitorizare →",
       "tone": "neutral",
@@ -3152,46 +3150,6 @@
       "signal": "Neutru / Monitorizare →",
       "tone": "neutral",
       "severity": 40
-    },
-    {
-      "source": "Știri Agricole",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Programul minim de grajd de sărbători: apă, furaj, muls, fătări și biletul pentru cel care te înlocuiește",
-      "summary": "Lista minimă pentru animalele din gospodărie de Crăciun: apă neînghețată (cifre pe specie), furaj, muls, fătări așteptate, biletul cu telefoane pentru cine te înlocuiește și ce cere ANSVSA în comunicatul din 2 decembrie ...",
-      "link": "https://www.stiriagricole.ro/program-minim-grajd-sarbatori-lista-verificare-pentru-cine-te-inlocuieste-67621.html",
-      "published": "25.12.2026 06:30",
-      "published_ts": 1798180200,
-      "pillar": "Climă & Recolte",
-      "pillars_all": [
-        "Climă & Recolte"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Știri Agricole",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Sprijinul cuplat pentru vaci, oi și capre în 2027: efective minime și acte de pregătit",
-      "summary": "Sprijinul cuplat zootehnic se cere cu minimum 10 vaci de lapte (5 la munte), 10 taurine de carne, 150 de oi (60 la munte) sau 50 de capre. Condițiile din Ordinul MADR 106/2024, cuantumurile pentru 2026 și actele de pregă...",
-      "link": "https://www.stiriagricole.ro/sprijin-cuplat-zootehnic-2027-vaci-oi-capre-efective-minime-67608.html",
-      "published": "25.12.2026 05:00",
-      "published_ts": 1798174800,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune scădere preț ↓",
-      "tone": "bearish",
-      "severity": 63
     },
     {
       "source": "Revista Ferma",
@@ -3386,26 +3344,6 @@
       "signal": "Neutru / Monitorizare →",
       "tone": "neutral",
       "severity": 40
-    },
-    {
-      "source": "BBC World Geopolitics",
-      "scope": "Internațional",
-      "category": "Internațional",
-      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
-      "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-      "published": "24.12.2026 15:31",
-      "published_ts": 1798126272,
-      "pillar": "Logistică & Port Constanța",
-      "pillars_all": [
-        "Logistică & Port Constanța"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 68
     },
     {
       "source": "Agrobiznes RO",
@@ -3668,6 +3606,67 @@
       "signal": "Presiune creștere preț ↑",
       "tone": "bullish",
       "severity": 68
+    },
+    {
+      "source": "CursDeGuvernare",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Buget record pentru înarmare, în Ucraina – 100 mld. euro, adică 43,5% din PIB, în 2027",
+      "summary": "Președintele Volodimir Zelenski a aprobat miercuri bugetul pentru anul 2027, cu o alocare record de 100 de miliarde de euro pentru apărare, în contextul în care țara depinde tot mai mult de ajutorul european pentru a-și ...",
+      "link": "https://cursdeguvernare.ro/buget-record-acordat-pentru-inarmarea-ucrainei-100-miliarde-euro.html",
+      "published": "24.12.2026 09:28",
+      "published_ts": 1798104537,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)",
+        "Geopolitică & Marea Neagră"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Agrointeligența",
+      "scope": "Național",
+      "category": "Agricultură RO",
+      "title": "Mesaje de Crăciun. 40 de urări și felicitări de Sărbători",
+      "summary": "Mesaje de Craciun 2026, mesaje și urări de Sărbători ce pot fi trimise către părinți, prieteni, familie. Aceste scurte texte se pot transforma în smsuri cu cu urări şi felicitări creștine de sărbători și de Crăciun feric...",
+      "link": "https://agrointel.ro/107258/mesaje-de-craciun-cele-mai-frumoase-urari-si-felicitari-de-sarbatori",
+      "published": "24.12.2026 09:26",
+      "published_ts": 1798104361,
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "AgroTV România",
+      "scope": "Național",
+      "category": "Agricultură RO",
+      "title": "Tradiții și obiceiuri agrare în Ajunul Crăciunului",
+      "summary": "Ajunul Crăciunului era, în lumea satului românesc, mai mult decât o zi de pregătire pentru sărbătoarea Nașterii Domnului. În această zi, gospodarii respectau ritualuri vechi, legate de fertilitatea pământului, înmulțirea...",
+      "link": "https://agro-tv.ro/traditii-si-obiceiuri-agrare-in-ajunul-craciunului/",
+      "published": "24.12.2026 09:00",
+      "published_ts": 1798102856,
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
     }
   ]
 }
