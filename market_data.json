@@ -1,5 +1,5 @@
 {
-  "updated_at": "25.12.2026 00:45 UTC",
+  "updated_at": "25.12.2026 03:45 UTC",
   "fx": {
     "eur_ron": 5.3489,
     "eur_delta_pct": 0.0,
@@ -9,48 +9,48 @@
     "is_live": true
   },
   "brm": {
-    "week_label": "SAPTAMANA 50/2026 (Saptamana 10 - 16 decembrie 2026)",
-    "is_live": true,
+    "week_label": "Săptămâna 47/2026 (Referință BRM)",
+    "is_live": false,
     "prices": [
       {
         "zone": "FOB CONSTANȚA",
-        "wheat": null,
-        "wheat_var": 0.0,
-        "corn": null,
-        "corn_var": 0.0,
-        "barley": null,
+        "wheat": 1352.0,
+        "wheat_var": 5.21,
+        "corn": 1323.0,
+        "corn_var": 1.61,
+        "barley": 1240.0,
         "sunflower": null,
         "rapeseed": null
       },
       {
         "zone": "EST",
-        "wheat": null,
-        "wheat_var": 0.0,
-        "corn": null,
-        "corn_var": 0.0,
-        "barley": null,
-        "sunflower": null,
-        "rapeseed": null
+        "wheat": 1178.0,
+        "wheat_var": -2.64,
+        "corn": 1050.0,
+        "corn_var": -5.49,
+        "barley": 1108.0,
+        "sunflower": 2631.0,
+        "rapeseed": 2880.0
       },
       {
         "zone": "VEST",
-        "wheat": null,
-        "wheat_var": 0.0,
-        "corn": null,
-        "corn_var": 0.0,
-        "barley": null,
-        "sunflower": null,
-        "rapeseed": null
+        "wheat": 1077.0,
+        "wheat_var": 4.87,
+        "corn": 1088.0,
+        "corn_var": -1.36,
+        "barley": 1009.0,
+        "sunflower": 2635.0,
+        "rapeseed": 2549.0
       },
       {
         "zone": "SUD",
-        "wheat": null,
-        "wheat_var": 0.0,
-        "corn": null,
-        "corn_var": 0.0,
-        "barley": null,
-        "sunflower": null,
-        "rapeseed": null
+        "wheat": 1013.0,
+        "wheat_var": -2.41,
+        "corn": 985.0,
+        "corn_var": -6.55,
+        "barley": 980.0,
+        "sunflower": 2617.0,
+        "rapeseed": 2665.0
       }
     ],
     "fob_history": [
@@ -1906,66 +1906,66 @@
   },
   "polycrisis": {
     "pillar_scores": {
-      "Geopolitică & Marea Neagră": 61.6,
+      "Geopolitică & Marea Neagră": 63.3,
       "Energie & Inputuri": 56.9,
-      "Macro & Valutar (EUR/RON)": 56.1,
-      "Climă & Recolte": 60.9,
-      "Logistică & Port Constanța": 62.2,
-      "Politici UE & Comerț": 53.6
+      "Macro & Valutar (EUR/RON)": 56.6,
+      "Climă & Recolte": 51.0,
+      "Logistică & Port Constanța": 64.2,
+      "Politici UE & Comerț": 54.4
     },
-    "composite": 71.0,
-    "elevated_count": 5,
-    "regime": "Critic / Contagiune Activă"
+    "composite": 67.0,
+    "elevated_count": 4,
+    "regime": "Tensiune Ridicată"
   },
   "forecasts": {
-    "generated_at": "25.12.2026 00:45 UTC",
+    "generated_at": "25.12.2026 03:45 UTC",
     "methodology": "Model hibrid transparent: sentiment știri (agricultură, economie agrară, economie politică RO/UE) ponderat pe sensibilitatea fiecărei culturi + momentum bursier (MA20/MA60) + benzi de volatilitate istorică (±1σ).",
     "pillar_bias": {
-      "Geopolitică & Marea Neagră": 0.184,
+      "Geopolitică & Marea Neagră": 0.241,
       "Energie & Inputuri": 0.006,
-      "Macro & Valutar (EUR/RON)": 0.043,
-      "Climă & Recolte": -0.001,
-      "Logistică & Port Constanța": 0.142,
-      "Politici UE & Comerț": 0.028
+      "Macro & Valutar (EUR/RON)": 0.049,
+      "Climă & Recolte": -0.274,
+      "Logistică & Port Constanța": 0.21,
+      "Politici UE & Comerț": 0.052
     },
     "crops": {
       "grau": {
         "id": "grau",
         "name": "Grâu",
-        "spot_est": 950.0,
-        "spot_fob": 950.0,
-        "news_count": 5,
-        "news_bias": 0.044,
+        "spot_est": 1178.0,
+        "spot_fob": 1352.0,
+        "news_count": 4,
+        "news_bias": -0.057,
         "momentum_pct": -7.21,
         "volatility_pct": 26.7,
         "sentiment": "Bearish (Scădere ↓)",
         "horizons": {
           "30d": {
-            "base_pct": -1.16,
-            "bull_pct": 6.3,
-            "bear_pct": -8.62,
-            "base_price": 939.0,
-            "bull_price": 1010.0,
-            "bear_price": 868.0,
-            "fob_base": 939.0
+            "base_pct": -1.62,
+            "bull_pct": 5.84,
+            "bear_pct": -9.08,
+            "base_price": 1159.0,
+            "bull_price": 1247.0,
+            "bear_price": 1071.0,
+            "fob_base": 1330.0
           },
           "90d": {
-            "base_pct": -2.15,
-            "bull_pct": 11.18,
-            "bear_pct": -15.48,
-            "base_price": 930.0,
-            "bull_price": 1056.0,
-            "bear_price": 803.0,
-            "fob_base": 930.0
+            "base_pct": -3.02,
+            "bull_pct": 10.31,
+            "bear_pct": -16.35,
+            "base_price": 1142.0,
+            "bull_price": 1299.0,
+            "bear_price": 985.0,
+            "fob_base": 1311.0
           },
           "180d": {
-            "base_pct": -3.17,
-            "bull_pct": 16.02,
-            "bear_pct": -22.36,
-            "base_price": 920.0,
-            "bull_price": 1102.0,
-            "bear_price": 738.0,
-            "fob_base": 920.0
+            "base_pct": -4.45,
+            "bull_pct": 14.74,
+            "bear_pct": -23.64,
+            "base_price": 1126.0,
+            "bull_price": 1352.0,
+            "bear_price": 900.0,
+            "fob_base": 1292.0
           }
         },
         "drivers": [
@@ -1984,10 +1984,10 @@
             "pillar": "Logistică & Port Constanța"
           },
           {
-            "title": "A renunțat aproape complet la grâu și porumb! A trecut prin trei ani de secetă, datorii și leasinguri. Acum schimbă radical strategia în fermă!",
-            "source": "Revista Ferma",
+            "title": "Costurile ridicate și scăderea prețurilor la grâu ar putea limita suprafețele cultivate în 2027",
+            "source": "Agrobiznes RO",
             "category": "Agricultură RO",
-            "tone": "bullish",
+            "tone": "bearish",
             "pillar": "Climă & Recolte"
           }
         ]
@@ -1995,40 +1995,40 @@
       "orz": {
         "id": "orz",
         "name": "Orz",
-        "spot_est": 850.0,
-        "spot_fob": 850.0,
-        "news_count": 4,
-        "news_bias": 0.125,
+        "spot_est": 1108.0,
+        "spot_fob": 1240.0,
+        "news_count": 3,
+        "news_bias": 0.017,
         "momentum_pct": -7.21,
         "volatility_pct": 26.7,
         "sentiment": "Bearish (Scădere ↓)",
         "horizons": {
           "30d": {
-            "base_pct": -0.78,
-            "bull_pct": 6.68,
-            "bear_pct": -8.24,
-            "base_price": 843.0,
-            "bull_price": 907.0,
-            "bear_price": 780.0,
-            "fob_base": 843.0
+            "base_pct": -1.28,
+            "bull_pct": 6.18,
+            "bear_pct": -8.74,
+            "base_price": 1094.0,
+            "bull_price": 1176.0,
+            "bear_price": 1011.0,
+            "fob_base": 1224.0
           },
           "90d": {
-            "base_pct": -1.46,
-            "bull_pct": 11.87,
-            "bear_pct": -14.79,
-            "base_price": 838.0,
-            "bull_price": 951.0,
-            "bear_price": 724.0,
-            "fob_base": 838.0
+            "base_pct": -2.38,
+            "bull_pct": 10.95,
+            "bear_pct": -15.71,
+            "base_price": 1082.0,
+            "bull_price": 1229.0,
+            "bear_price": 934.0,
+            "fob_base": 1210.0
           },
           "180d": {
-            "base_pct": -2.15,
-            "bull_pct": 17.04,
-            "bear_pct": -21.34,
-            "base_price": 832.0,
-            "bull_price": 995.0,
-            "bear_price": 669.0,
-            "fob_base": 832.0
+            "base_pct": -3.51,
+            "bull_pct": 15.68,
+            "bear_pct": -22.7,
+            "base_price": 1069.0,
+            "bull_price": 1282.0,
+            "bear_price": 856.0,
+            "fob_base": 1196.0
           }
         },
         "drivers": [
@@ -2045,69 +2045,6 @@
             "category": "Agricultură RO",
             "tone": "bullish",
             "pillar": "Logistică & Port Constanța"
-          },
-          {
-            "title": "A renunțat aproape complet la grâu și porumb! A trecut prin trei ani de secetă, datorii și leasinguri. Acum schimbă radical strategia în fermă!",
-            "source": "Revista Ferma",
-            "category": "Agricultură RO",
-            "tone": "bullish",
-            "pillar": "Climă & Recolte"
-          }
-        ]
-      },
-      "porumb": {
-        "id": "porumb",
-        "name": "Porumb",
-        "spot_est": 950.0,
-        "spot_fob": 950.0,
-        "news_count": 3,
-        "news_bias": 0.281,
-        "momentum_pct": -2.15,
-        "volatility_pct": 21.7,
-        "sentiment": "Bullish (Creștere ↑)",
-        "horizons": {
-          "30d": {
-            "base_pct": 0.89,
-            "bull_pct": 6.95,
-            "bear_pct": -5.17,
-            "base_price": 958.0,
-            "bull_price": 1016.0,
-            "bear_price": 901.0,
-            "fob_base": 958.0
-          },
-          "90d": {
-            "base_pct": 1.66,
-            "bull_pct": 12.49,
-            "bear_pct": -9.17,
-            "base_price": 966.0,
-            "bull_price": 1069.0,
-            "bear_price": 863.0,
-            "fob_base": 966.0
-          },
-          "180d": {
-            "base_pct": 2.45,
-            "bull_pct": 18.04,
-            "bear_pct": -13.14,
-            "base_price": 973.0,
-            "bull_price": 1121.0,
-            "bear_price": 825.0,
-            "fob_base": 973.0
-          }
-        },
-        "drivers": [
-          {
-            "title": "Comerțul cu cereale se pregătește pentru un 2027 dificil. România poate profita de problemele Rusiei și Ucrainei",
-            "source": "Agrointeligența",
-            "category": "Agricultură RO",
-            "tone": "bullish",
-            "pillar": "Logistică & Port Constanța"
-          },
-          {
-            "title": "A renunțat aproape complet la grâu și porumb! A trecut prin trei ani de secetă, datorii și leasinguri. Acum schimbă radical strategia în fermă!",
-            "source": "Revista Ferma",
-            "category": "Agricultură RO",
-            "tone": "bullish",
-            "pillar": "Climă & Recolte"
           },
           {
             "title": "Piața cerealelor înainte de Crăciun: la ce prețuri încheie anul grâul, porumbul și oleaginoasele la Constanța",
@@ -2118,43 +2055,106 @@
           }
         ]
       },
+      "porumb": {
+        "id": "porumb",
+        "name": "Porumb",
+        "spot_est": 1050.0,
+        "spot_fob": 1323.0,
+        "news_count": 2,
+        "news_bias": 0.19,
+        "momentum_pct": -2.15,
+        "volatility_pct": 21.7,
+        "sentiment": "Neutru / Lateral →",
+        "horizons": {
+          "30d": {
+            "base_pct": 0.47,
+            "bull_pct": 6.53,
+            "bear_pct": -5.59,
+            "base_price": 1055.0,
+            "bull_price": 1119.0,
+            "bear_price": 991.0,
+            "fob_base": 1329.0
+          },
+          "90d": {
+            "base_pct": 0.87,
+            "bull_pct": 11.7,
+            "bear_pct": -9.96,
+            "base_price": 1059.0,
+            "bull_price": 1173.0,
+            "bear_price": 945.0,
+            "fob_base": 1335.0
+          },
+          "180d": {
+            "base_pct": 1.29,
+            "bull_pct": 16.88,
+            "bear_pct": -14.3,
+            "base_price": 1064.0,
+            "bull_price": 1227.0,
+            "bear_price": 900.0,
+            "fob_base": 1340.0
+          }
+        },
+        "drivers": [
+          {
+            "title": "Comerțul cu cereale se pregătește pentru un 2027 dificil. România poate profita de problemele Rusiei și Ucrainei",
+            "source": "Agrointeligența",
+            "category": "Agricultură RO",
+            "tone": "bullish",
+            "pillar": "Logistică & Port Constanța"
+          },
+          {
+            "title": "Piața cerealelor înainte de Crăciun: la ce prețuri încheie anul grâul, porumbul și oleaginoasele la Constanța",
+            "source": "Agrointeligența",
+            "category": "Agricultură RO",
+            "tone": "neutral",
+            "pillar": "Climă & Recolte"
+          },
+          {
+            "title": "Prețul orzului DAP Constanța scade, iar exporturile europene s-au prăbușit cu 38%. Concurență nouă pentru fermierii români?",
+            "source": "Agrointeligența",
+            "category": "Agricultură RO",
+            "tone": "bearish",
+            "pillar": "Climă & Recolte"
+          }
+        ]
+      },
       "floare": {
         "id": "floare",
         "name": "Floarea-soarelui",
-        "spot_est": 2400.0,
-        "spot_fob": 2400.0,
+        "spot_est": 2631.0,
+        "spot_fob": 2631.0,
         "news_count": 1,
-        "news_bias": 0.032,
+        "news_bias": 0.007,
         "momentum_pct": 1.4,
         "volatility_pct": 17.0,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": 0.41,
-            "bull_pct": 5.17,
-            "bear_pct": -4.35,
-            "base_price": 2410.0,
-            "bull_price": 2524.0,
-            "bear_price": 2296.0,
-            "fob_base": 2410.0
+            "base_pct": 0.29,
+            "bull_pct": 5.05,
+            "bear_pct": -4.47,
+            "base_price": 2639.0,
+            "bull_price": 2764.0,
+            "bear_price": 2513.0,
+            "fob_base": 2639.0
           },
           "90d": {
-            "base_pct": 0.76,
-            "bull_pct": 9.26,
-            "bear_pct": -7.74,
-            "base_price": 2418.0,
-            "bull_price": 2622.0,
-            "bear_price": 2214.0,
-            "fob_base": 2418.0
+            "base_pct": 0.55,
+            "bull_pct": 9.05,
+            "bear_pct": -7.95,
+            "base_price": 2645.0,
+            "bull_price": 2869.0,
+            "bear_price": 2422.0,
+            "fob_base": 2645.0
           },
           "180d": {
-            "base_pct": 1.13,
-            "bull_pct": 13.37,
-            "bear_pct": -11.11,
-            "base_price": 2427.0,
-            "bull_price": 2721.0,
-            "bear_price": 2133.0,
-            "fob_base": 2427.0
+            "base_pct": 0.81,
+            "bull_pct": 13.05,
+            "bear_pct": -11.43,
+            "base_price": 2652.0,
+            "bull_price": 2974.0,
+            "bear_price": 2330.0,
+            "fob_base": 2652.0
           }
         },
         "drivers": [
@@ -2184,40 +2184,40 @@
       "rapita": {
         "id": "rapita",
         "name": "Rapiță",
-        "spot_est": 2300.0,
-        "spot_fob": 2300.0,
+        "spot_est": 2880.0,
+        "spot_fob": 2880.0,
         "news_count": 2,
-        "news_bias": -0.18,
+        "news_bias": -0.202,
         "momentum_pct": 1.4,
         "volatility_pct": 18.0,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": -0.57,
-            "bull_pct": 4.47,
-            "bear_pct": -5.61,
-            "base_price": 2287.0,
-            "bull_price": 2403.0,
-            "bear_price": 2171.0,
-            "fob_base": 2287.0
+            "base_pct": -0.67,
+            "bull_pct": 4.37,
+            "bear_pct": -5.71,
+            "base_price": 2861.0,
+            "bull_price": 3006.0,
+            "bear_price": 2716.0,
+            "fob_base": 2861.0
           },
           "90d": {
-            "base_pct": -1.06,
-            "bull_pct": 7.94,
-            "bear_pct": -10.06,
-            "base_price": 2276.0,
-            "bull_price": 2483.0,
-            "bear_price": 2069.0,
-            "fob_base": 2276.0
+            "base_pct": -1.24,
+            "bull_pct": 7.76,
+            "bear_pct": -10.24,
+            "base_price": 2844.0,
+            "bull_price": 3103.0,
+            "bear_price": 2585.0,
+            "fob_base": 2844.0
           },
           "180d": {
-            "base_pct": -1.56,
-            "bull_pct": 11.4,
-            "bear_pct": -14.52,
-            "base_price": 2264.0,
-            "bull_price": 2562.0,
-            "bear_price": 1966.0,
-            "fob_base": 2264.0
+            "base_pct": -1.83,
+            "bull_pct": 11.13,
+            "bear_pct": -14.79,
+            "base_price": 2827.0,
+            "bull_price": 3201.0,
+            "bear_price": 2454.0,
+            "fob_base": 2827.0
           }
         },
         "drivers": [
@@ -2236,11 +2236,11 @@
             "pillar": "Climă & Recolte"
           },
           {
-            "title": "Recolta mondială de alune de pădure crește cu 33%. Turcia dă lovitura, realizează mai mult de jumătate din producţia globală",
-            "source": "Revista Ferma",
-            "category": "Agricultură RO",
-            "tone": "bullish",
-            "pillar": "Climă & Recolte"
+            "title": "Veniturile Rusiei din petrol şi gaze ar urma să scadă cu 6% anul acesta și să ajungă la cel mai redus nivel din 2020 încoace",
+            "source": "Economedia",
+            "category": "Economie Agrară",
+            "tone": "bearish",
+            "pillar": "Energie & Inputuri"
           }
         ]
       },
@@ -2250,37 +2250,37 @@
         "spot_est": 200.0,
         "spot_fob": 200.0,
         "news_count": 0,
-        "news_bias": 0.028,
+        "news_bias": -0.026,
         "momentum_pct": 0.0,
         "volatility_pct": 10.0,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": 0.13,
-            "bull_pct": 2.93,
-            "bear_pct": -2.67,
+            "base_pct": -0.12,
+            "bull_pct": 2.68,
+            "bear_pct": -2.92,
             "base_price": 200.0,
-            "bull_price": 206.0,
-            "bear_price": 195.0,
+            "bull_price": 205.0,
+            "bear_price": 194.0,
             "fob_base": 200.0
           },
           "90d": {
-            "base_pct": 0.24,
-            "bull_pct": 5.24,
-            "bear_pct": -4.76,
+            "base_pct": -0.22,
+            "bull_pct": 4.78,
+            "bear_pct": -5.22,
             "base_price": 200.0,
             "bull_price": 210.0,
             "bear_price": 190.0,
             "fob_base": 200.0
           },
           "180d": {
-            "base_pct": 0.35,
-            "bull_pct": 7.55,
-            "bear_pct": -6.85,
-            "base_price": 201.0,
-            "bull_price": 215.0,
-            "bear_price": 186.0,
-            "fob_base": 201.0
+            "base_pct": -0.33,
+            "bull_pct": 6.87,
+            "bear_pct": -7.53,
+            "base_price": 199.0,
+            "bull_price": 214.0,
+            "bear_price": 185.0,
+            "fob_base": 199.0
           }
         },
         "drivers": [
@@ -2299,11 +2299,11 @@
             "pillar": "Energie & Inputuri"
           },
           {
-            "title": "Corriere della Sera: ”Capcana” Iranului – de ce regimul nu poate face pace chiar și în condițiile lipsei de combustibil, energie electrică și sprijin public",
-            "source": "G4Media Economie",
-            "category": "Economie Politică",
+            "title": "Echipa Economedia vă urează Crăciun fericit!",
+            "source": "Economedia",
+            "category": "Economie Agrară",
             "tone": "neutral",
-            "pillar": "Energie & Inputuri"
+            "pillar": "Politici UE & Comerț"
           }
         ]
       },
@@ -2313,37 +2313,37 @@
         "spot_est": 1300.0,
         "spot_fob": 1300.0,
         "news_count": 0,
-        "news_bias": 0.046,
+        "news_bias": -0.01,
         "momentum_pct": 0.0,
         "volatility_pct": 12.0,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": 0.21,
-            "bull_pct": 3.57,
-            "bear_pct": -3.15,
-            "base_price": 1303.0,
-            "bull_price": 1346.0,
-            "bear_price": 1259.0,
-            "fob_base": 1303.0
+            "base_pct": -0.05,
+            "bull_pct": 3.31,
+            "bear_pct": -3.41,
+            "base_price": 1299.0,
+            "bull_price": 1343.0,
+            "bear_price": 1256.0,
+            "fob_base": 1299.0
           },
           "90d": {
-            "base_pct": 0.39,
-            "bull_pct": 6.39,
-            "bear_pct": -5.61,
-            "base_price": 1305.0,
-            "bull_price": 1383.0,
-            "bear_price": 1227.0,
-            "fob_base": 1305.0
+            "base_pct": -0.09,
+            "bull_pct": 5.91,
+            "bear_pct": -6.09,
+            "base_price": 1299.0,
+            "bull_price": 1377.0,
+            "bear_price": 1221.0,
+            "fob_base": 1299.0
           },
           "180d": {
-            "base_pct": 0.58,
-            "bull_pct": 9.22,
-            "bear_pct": -8.06,
-            "base_price": 1308.0,
-            "bull_price": 1420.0,
-            "bear_price": 1195.0,
-            "fob_base": 1308.0
+            "base_pct": -0.13,
+            "bull_pct": 8.51,
+            "bear_pct": -8.77,
+            "base_price": 1298.0,
+            "bull_price": 1411.0,
+            "bear_price": 1186.0,
+            "fob_base": 1298.0
           }
         },
         "drivers": [
@@ -2362,10 +2362,10 @@
             "pillar": "Politici UE & Comerț"
           },
           {
-            "title": "Recolta mondială de alune de pădure crește cu 33%. Turcia dă lovitura, realizează mai mult de jumătate din producţia globală",
-            "source": "Revista Ferma",
+            "title": "Costurile ridicate și scăderea prețurilor la grâu ar putea limita suprafețele cultivate în 2027",
+            "source": "Agrobiznes RO",
             "category": "Agricultură RO",
-            "tone": "bullish",
+            "tone": "bearish",
             "pillar": "Climă & Recolte"
           }
         ]
@@ -2376,37 +2376,37 @@
         "spot_est": 900.0,
         "spot_fob": 900.0,
         "news_count": 0,
-        "news_bias": 0.026,
+        "news_bias": -0.063,
         "momentum_pct": 0.0,
         "volatility_pct": 19.0,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": 0.12,
-            "bull_pct": 5.44,
-            "bear_pct": -5.2,
-            "base_price": 901.0,
-            "bull_price": 949.0,
-            "bear_price": 853.0,
-            "fob_base": 901.0
+            "base_pct": -0.29,
+            "bull_pct": 5.03,
+            "bear_pct": -5.61,
+            "base_price": 897.0,
+            "bull_price": 945.0,
+            "bear_price": 850.0,
+            "fob_base": 897.0
           },
           "90d": {
-            "base_pct": 0.22,
-            "bull_pct": 9.72,
-            "bear_pct": -9.28,
-            "base_price": 902.0,
-            "bull_price": 987.0,
-            "bear_price": 816.0,
-            "fob_base": 902.0
+            "base_pct": -0.54,
+            "bull_pct": 8.96,
+            "bear_pct": -10.04,
+            "base_price": 895.0,
+            "bull_price": 981.0,
+            "bear_price": 810.0,
+            "fob_base": 895.0
           },
           "180d": {
-            "base_pct": 0.33,
-            "bull_pct": 14.01,
-            "bear_pct": -13.35,
-            "base_price": 903.0,
-            "bull_price": 1026.0,
-            "bear_price": 780.0,
-            "fob_base": 903.0
+            "base_pct": -0.8,
+            "bull_pct": 12.88,
+            "bear_pct": -14.48,
+            "base_price": 893.0,
+            "bull_price": 1016.0,
+            "bear_price": 770.0,
+            "fob_base": 893.0
           }
         },
         "drivers": [
@@ -2418,17 +2418,17 @@
             "pillar": "Climă & Recolte"
           },
           {
-            "title": "Recolta mondială de alune de pădure crește cu 33%. Turcia dă lovitura, realizează mai mult de jumătate din producţia globală",
-            "source": "Revista Ferma",
-            "category": "Agricultură RO",
-            "tone": "bullish",
-            "pillar": "Climă & Recolte"
+            "title": "Veniturile Rusiei din petrol şi gaze ar urma să scadă cu 6% anul acesta și să ajungă la cel mai redus nivel din 2020 încoace",
+            "source": "Economedia",
+            "category": "Economie Agrară",
+            "tone": "bearish",
+            "pillar": "Energie & Inputuri"
           },
           {
-            "title": "A renunțat aproape complet la grâu și porumb! A trecut prin trei ani de secetă, datorii și leasinguri. Acum schimbă radical strategia în fermă!",
-            "source": "Revista Ferma",
+            "title": "Costurile ridicate și scăderea prețurilor la grâu ar putea limita suprafețele cultivate în 2027",
+            "source": "Agrobiznes RO",
             "category": "Agricultură RO",
-            "tone": "bullish",
+            "tone": "bearish",
             "pillar": "Climă & Recolte"
           }
         ]
@@ -2436,6 +2436,26 @@
     }
   },
   "news": [
+    {
+      "source": "Economedia",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Echipa Economedia vă urează Crăciun fericit!",
+      "summary": "Echipa Economedia vă transmite gânduri bune de sărbători! La finalul unui an în care nu au lipsit turbulențele, vă urăm să vă bucurați de zilele de tihnă și răgaz, alături de cei dragi! Mulțumim că ne-ați fost alături și...",
+      "link": "https://economedia.ro/echipa-economedia-va-ureaza-craciun-fericit.html",
+      "published": "25.12.2026 03:00",
+      "published_ts": 1798167640,
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
     {
       "source": "G4Media Economie",
       "scope": "Național",
@@ -2449,26 +2469,6 @@
       "pillars_all": [
         "Energie & Inputuri",
         "Geopolitică & Marea Neagră"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Revista Ferma",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Ziua de Crăciun, tradiții și obiceiuri la români",
-      "summary": "Ziua de Crăciun, tradiții și obiceiuri la români Crăciunul este una dintre cele mai iubite sărbători ale românilor, marcând nașterea Mântuitorului Iisus Hristos și aducând bucurie, lumină și [&#8230;] Ziua de Crăciun, tr...",
-      "link": "https://revista-ferma.ro/ziua-de-craciun-traditii-si-obiceiuri-la-romani/",
-      "published": "24.12.2026 21:00",
-      "published_ts": 1798146027,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
       ],
       "crops": [
         "all"
@@ -2773,27 +2773,6 @@
       "severity": 40
     },
     {
-      "source": "Revista Ferma",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "„Cea mai bună toamnă din ultimii 50 de ani!” Ionel Mărunțoiu, fermier: A plouat și am profitat de condiții!",
-      "summary": "&#8222;Cea mai bună toamnă din ultimii 50 de ani! Ionel Mărunțoiu, fermier: A plouat și am profitat de condiții! Ionel Mărunțoiu, fermier din Săcele, Constanța: „Am vrut să semăn 1.100 de hectare, dar am ajuns la 1.400. ...",
-      "link": "https://revista-ferma.ro/cea-mai-buna-toamna-din-ultimii-50-de-ani-ionel-maruntoiu-fermier-a-plouat-si-am-profitat-de-conditii/",
-      "published": "24.12.2026 17:36",
-      "published_ts": 1798133765,
-      "pillar": "Logistică & Port Constanța",
-      "pillars_all": [
-        "Logistică & Port Constanța",
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
       "source": "Economedia",
       "scope": "Național",
       "category": "Economie Agrară",
@@ -2919,27 +2898,6 @@
       "severity": 40
     },
     {
-      "source": "Google News: Agricultură RO",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Agricultura României după 20 de ani în UE. Analiză BT: fonduri europene de 47 de miliarde de euro - Economedia",
-      "summary": "Agricultura României după 20 de ani în UE. Analiză BT: fonduri europene de 47 de miliarde de euro Economedia",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbmJtNElqWG8tWkxQUFVKWUdHVGR0VnBRT2Zmb3BuOTQzLWFWUENVZWlfZ0w1eWl2OUtieS1wX2tFczk5OGNSYVk1Sml4c1lFMnZucmNSZlEtY284aXN5LTh3X3c0RVBOUzFLcEh3V3ZaSnh6UEdxZFpfX3RTd1BYLUlMd3BKSEtzUmc3V1JxRHpFQUpNa01KTVE0Rlk5b0p4Nms3THQ4cmZLZ0k4bVZvYktkR1hFcWc0cnNDekVDZw?oc=5",
-      "published": "24.12.2026 16:37",
-      "published_ts": 1798130258,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)",
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
       "source": "G4Media Economie",
       "scope": "Național",
       "category": "Economie Politică",
@@ -2948,26 +2906,6 @@
       "link": "https://www.g4media.ro/belgia-a-transferat-ucrainei-zece-avioane-de-lupta-f-16.html",
       "published": "24.12.2026 16:23",
       "published_ts": 1798129434,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Știri Agricole",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Pomi pitici și columnari pentru curți mici și ghiveci: ce soiuri există și cât rodesc",
-      "summary": "Mărul columnar vine dintr-o mutație găsită în Canada în jurul anului 1960; ICDP Mărăcineni a creat soiurile Nicol, Colmar și Colonade (fructe de 125-150 g, rezistente la rapăn). În ghiveci: vas de 45-50 cm sau mai mare, ...",
-      "link": "https://www.stiriagricole.ro/pomi-pitici-si-columnari-ghiveci-soiuri-columnare-romanesti-cat-rodesc-67617.html",
-      "published": "24.12.2026 15:50",
-      "published_ts": 1798127400,
       "pillar": "Politici UE & Comerț",
       "pillars_all": [
         "Politici UE & Comerț"
@@ -3041,27 +2979,6 @@
       "severity": 40
     },
     {
-      "source": "Economedia",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Leonardo Badea, Prim-viceguvernator BNR: Expansiunea globală a investițiilor în AI și efectul de tip crowding-out asupra economiilor emergente",
-      "summary": "Deceniul care a urmat marii crize financiare din 2008-2009 a fost caracterizat de o relativă stabilitate macrofinanciară, mai ales după disiparea efectelor acestui șoc, în pofida unor episoade de turbulență, precum criza...",
-      "link": "https://economedia.ro/leonardo-badea-prim-viceguvernator-bnr-expansiunea-globala-a-investitiilor-in-ai-si-efectul-de-tip-crowding-out-asupra-economiilor-emergente.html",
-      "published": "24.12.2026 15:06",
-      "published_ts": 1798124765,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)",
-        "Geopolitică & Marea Neagră"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
       "source": "Agrobiznes RO",
       "scope": "Național",
       "category": "Agricultură RO",
@@ -3083,26 +3000,6 @@
       "severity": 63
     },
     {
-      "source": "Știri Agricole",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Răsadnița caldă cu gunoi de cal: cum o construiești în februarie și ce semeni în ea",
-      "summary": "Răsadnița caldă se încălzește cu un pat de gunoi proaspăt de cal: pregătirea gunoiului, grosimea patului (60-80 cm în ianuarie-februarie), temperaturile atinse (66-70 °C, apoi 30 °C vreo 6-7 săptămâni), când semeni și ce...",
-      "link": "https://www.stiriagricole.ro/rasadnita-calda-gunoi-de-cal-grosime-pat-temperaturi-ce-semeni-februarie-67616.html",
-      "published": "24.12.2026 14:40",
-      "published_ts": 1798123200,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
       "source": "BBC Business",
       "scope": "Internațional",
       "category": "Internațional",
@@ -3111,26 +3008,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
       "published": "24.12.2026 14:25",
       "published_ts": 1798122311,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Știri Agricole",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Soiuri de măr rezistente la rapăn pentru grădina în care nu vrei să stropești des (tabel)",
-      "summary": "Soiuri de măr cu rezistență genetică la rapăn (Romus 3, Iris, Remar, Inedit, Florina, Pionier, Voinea, Generos): coacere, rezistență, 6-8 tratamente față de 14-16 și avertismentul că rezistența poate fi depășită de rase ...",
-      "link": "https://www.stiriagricole.ro/soiuri-de-mar-rezistente-la-rapan-tabel-gradina-putine-stropiri-67575.html",
-      "published": "24.12.2026 13:30",
-      "published_ts": 1798119000,
       "pillar": "Politici UE & Comerț",
       "pillars_all": [
         "Politici UE & Comerț"
@@ -3183,26 +3060,6 @@
       "severity": 40
     },
     {
-      "source": "Știri Agricole",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Rase de vaci pentru ferma mică: Bălțată Românească, Brună, Holstein sau o rasă de carne (tabel)",
-      "summary": "Producții din programul rasei și din studii universitare, cu anul lor: Bălțată Românească 5.868 kg lapte pe lactație (2021), Bălțată cu Negru Românească 6.966 kg (2012-2013), Brună 2.986-3.394 kg într-un studiu din Sucea...",
-      "link": "https://www.stiriagricole.ro/rase-de-vaci-ferma-mica-baltata-romaneasca-bruna-holstein-carne-tabel-67614.html",
-      "published": "24.12.2026 12:20",
-      "published_ts": 1798114800,
-      "pillar": "Climă & Recolte",
-      "pillars_all": [
-        "Climă & Recolte"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
       "source": "Agrobiznes RO",
       "scope": "Național",
       "category": "Agricultură RO",
@@ -3223,67 +3080,6 @@
       "severity": 68
     },
     {
-      "source": "AgroTV România",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Cârnați și slănină fără aditivi, ca pe vremea bunicilor (VIDEO)",
-      "summary": "Cârnații și slănina nu trebuie să lipsească de pe masa sărbătorilor de iarnă, iar la poalele munților, în zona Brașovului, tradiția preparării lor se păstrează cu sfințenie. Secretul gustului autentic stă în folosirea in...",
-      "link": "https://agro-tv.ro/carnati-si-slanina-fara-aditivi-ca-pe-vremea-bunicilor/",
-      "published": "24.12.2026 11:30",
-      "published_ts": 1798111806,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Revista Ferma",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Un miliardar donează peste 15.000 hectare de teren, în valoare de 46 de milioane de euro! Ce se va întâmpla cu proprietatea",
-      "summary": "Un miliardar donează peste 15.000 hectare de teren, în valoare de 46 de milioane de euro! Ce se va întâmpla cu proprietatea Un miliardar britanic a donat trei domenii care însumează 15.502 hectare, evaluate la aproximati...",
-      "link": "https://revista-ferma.ro/un-miliardar-doneaza-peste-15-000-hectare-de-teren-in-valoare-de-46-de-milioane-de-euro-ce-se-va-intampla-cu-proprietatea/",
-      "published": "24.12.2026 11:27",
-      "published_ts": 1798111679,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Știri Agricole",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Ardeiul gras, kapia, gogoșarul și ardeiul iute: soiuri românești și cât produc (tabel)",
-      "summary": "Catalogul oficial ISTIS 2026 împarte ardeii în gogoșar, gras, iute și lung (kapia). Producția o dau stațiunile: la ICDLF Vidra, soiurile de gras și gogoșar au 43-53 t/ha, iar la SCDL Buzău cele de gras și lung 32-62 t/ha...",
-      "link": "https://www.stiriagricole.ro/ardei-gras-kapia-gogosar-iute-soiuri-romanesti-productie-tabel-67613.html",
-      "published": "24.12.2026 11:10",
-      "published_ts": 1798110600,
-      "pillar": "Climă & Recolte",
-      "pillars_all": [
-        "Climă & Recolte",
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
       "source": "Agrointeligența",
       "scope": "Național",
       "category": "Agricultură RO",
@@ -3302,26 +3098,6 @@
       "signal": "Neutru / Monitorizare →",
       "tone": "neutral",
       "severity": 40
-    },
-    {
-      "source": "Revista Ferma",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Recolta mondială de alune de pădure crește cu 33%. Turcia dă lovitura, realizează mai mult de jumătate din producţia globală",
-      "summary": "Recolta mondială de alune de pădure crește cu 33%. Turcia dă lovitura, realizează mai mult de jumătate din producţia globală Producţia mondială de alune de pădure va ajunge la 1,44 milioane de tone (alune în coajă), cu 3...",
-      "link": "https://revista-ferma.ro/recolta-mondiala-de-alune-de-padure-creste-cu-33-turcia-da-lovitura-realizeaza-mai-mult-de-jumatate-din-productia-globala/",
-      "published": "24.12.2026 10:35",
-      "published_ts": 1798108517,
-      "pillar": "Climă & Recolte",
-      "pillars_all": [
-        "Climă & Recolte"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 68
     },
     {
       "source": "CursDeGuvernare",
@@ -3364,26 +3140,6 @@
       "severity": 40
     },
     {
-      "source": "Google News: Agricultură RO",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "ANALIZĂ BT: Agricultura și economia rurală, 20 de ani rodnici - StartupCafe",
-      "summary": "ANALIZĂ BT: Agricultura și economia rurală, 20 de ani rodnici StartupCafe",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ2lrQUVGVWdOMEFvMnpGc2RQSXl6OFdQUVF5SERfcXVud1hVNHNDaVVobGN4b2hfM1k2eURLSU5UVFpOZFpYQ191LVJDbENfMEtBbHFOdDJaeHI0bmJnVlk3OEw3V3E4TFlsOXZQTzVONmpkWGFCWjRaZVByeDlUR1JhWE95QkxXQzJtc1R0RlFVb00?oc=5",
-      "published": "24.12.2026 10:16",
-      "published_ts": 1798107406,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
       "source": "Agrobiznes RO",
       "scope": "Național",
       "category": "Agricultură RO",
@@ -3395,26 +3151,6 @@
       "pillar": "Energie & Inputuri",
       "pillars_all": [
         "Energie & Inputuri"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Știri Agricole",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Rase de iepuri de carne pentru gospodărie: greutate, câți pui pe fătare și ce rasă alegi (tabel)",
-      "summary": "Neozeelandez alb, Californian, Chinchilla, Albastru vienez, Fluture german și Uriaș belgian, comparate pe greutate adultă, pui pe fătare, fătări pe an și randament la sacrificare, cu cifre FAO și dintr-un ghid al unui in...",
-      "link": "https://www.stiriagricole.ro/rase-iepuri-carne-gospodarie-greutate-pui-randament-tabel-67565.html",
-      "published": "24.12.2026 10:00",
-      "published_ts": 1798106400,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
       ],
       "crops": [
         "all"
@@ -3546,26 +3282,6 @@
       "severity": 40
     },
     {
-      "source": "AgroTV România",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Tradiții și obiceiuri agrare în Ajunul Crăciunului",
-      "summary": "Ajunul Crăciunului era, în lumea satului românesc, mai mult decât o zi de pregătire pentru sărbătoarea Nașterii Domnului. În această zi, gospodarii respectau ritualuri vechi, legate de fertilitatea pământului, înmulțirea...",
-      "link": "https://agro-tv.ro/traditii-si-obiceiuri-agrare-in-ajunul-craciunului/",
-      "published": "24.12.2026 09:00",
-      "published_ts": 1798102856,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
       "source": "Agrobiznes RO",
       "scope": "Național",
       "category": "Agricultură RO",
@@ -3586,14 +3302,14 @@
       "severity": 40
     },
     {
-      "source": "AgroTV România",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Alertă în județul Iași: atenție la apa din fântâni!",
-      "summary": "Apa din fântânile satelor ieșene reprezintă un risc major pentru sănătatea populației. Potrivit celui mai recent raport de activitate al Direcției de Sănătate Publică (DSP) Iași, peste șase din zece probe recoltate au pr...",
-      "link": "https://agro-tv.ro/alerta-in-judetul-iasi-atentie-la-apa-din-fantani/",
-      "published": "24.12.2026 07:00",
-      "published_ts": 1798095641,
+      "source": "BBC Business",
+      "scope": "Internațional",
+      "category": "Internațional",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "published": "23.12.2026 12:36",
+      "published_ts": 1798029377,
       "pillar": "Climă & Recolte",
       "pillars_all": [
         "Climă & Recolte",
@@ -3607,17 +3323,17 @@
       "severity": 40
     },
     {
-      "source": "Revista Ferma",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Tradiții și obiceiuri agrare în Ajunul Crăciunului. Ce trebuie să faci în această zi pentru a avea recolte bogate în noul an!",
-      "summary": "Tradiții și obiceiuri agrare în Ajunul Crăciunului. Ce trebuie să faci în această zi pentru a avea recolte bogate în noul an! Ajunul Crăciunului este o zi cu o încărcătură simbolică deosebită, marcând sfârșitul unei peri...",
-      "link": "https://revista-ferma.ro/traditii-si-obiceiuri-agrare-in-ajunul-craciunului-ce-trebuie-sa-faci-in-aceasta-zi-pentru-a-avea-recolte-bogate-in-noul-an/",
-      "published": "24.12.2026 06:00",
-      "published_ts": 1798092008,
-      "pillar": "Climă & Recolte",
+      "source": "BBC Business",
+      "scope": "Internațional",
+      "category": "Internațional",
+      "title": "Why TV prices are beating inflation",
+      "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
+      "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+      "published": "23.12.2026 00:01",
+      "published_ts": 1797984097,
+      "pillar": "Macro & Valutar (EUR/RON)",
       "pillars_all": [
-        "Climă & Recolte"
+        "Macro & Valutar (EUR/RON)"
       ],
       "crops": [
         "all"
@@ -3627,42 +3343,21 @@
       "severity": 40
     },
     {
-      "source": "AgroTV România",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Tradiția colindelor continuă an de an",
-      "summary": "În pragul Crăciunului, sunetul colindelor a umplut din nou străzile și casele dâmbivițenilor, readucând în prim plan una dintre cele mai vechi si iubite tradiții românești. Grupuri de colindători de toate vârstele au por...",
-      "link": "https://agro-tv.ro/traditia-colindelor-continua-an-de-an/",
-      "published": "24.12.2026 05:39",
-      "published_ts": 1798090780,
-      "pillar": "Politici UE & Comerț",
+      "source": "BBC Business",
+      "scope": "Internațional",
+      "category": "Internațional",
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "published": "22.12.2026 14:38",
+      "published_ts": 1797950308,
+      "pillar": "Geopolitică & Marea Neagră",
       "pillars_all": [
-        "Politici UE & Comerț"
+        "Geopolitică & Marea Neagră",
+        "Logistică & Port Constanța"
       ],
       "crops": [
         "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Revista Ferma",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "A renunțat aproape complet la grâu și porumb! A trecut prin trei ani de secetă, datorii și leasinguri. Acum schimbă radical strategia în fermă!",
-      "summary": "A renunțat aproape complet la grâu și porumb! A trecut prin trei ani de secetă, datorii și leasinguri. Acum schimbă radical strategia în fermă! Fermă de 350 ha: doar 6 hectare de grâu, dar 100 de hectare de orz! După ce ...",
-      "link": "https://revista-ferma.ro/a-renuntat-aproape-complet-la-grau-si-porumb-a-trecut-prin-trei-ani-de-seceta-datorii-si-leasinguri-acum-schimba-radical-strategia-in-ferma/",
-      "published": "23.12.2026 21:48",
-      "published_ts": 1798062492,
-      "pillar": "Climă & Recolte",
-      "pillars_all": [
-        "Climă & Recolte"
-      ],
-      "crops": [
-        "grau",
-        "orz",
-        "porumb"
       ],
       "signal": "Presiune creștere preț ↑",
       "tone": "bullish",
