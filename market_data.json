@@ -1,5 +1,5 @@
 {
-  "updated_at": "26.12.2026 03:39 UTC",
+  "updated_at": "26.12.2026 06:43 UTC",
   "fx": {
     "eur_ron": 5.3489,
     "eur_delta_pct": 0.0,
@@ -1906,27 +1906,27 @@
   },
   "polycrisis": {
     "pillar_scores": {
-      "Geopolitică & Marea Neagră": 63.5,
+      "Geopolitică & Marea Neagră": 60.5,
       "Energie & Inputuri": 43.3,
-      "Macro & Valutar (EUR/RON)": 57.3,
-      "Climă & Recolte": 55.3,
-      "Logistică & Port Constanța": 60.4,
-      "Politici UE & Comerț": 54.4
+      "Macro & Valutar (EUR/RON)": 56.1,
+      "Climă & Recolte": 57.1,
+      "Logistică & Port Constanța": 60.6,
+      "Politici UE & Comerț": 54.3
     },
-    "composite": 64.9,
+    "composite": 64.4,
     "elevated_count": 4,
     "regime": "Tensiune Ridicată"
   },
   "forecasts": {
-    "generated_at": "26.12.2026 03:39 UTC",
+    "generated_at": "26.12.2026 06:43 UTC",
     "methodology": "Model hibrid transparent: sentiment știri (agricultură, economie agrară, economie politică RO/UE) ponderat pe sensibilitatea fiecărei culturi + momentum bursier (MA20/MA60) + benzi de volatilitate istorică (±1σ).",
     "pillar_bias": {
-      "Geopolitică & Marea Neagră": 0.331,
+      "Geopolitică & Marea Neagră": 0.24,
       "Energie & Inputuri": 0.0,
-      "Macro & Valutar (EUR/RON)": -0.063,
-      "Climă & Recolte": -0.173,
-      "Logistică & Port Constanța": 0.095,
-      "Politici UE & Comerț": 0.052
+      "Macro & Valutar (EUR/RON)": -0.024,
+      "Climă & Recolte": -0.099,
+      "Logistică & Port Constanța": 0.096,
+      "Politici UE & Comerț": 0.05
     },
     "crops": {
       "grau": {
@@ -1934,38 +1934,38 @@
         "name": "Grâu",
         "spot_est": 950.0,
         "spot_fob": 950.0,
-        "news_count": 4,
-        "news_bias": -0.055,
+        "news_count": 5,
+        "news_bias": -0.04,
         "momentum_pct": -7.47,
         "volatility_pct": 27.2,
         "sentiment": "Bearish (Scădere ↓)",
         "horizons": {
           "30d": {
-            "base_pct": -1.67,
-            "bull_pct": 5.95,
-            "bear_pct": -9.29,
-            "base_price": 934.0,
+            "base_pct": -1.6,
+            "bull_pct": 6.02,
+            "bear_pct": -9.22,
+            "base_price": 935.0,
             "bull_price": 1007.0,
             "bear_price": 862.0,
-            "fob_base": 934.0
+            "fob_base": 935.0
           },
           "90d": {
-            "base_pct": -3.1,
-            "bull_pct": 10.5,
-            "bear_pct": -16.7,
-            "base_price": 921.0,
-            "bull_price": 1050.0,
-            "bear_price": 791.0,
-            "fob_base": 921.0
+            "base_pct": -2.96,
+            "bull_pct": 10.64,
+            "bear_pct": -16.56,
+            "base_price": 922.0,
+            "bull_price": 1051.0,
+            "bear_price": 793.0,
+            "fob_base": 922.0
           },
           "180d": {
-            "base_pct": -4.56,
-            "bull_pct": 15.03,
-            "bear_pct": -24.15,
-            "base_price": 907.0,
-            "bull_price": 1093.0,
-            "bear_price": 721.0,
-            "fob_base": 907.0
+            "base_pct": -4.37,
+            "bull_pct": 15.22,
+            "bear_pct": -23.96,
+            "base_price": 908.0,
+            "bull_price": 1095.0,
+            "bear_price": 722.0,
+            "fob_base": 908.0
           }
         },
         "drivers": [
@@ -2022,9 +2022,9 @@
             "fob_base": 829.0
           },
           "180d": {
-            "base_pct": -3.63,
-            "bull_pct": 15.96,
-            "bear_pct": -23.22,
+            "base_pct": -3.64,
+            "bull_pct": 15.95,
+            "bear_pct": -23.23,
             "base_price": 819.0,
             "bull_price": 986.0,
             "bear_price": 653.0,
@@ -2060,38 +2060,38 @@
         "name": "Porumb",
         "spot_est": 950.0,
         "spot_fob": 950.0,
-        "news_count": 2,
-        "news_bias": 0.196,
+        "news_count": 3,
+        "news_bias": 0.139,
         "momentum_pct": -2.36,
         "volatility_pct": 22.4,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": 0.46,
-            "bull_pct": 6.72,
-            "bear_pct": -5.8,
-            "base_price": 954.0,
-            "bull_price": 1014.0,
-            "bear_price": 895.0,
-            "fob_base": 954.0
+            "base_pct": 0.2,
+            "bull_pct": 6.46,
+            "bear_pct": -6.06,
+            "base_price": 952.0,
+            "bull_price": 1011.0,
+            "bear_price": 892.0,
+            "fob_base": 952.0
           },
           "90d": {
-            "base_pct": 0.85,
-            "bull_pct": 12.03,
-            "bear_pct": -10.33,
-            "base_price": 958.0,
-            "bull_price": 1064.0,
-            "bear_price": 852.0,
-            "fob_base": 958.0
+            "base_pct": 0.37,
+            "bull_pct": 11.55,
+            "bear_pct": -10.81,
+            "base_price": 954.0,
+            "bull_price": 1060.0,
+            "bear_price": 847.0,
+            "fob_base": 954.0
           },
           "180d": {
-            "base_pct": 1.25,
-            "bull_pct": 17.35,
-            "bear_pct": -14.85,
-            "base_price": 962.0,
-            "bull_price": 1115.0,
-            "bear_price": 809.0,
-            "fob_base": 962.0
+            "base_pct": 0.54,
+            "bull_pct": 16.64,
+            "bear_pct": -15.56,
+            "base_price": 955.0,
+            "bull_price": 1108.0,
+            "bear_price": 802.0,
+            "fob_base": 955.0
           }
         },
         "drivers": [
@@ -2103,17 +2103,17 @@
             "pillar": "Logistică & Port Constanța"
           },
           {
+            "title": "Un dispozitiv purtabil care stimulează un nerv din zona gâtului ar putea ajuta la reducerea cantității de mâncare consumate",
+            "source": "G4Media Economie",
+            "category": "Economie Politică",
+            "tone": "neutral",
+            "pillar": "Macro & Valutar (EUR/RON)"
+          },
+          {
             "title": "Piața cerealelor înainte de Crăciun: la ce prețuri încheie anul grâul, porumbul și oleaginoasele la Constanța",
             "source": "Agrointeligența",
             "category": "Agricultură RO",
             "tone": "neutral",
-            "pillar": "Climă & Recolte"
-          },
-          {
-            "title": "Prețul orzului DAP Constanța scade, iar exporturile europene s-au prăbușit cu 38%. Concurență nouă pentru fermierii români?",
-            "source": "Agrointeligența",
-            "category": "Agricultură RO",
-            "tone": "bearish",
             "pillar": "Climă & Recolte"
           }
         ]
@@ -2124,36 +2124,36 @@
         "spot_est": 2400.0,
         "spot_fob": 2400.0,
         "news_count": 1,
-        "news_bias": 0.017,
+        "news_bias": 0.019,
         "momentum_pct": 1.33,
         "volatility_pct": 17.0,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": 0.33,
-            "bull_pct": 5.09,
-            "bear_pct": -4.43,
+            "base_pct": 0.34,
+            "bull_pct": 5.1,
+            "bear_pct": -4.42,
             "base_price": 2408.0,
             "bull_price": 2522.0,
             "bear_price": 2294.0,
             "fob_base": 2408.0
           },
           "90d": {
-            "base_pct": 0.62,
-            "bull_pct": 9.12,
-            "bear_pct": -7.88,
+            "base_pct": 0.63,
+            "bull_pct": 9.13,
+            "bear_pct": -7.87,
             "base_price": 2415.0,
             "bull_price": 2619.0,
             "bear_price": 2211.0,
             "fob_base": 2415.0
           },
           "180d": {
-            "base_pct": 0.91,
-            "bull_pct": 13.15,
-            "bear_pct": -11.33,
+            "base_pct": 0.93,
+            "bull_pct": 13.17,
+            "bear_pct": -11.31,
             "base_price": 2422.0,
             "bull_price": 2716.0,
-            "bear_price": 2128.0,
+            "bear_price": 2129.0,
             "fob_base": 2422.0
           }
         },
@@ -2166,18 +2166,18 @@
             "pillar": "Climă & Recolte"
           },
           {
-            "title": "Proteste violente ale opoziției de dreapta din Israel împotriva guvernului minoritar condus de Gadi Eisenkot. Liderul opoziției, Benjamin Netanyahu, acuzat că împinge țara înspre un război civil",
-            "source": "G4Media Economie",
-            "category": "Economie Politică",
-            "tone": "bullish",
-            "pillar": "Geopolitică & Marea Neagră"
-          },
-          {
             "title": "Demand for cash jumps in Canada after cyber-attack warning",
             "source": "BBC Business",
             "category": "Internațional",
             "tone": "bullish",
             "pillar": "Geopolitică & Marea Neagră"
+          },
+          {
+            "title": "Prețul orzului DAP Constanța scade, iar exporturile europene s-au prăbușit cu 38%. Concurență nouă pentru fermierii români?",
+            "source": "Agrointeligența",
+            "category": "Agricultură RO",
+            "tone": "bearish",
+            "pillar": "Climă & Recolte"
           }
         ]
       },
@@ -2187,35 +2187,35 @@
         "spot_est": 2300.0,
         "spot_fob": 2300.0,
         "news_count": 2,
-        "news_bias": -0.192,
+        "news_bias": -0.19,
         "momentum_pct": 1.33,
         "volatility_pct": 18.0,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": -0.64,
-            "bull_pct": 4.4,
-            "bear_pct": -5.68,
-            "base_price": 2285.0,
+            "base_pct": -0.63,
+            "bull_pct": 4.41,
+            "bear_pct": -5.67,
+            "base_price": 2286.0,
             "bull_price": 2401.0,
-            "bear_price": 2169.0,
-            "fob_base": 2285.0
+            "bear_price": 2170.0,
+            "fob_base": 2286.0
           },
           "90d": {
-            "base_pct": -1.18,
-            "bull_pct": 7.82,
-            "bear_pct": -10.18,
+            "base_pct": -1.16,
+            "bull_pct": 7.84,
+            "bear_pct": -10.16,
             "base_price": 2273.0,
             "bull_price": 2480.0,
             "bear_price": 2066.0,
             "fob_base": 2273.0
           },
           "180d": {
-            "base_pct": -1.75,
-            "bull_pct": 11.21,
-            "bear_pct": -14.71,
+            "base_pct": -1.72,
+            "bull_pct": 11.24,
+            "bear_pct": -14.68,
             "base_price": 2260.0,
-            "bull_price": 2558.0,
+            "bull_price": 2559.0,
             "bear_price": 1962.0,
             "fob_base": 2260.0
           }
@@ -2236,9 +2236,9 @@
             "pillar": "Climă & Recolte"
           },
           {
-            "title": "Recolta mondială de alune de pădure crește cu 33%. Turcia dă lovitura, realizează mai mult de jumătate din producţia globală",
-            "source": "Revista Ferma",
-            "category": "Agricultură RO",
+            "title": "Licitație de 1 miliard de lei pentru brațul Bala al Dunării. Intervenția devine crucială după ce seceta a oprit Centrala Cernavodă",
+            "source": "Economedia",
+            "category": "Economie Agrară",
             "tone": "bullish",
             "pillar": "Climă & Recolte"
           }
@@ -2249,41 +2249,48 @@
         "name": "Sfeclă de zahăr",
         "spot_est": 200.0,
         "spot_fob": 200.0,
-        "news_count": 0,
-        "news_bias": -0.02,
+        "news_count": 1,
+        "news_bias": -0.0,
         "momentum_pct": 0.0,
         "volatility_pct": 10.0,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": -0.09,
-            "bull_pct": 2.71,
-            "bear_pct": -2.89,
+            "base_pct": -0.0,
+            "bull_pct": 2.8,
+            "bear_pct": -2.8,
             "base_price": 200.0,
-            "bull_price": 205.0,
+            "bull_price": 206.0,
             "bear_price": 194.0,
             "fob_base": 200.0
           },
           "90d": {
-            "base_pct": -0.17,
-            "bull_pct": 4.83,
-            "bear_pct": -5.17,
+            "base_pct": -0.0,
+            "bull_pct": 5.0,
+            "bear_pct": -5.0,
             "base_price": 200.0,
             "bull_price": 210.0,
             "bear_price": 190.0,
             "fob_base": 200.0
           },
           "180d": {
-            "base_pct": -0.25,
-            "bull_pct": 6.95,
-            "bear_pct": -7.45,
+            "base_pct": -0.0,
+            "bull_pct": 7.2,
+            "bear_pct": -7.2,
             "base_price": 200.0,
             "bull_price": 214.0,
-            "bear_price": 185.0,
+            "bear_price": 186.0,
             "fob_base": 200.0
           }
         },
         "drivers": [
+          {
+            "title": "FOTO | De la 1 kilogram de zahăr pe lună la vacanțe exotice de 4.000 de euro. Crăciunul care a schimbat economia României",
+            "source": "Economedia",
+            "category": "Economie Agrară",
+            "tone": "neutral",
+            "pillar": "Macro & Valutar (EUR/RON)"
+          },
           {
             "title": "Nici prea rece, nici prea cald – Ghid practic pentru servirea vinului acasă",
             "source": "AgroTV România",
@@ -2297,13 +2304,6 @@
             "category": "Agricultură RO",
             "tone": "bullish",
             "pillar": "Politici UE & Comerț"
-          },
-          {
-            "title": "7 cutremure în România, în prima zi de Crăciun",
-            "source": "Profit.ro",
-            "category": "Economie Agrară",
-            "tone": "neutral",
-            "pillar": "Politici UE & Comerț"
           }
         ]
       },
@@ -2313,37 +2313,37 @@
         "spot_est": 1300.0,
         "spot_fob": 1300.0,
         "news_count": 0,
-        "news_bias": -0.011,
+        "news_bias": 0.011,
         "momentum_pct": 0.0,
         "volatility_pct": 12.0,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": -0.05,
-            "bull_pct": 3.31,
-            "bear_pct": -3.41,
-            "base_price": 1299.0,
-            "bull_price": 1343.0,
-            "bear_price": 1256.0,
-            "fob_base": 1299.0
+            "base_pct": 0.05,
+            "bull_pct": 3.41,
+            "bear_pct": -3.31,
+            "base_price": 1301.0,
+            "bull_price": 1344.0,
+            "bear_price": 1257.0,
+            "fob_base": 1301.0
           },
           "90d": {
-            "base_pct": -0.09,
-            "bull_pct": 5.91,
-            "bear_pct": -6.09,
-            "base_price": 1299.0,
-            "bull_price": 1377.0,
-            "bear_price": 1221.0,
-            "fob_base": 1299.0
+            "base_pct": 0.09,
+            "bull_pct": 6.09,
+            "bear_pct": -5.91,
+            "base_price": 1301.0,
+            "bull_price": 1379.0,
+            "bear_price": 1223.0,
+            "fob_base": 1301.0
           },
           "180d": {
-            "base_pct": -0.13,
-            "bull_pct": 8.51,
-            "bear_pct": -8.77,
-            "base_price": 1298.0,
-            "bull_price": 1411.0,
-            "bear_price": 1186.0,
-            "fob_base": 1298.0
+            "base_pct": 0.13,
+            "bull_pct": 8.77,
+            "bear_pct": -8.51,
+            "base_price": 1302.0,
+            "bull_price": 1414.0,
+            "bear_price": 1189.0,
+            "fob_base": 1302.0
           }
         },
         "drivers": [
@@ -2355,15 +2355,15 @@
             "pillar": "Climă & Recolte"
           },
           {
-            "title": "Nici prea rece, nici prea cald – Ghid practic pentru servirea vinului acasă",
-            "source": "AgroTV România",
-            "category": "Agricultură RO",
+            "title": "Licitație de 1 miliard de lei pentru brațul Bala al Dunării. Intervenția devine crucială după ce seceta a oprit Centrala Cernavodă",
+            "source": "Economedia",
+            "category": "Economie Agrară",
             "tone": "bullish",
-            "pillar": "Politici UE & Comerț"
+            "pillar": "Climă & Recolte"
           },
           {
-            "title": "Ordinul privind comercializarea cărnii de porc, refăcut: noi reguli de etichetare și condiții pentru depășirea termenului de 8 zile",
-            "source": "Agrobiznes RO",
+            "title": "Nici prea rece, nici prea cald – Ghid practic pentru servirea vinului acasă",
+            "source": "AgroTV România",
             "category": "Agricultură RO",
             "tone": "bullish",
             "pillar": "Politici UE & Comerț"
@@ -2376,37 +2376,37 @@
         "spot_est": 900.0,
         "spot_fob": 900.0,
         "news_count": 0,
-        "news_bias": -0.049,
+        "news_bias": -0.019,
         "momentum_pct": 0.0,
         "volatility_pct": 19.0,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": -0.23,
-            "bull_pct": 5.09,
-            "bear_pct": -5.55,
-            "base_price": 898.0,
-            "bull_price": 946.0,
-            "bear_price": 850.0,
-            "fob_base": 898.0
+            "base_pct": -0.09,
+            "bull_pct": 5.23,
+            "bear_pct": -5.41,
+            "base_price": 899.0,
+            "bull_price": 947.0,
+            "bear_price": 851.0,
+            "fob_base": 899.0
           },
           "90d": {
-            "base_pct": -0.42,
-            "bull_pct": 9.08,
-            "bear_pct": -9.92,
-            "base_price": 896.0,
-            "bull_price": 982.0,
-            "bear_price": 811.0,
-            "fob_base": 896.0
+            "base_pct": -0.17,
+            "bull_pct": 9.33,
+            "bear_pct": -9.67,
+            "base_price": 898.0,
+            "bull_price": 984.0,
+            "bear_price": 813.0,
+            "fob_base": 898.0
           },
           "180d": {
-            "base_pct": -0.62,
-            "bull_pct": 13.06,
-            "bear_pct": -14.3,
-            "base_price": 894.0,
-            "bull_price": 1018.0,
-            "bear_price": 771.0,
-            "fob_base": 894.0
+            "base_pct": -0.24,
+            "bull_pct": 13.44,
+            "bear_pct": -13.92,
+            "base_price": 898.0,
+            "bull_price": 1021.0,
+            "bear_price": 775.0,
+            "fob_base": 898.0
           }
         },
         "drivers": [
@@ -2418,9 +2418,9 @@
             "pillar": "Climă & Recolte"
           },
           {
-            "title": "Recolta mondială de alune de pădure crește cu 33%. Turcia dă lovitura, realizează mai mult de jumătate din producţia globală",
-            "source": "Revista Ferma",
-            "category": "Agricultură RO",
+            "title": "Licitație de 1 miliard de lei pentru brațul Bala al Dunării. Intervenția devine crucială după ce seceta a oprit Centrala Cernavodă",
+            "source": "Economedia",
+            "category": "Economie Agrară",
             "tone": "bullish",
             "pillar": "Climă & Recolte"
           },
@@ -2437,14 +2437,260 @@
   },
   "news": [
     {
+      "source": "G4Media Economie",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Un dispozitiv purtabil care stimulează un nerv din zona gâtului ar putea ajuta la reducerea cantității de mâncare consumate",
+      "summary": "Cercetătorii de la Universitatea Cornell din Statele Unite dezvoltă un dispozitiv care ar putea ajuta oamenii să mănânce mai puțin prin stimularea electrică ușoară a nervului vag, scrie Euronews.com. Metoda nu presupune ...",
+      "link": "https://www.g4media.ro/un-dispozitiv-purtabil-care-stimuleaza-un-nerv-din-zona-gatului-ar-putea-ajuta-la-reducerea-cantitatii-de-mancare-consumate.html",
+      "published": "26.12.2026 06:40",
+      "published_ts": 1798267246,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)",
+        "Climă & Recolte"
+      ],
+      "crops": [
+        "porumb"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Economedia",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "De la „planul B” la escapade scurte: călătorii experimentați își mențin dorința de a călători, iar europenii revin spre vacanțe în 2027 în ciuda costului vieții",
+      "summary": "Temerile legate de siguranță sunt în creștere, însă călătorii internaționali cu experiență „nu își pun pașapoartele deoparte”, arată un nou raport citat de Euronews. Conform sondajului Global Rescue Fall 2026 Traveler Se...",
+      "link": "https://economedia.ro/de-la-planul-b-la-escapade-scurte-calatorii-experimentati-isi-mentin-dorinta-de-a-calatori-iar-europenii-revin-spre-vacante-in-2027-in-ciuda-costului-vietii.html",
+      "published": "26.12.2026 06:31",
+      "published_ts": 1798266710,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)",
+        "Logistică & Port Constanța"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 80
+    },
+    {
+      "source": "AgroTV România",
+      "scope": "Național",
+      "category": "Agricultură RO",
+      "title": "Cum afli dacă grâul a scăpat de ger. Testul rapid pe care îl pot face fermierii",
+      "summary": "Chiar dacă zilele acestea vremea pare ceva mai blândă, iarna asta s-a arătat a fi destul de năbădăioasă, iar gerul încă are destul timp să-și facă de cap prin culturile de grâu ale fermierilor. Or, priveliștea unui lan d...",
+      "link": "https://agro-tv.ro/cum-afli-daca-graul-a-scapat-de-ger-testul-rapid/",
+      "published": "26.12.2026 06:30",
+      "published_ts": 1798266631,
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț",
+        "Climă & Recolte"
+      ],
+      "crops": [
+        "grau"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Știri Agricole",
+      "scope": "Național",
+      "category": "Agricultură RO",
+      "title": "Resturile de la masa de Crăciun: ce ai voie să dai la porci, găini și câini și ce interzice legea",
+      "summary": "Resturile gătite de la masă nu au voie la porci, găini, vaci, oi sau cai: Reg. (CE) 1069/2009 art. 11 interzice hrănirea animalelor de fermă cu deșeuri de catering, inclusiv din bucătăria casei. Pentru porci, ordinul ANS...",
+      "link": "https://www.stiriagricole.ro/resturi-masa-craciun-porci-gaini-caini-interzis-lege-67633.html",
+      "published": "26.12.2026 06:30",
+      "published_ts": 1798266600,
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "G4Media Economie",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Europenii vor să călătorească mai mult în 2027 / Vacanțele scurte, tot mai populare",
+      "summary": "Interesul europenilor pentru călătorii a crescut semnificativ în ultimele luni, iar în 2027 sunt tot mai populare escapadele de una până la șase zile în destinații apropiate, potrivit unui sondaj realizat de YouGov la co...",
+      "link": "https://www.g4media.ro/europenii-vor-sa-calatoreasca-mai-mult-in-2027-vacantele-scurte-tot-mai-populare.html",
+      "published": "26.12.2026 06:20",
+      "published_ts": 1798266046,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "G4Media Economie",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Eurobarometru: 7 din 10 europeni văd UE ca pe un factor de stabilitate într-o lume marcată de crize",
+      "summary": "Aproximativ șapte din zece europeni consideră că Uniunea Europeană reprezintă un factor de stabilitate într-o lume agitată, iar aceeași proporție crede că țara lor a avut de câștigat de pe urma apartenenței la blocul com...",
+      "link": "https://www.g4media.ro/eurobarometru-7-din-10-europeni-vad-ue-ca-pe-un-factor-de-stabilitate-intr-o-lume-marcata-de-crize.html",
+      "published": "26.12.2026 06:00",
+      "published_ts": 1798264850,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Economedia",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Licitație de 1 miliard de lei pentru brațul Bala al Dunării. Intervenția devine crucială după ce seceta a oprit Centrala Cernavodă",
+      "summary": "Autoritățile au lansat într-un final o licitație pentru lucrări la brațul Bala al Dunării, cu o valoare de aproape un miliard de lei. Aceasta vine după seceta din vară care a scăzut puternic nivelul Dunării și a oprit fo...",
+      "link": "https://economedia.ro/licitatie-de-1-miliard-de-lei-pentru-bratul-bala-al-dunarii-interventia-devine-cruciala-dupa-ce-seceta-a-oprit-centrala-cernavoda.html",
+      "published": "26.12.2026 06:00",
+      "published_ts": 1798264814,
+      "pillar": "Climă & Recolte",
+      "pillars_all": [
+        "Climă & Recolte"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 68
+    },
+    {
+      "source": "Profit.ro",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Pe Profit Insider: Investitori străini fugăriți",
+      "summary": "Investitori străini fugăriți. Detalii pe PROFIT INSIDER, un instrument de business pe bază de abonament prin intermediul căruia sunt furnizate informații exclusive privind modificările fiscale și legislative pregătite de...",
+      "link": "https://www.profit.ro/stiri/economie/pe-profit-insider-investitori-straini-fugariti-23088825?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "published": "26.12.2026 05:48",
+      "published_ts": 1798264098,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "G4Media Economie",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Cinci atracții turistice europene care se închid pentru renovări în 2027",
+      "summary": "Mai multe obiective turistice importante din Europa vor intra în renovare în 2027, unele urmând să fie inaccesibile timp de mai mulți ani, potrivit Euronews.com. Printre acestea se numără Biblioteca Veche a Trinity Colle...",
+      "link": "https://www.g4media.ro/cinci-atractii-turistice-europene-care-se-inchid-pentru-renovari-in-2027.html",
+      "published": "26.12.2026 05:20",
+      "published_ts": 1798262409,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)",
+        "Logistică & Port Constanța"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "G4Media Economie",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "De ce durează 36 de luni producția unei rachete Patriot / Stocurile SUA, afectate de războaiele din Iran și Ucraina",
+      "summary": "Producția unei rachete interceptoare Patriot PAC-3 MSE durează aproximativ 36 de luni de la alocarea fondurilor de către Congresul SUA până la livrare, într-un moment în care consumul ridicat din războaiele din Iran și U...",
+      "link": "https://www.g4media.ro/de-ce-dureaza-36-de-luni-productia-unei-rachete-patriot-stocurile-sua-afectate-de-razboaiele-din-iran-si-ucraina.html",
+      "published": "26.12.2026 05:00",
+      "published_ts": 1798261248,
+      "pillar": "Geopolitică & Marea Neagră",
+      "pillars_all": [
+        "Geopolitică & Marea Neagră",
+        "Climă & Recolte"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Economedia",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Doar două redeschideri importante pe calea ferată în 2026. Ce proiecte întârzie și ce urmează în 2027",
+      "summary": "Infrastructura feroviară a avut în 2026 un bilanț modest în privința liniilor modernizate și redeschise circulației. Au fost redați traficului aproximativ 14 kilometri între Tileagd și Oșorhei, pe linia Cluj–Oradea, și a...",
+      "link": "https://economedia.ro/doar-doua-redeschideri-importante-pe-calea-ferata-in-2026-ce-proiecte-intarzie-si-ce-urmeaza-in-2027.html",
+      "published": "26.12.2026 05:00",
+      "published_ts": 1798261234,
+      "pillar": "Logistică & Port Constanța",
+      "pillars_all": [
+        "Logistică & Port Constanța",
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Știri Agricole",
+      "scope": "Național",
+      "category": "Agricultură RO",
+      "title": "Hrănitoarea pentru păsări iarna: ce pui în ea, ce nu le dai niciodată și unde o așezi",
+      "summary": "Cum hrănești păsările sălbatice iarna, după Societatea Ornitologică Română: din noiembrie până la mijlocul lui aprilie, semințe crude nesărate, fără pâine și fără sare. Unde așezi hrănitoarea, ce orificiu are și cum o ți...",
+      "link": "https://www.stiriagricole.ro/hranitoarea-pasari-iarna-ce-pui-ce-nu-le-dai-unde-o-asezi-67632.html",
+      "published": "26.12.2026 05:00",
+      "published_ts": 1798261200,
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
       "source": "BBC World Geopolitics",
       "scope": "Internațional",
       "category": "Internațional",
-      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-      "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+      "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+      "summary": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
       "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "published": "26.12.2026 02:03",
-      "published_ts": 1798250626,
+      "published": "26.12.2026 04:59",
+      "published_ts": 1798261152,
       "pillar": "Geopolitică & Marea Neagră",
       "pillars_all": [
         "Geopolitică & Marea Neagră",
@@ -2452,6 +2698,26 @@
       ],
       "crops": [
         "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Economedia",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "FOTO | De la 1 kilogram de zahăr pe lună la vacanțe exotice de 4.000 de euro. Crăciunul care a schimbat economia României",
+      "summary": "De la cartelele de rații și frigul din anii ’80 la rafturile pline și vacanțele de 4.000 de euro din 2026, România a recuperat enorm în puterea de cumpărare și în convergența europeană. Deși salariul real și PIB-ul pe lo...",
+      "link": "https://economedia.ro/de-la-1-kilogram-de-zahar-pe-luna-la-vacante-exotice-de-4-000-de-euro-craciunul-care-a-schimbat-economia-romaniei.html",
+      "published": "26.12.2026 04:00",
+      "published_ts": 1798257657,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "sfecla"
       ],
       "signal": "Neutru / Monitorizare →",
       "tone": "neutral",
@@ -2599,26 +2865,6 @@
       "severity": 40
     },
     {
-      "source": "G4Media Economie",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "VIDEO Galerie Foto | Crăciunul nostalgicilor comuniști / 15 oameni au mers la mormântul lui Ceaușescu să-i aducă omagii și au ținut discursuri halucinante",
-      "summary": "Pentru nostalgicii comunismului, 25 decembrie nu e Crăciunul, ci ziua în care idolul lor, Nicolae Ceaușescu, a murit. Cu drapele ale României comuniste, coroane de flori și tablouri cu Nicolae Ceaușescu, 15 oameni au înd...",
-      "link": "https://www.g4media.ro/video-galerie-foto-craciunul-nostalgilor-comunisti-15-oameni-au-mers-la-mormantul-lui-ceausescu-sa-i-aduca-omagii-si-au-tinut-discursuri-halucinante.html",
-      "published": "25.12.2026 18:38",
-      "published_ts": 1798223885,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
       "source": "Economica.net",
       "scope": "Național",
       "category": "Economie Agrară",
@@ -2637,47 +2883,6 @@
       "signal": "Neutru / Monitorizare →",
       "tone": "neutral",
       "severity": 40
-    },
-    {
-      "source": "G4Media Economie",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "VIDEO Discursul regelui Charles, de Crăciun. Tehnologia nu trebuie lăsată să eclipseze „lumina umanității” / Să vă lăsați călăuziți de trei valori: credința, nădejdea și dragostea",
-      "summary": "Tradiționalul mesaj de Crăciun al monarhului britanic către popor a avut anul acesta o temă foarte actuală &#8211; pericolul inteligenței artificiale. Regele Charles le-a spus britanicilor că inteligența artificială are ...",
-      "link": "https://www.g4media.ro/video-discursul-regelui-charles-de-craciun-tehnologia-nu-trebuie-lasata-sa-eclipseze-lumina-umanitatii-sa-va-lasati-calauziti-de-trei-valori-credinta-nadejdea-si-dragostea.html",
-      "published": "25.12.2026 18:08",
-      "published_ts": 1798222128,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "G4Media Economie",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "Fox News | Rusia și Ucraina se acuză reciproc de încălcarea armistițiului de Crăciun",
-      "summary": "Fragilul armistițiu din Ucraina, valabil de sărbători , pare să se destrame vineri, după ce oficiali din Rusia și Ucraina au raportat atacuri în prima linie care au ucis și rănit civili, relatează Fox News. Președintele ...",
-      "link": "https://www.g4media.ro/fox-news-rusia-si-ucraina-se-acuza-reciproc-de-incalcarea-armistitiului-de-craciun.html",
-      "published": "25.12.2026 17:15",
-      "published_ts": 1798218928,
-      "pillar": "Geopolitică & Marea Neagră",
-      "pillars_all": [
-        "Geopolitică & Marea Neagră",
-        "Logistică & Port Constanța"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 68
     },
     {
       "source": "Economica.net",
@@ -2824,47 +3029,6 @@
       "severity": 40
     },
     {
-      "source": "Profit.ro",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "VIDEO Metrou spre aeroport. Metrorex prezintă în imagini unde s-a ajuns în acest an cu lucrările la metroul spre aeroportul Otopeni",
-      "summary": "Metroirex prezintă în imagini unde s-a ajuns în acest an cu lucrările la metroul spre aeroportul Otopeni, de la progresul structurilor stațiilor până la avansul lucrărilor de tunel.",
-      "link": "https://www.profit.ro/povesti-cu-profit/auto-transporturi/video-metrou-spre-aeroport-metrorex-prezinta-in-imagini-unde-s-a-ajuns-in-acest-an-cu-lucrarile-la-metroul-spre-aeroportul-otopeni-23088246?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "published": "25.12.2026 15:32",
-      "published_ts": 1798212720,
-      "pillar": "Logistică & Port Constanța",
-      "pillars_all": [
-        "Logistică & Port Constanța"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "G4Media Economie",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "Proteste violente ale opoziției de dreapta din Israel împotriva guvernului minoritar condus de Gadi Eisenkot. Liderul opoziției, Benjamin Netanyahu, acuzat că împinge țara înspre un război civil",
-      "summary": "Peste 130 de foști membri ai Knessetului și foști miniștri au semnat o declarație prin care condamnă atacurile violente repetate asupra arabilor israelieni, comise în ultimele săptămâni de către protestatari de dreapta a...",
-      "link": "https://www.g4media.ro/proteste-violente-ale-opozitiei-de-dreapta-din-israel-impotriva-guvernului-minoritar-condus-de-gadi-eisenkot-liderul-opozitiei-benjamin-netanyahu-acuzat-ca-impinge-tara-inspre-un-razboi-civil.html",
-      "published": "25.12.2026 14:43",
-      "published_ts": 1798209792,
-      "pillar": "Geopolitică & Marea Neagră",
-      "pillars_all": [
-        "Geopolitică & Marea Neagră",
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 80
-    },
-    {
       "source": "Știri Agricole",
       "scope": "Național",
       "category": "Agricultură RO",
@@ -2906,26 +3070,6 @@
       "severity": 40
     },
     {
-      "source": "G4Media Economie",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "Fost premier suedez: Racheta doborâtă în Finlanda e probabil una dintre cele lansate asupra Kievului și care s-a abătut de la traiectorie / Ministerul de Externe al Finlandei l-a convocat pe ambasadorul rus cu privire la încălcarea spațiului aerian din 23 decembrie",
-      "summary": "Carl Bildt, fost premier al Suediei și copreședinte al Consiliului European pentru Relații Externe a lansat o ipoteză privind originea rachetei rusești doborâte deasupra Finlandei. „Se pare că este probabil ca racheta de...",
-      "link": "https://www.g4media.ro/fost-premier-suedez-racheta-doborata-in-finlanda-e-probabil-una-dintre-cele-lansate-asupra-kievului-si-care-s-a-abatut-de-la-traiectorie-liderii-statelor-baltice-declaratie-comuna-in-care-anunta-c.html",
-      "published": "25.12.2026 14:14",
-      "published_ts": 1798208046,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
       "source": "BBC Business",
       "scope": "Internațional",
       "category": "Internațional",
@@ -2946,26 +3090,6 @@
       "severity": 68
     },
     {
-      "source": "Economedia",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Vânzarea ochelarilor inteligenți Meta a fost interzisă în Țările de Jos",
-      "summary": "Meta trebuie să înceteze imediat vânzarea ochelarilor săi inteligenți în Țările de Jos, a hotărât o instanță europeană, transmite BBC. Gigantul tehnologic a fost „responsabil pentru comercializarea ochelarilor fără măsur...",
-      "link": "https://economedia.ro/vanzarea-ochelarilor-inteligenti-meta-a-fost-interzisa-in-tarile-de-jos.html",
-      "published": "25.12.2026 13:59",
-      "published_ts": 1798207163,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
       "source": "Știri Agricole",
       "scope": "Național",
       "category": "Agricultură RO",
@@ -2984,67 +3108,6 @@
       "signal": "Presiune scădere preț ↓",
       "tone": "bearish",
       "severity": 63
-    },
-    {
-      "source": "Economedia",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Vin românesc și experiențe la cramă: recomandări pentru masa și cadourile de Crăciun",
-      "summary": "Românii consumă din nou mai mult vin, în timp ce în restul lumii consumul scade, spune Marinela Ardelean, expert în vin, jurat la concursuri internaționale, fondatoarea Wines of Romania și realizatoarea emisiunii „Români...",
-      "link": "https://economedia.ro/vin-romanesc-si-experiente-la-crama-recomandari-pentru-masa-si-cadourile-de-craciun.html",
-      "published": "25.12.2026 13:03",
-      "published_ts": 1798203807,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune scădere preț ↓",
-      "tone": "bearish",
-      "severity": 74
-    },
-    {
-      "source": "Economedia",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Sute de zboruri anulate în SUA: traficul de Crăciun, perturbat de o furtună de iarnă",
-      "summary": "Peste 7.400 de zboruri au înregistrat întârzieri, iar 749 au fost anulate la nivel național joi, după ce un avion al companiei Delta a derapat de pe o pistă acoperită de zăpadă în Minneapolis, relatează Euronews. Meteoro...",
-      "link": "https://economedia.ro/sute-de-zboruri-anulate-in-sua-traficul-de-craciun-perturbat-de-o-furtuna-de-iarna.html",
-      "published": "25.12.2026 12:34",
-      "published_ts": 1798202050,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Economedia",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Conflict comercial între SUA și UE pe piața alimentară: americanii vor să folosească denumiri consacrate ale produselor europene, precum parmezan și feta",
-      "summary": "Producătorii europeni de alimente au criticat o nouă lege care permite fermierilor din SUA să exporte produse folosind denumiri ale unor delicatese europene consacrate, precum &#8222;Camembert , &#8222;Prosciutto , &#822...",
-      "link": "https://economedia.ro/conflict-comercial-intre-sua-si-ue-pe-piata-alimentara-americanii-vor-sa-foloseasca-denumiri-consacrate-ale-produselor-europene-precum-parmezan-si-feta.html",
-      "published": "25.12.2026 12:25",
-      "published_ts": 1798201546,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț",
-        "Geopolitică & Marea Neagră"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
     },
     {
       "source": "Știri Agricole",
@@ -3087,26 +3150,6 @@
       "severity": 40
     },
     {
-      "source": "Știri Agricole",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Măgarul în gospodărie: ce mănâncă, ce îngrijiri cere și ce se știe (și ce nu) despre laptele de măgăriță",
-      "summary": "Ghid practic pentru cine ține măgari: dieta pe bază de paie (cel puțin 1,3% din greutate în substanță uscată), adăpost, copite la 6-8 săptămâni, dinți, vaccinuri, documentul de identificare, un calcul de cost cu ipoteze ...",
-      "link": "https://www.stiriagricole.ro/magarul-in-gospodarie-hrana-ingrijire-copite-lapte-de-magarita-ce-se-stie-67625.html",
-      "published": "25.12.2026 11:10",
-      "published_ts": 1798197000,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
       "source": "AgroTV România",
       "scope": "Național",
       "category": "Agricultură RO",
@@ -3135,26 +3178,6 @@
       "link": "https://agrointel.ro/366830/sefa-apia-mesaj-pentru-fermieri-de-craciun",
       "published": "25.12.2026 10:48",
       "published_ts": 1798195692,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Știri Agricole",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Stupina în ianuarie, în atelier: rame, ceară, topitor și dezinfecția stupilor goi",
-      "summary": "Ianuarie în stupină înseamnă atelier: triezi ramele, schimbi un sfert din faguri pe an, topești ceara cu abur sau presă și pui faguri artificiali pe rame noi. Stupii goi se curăță, se flambează sau se dezinfectează cu su...",
-      "link": "https://www.stiriagricole.ro/stupina-in-ianuarie-atelier-rame-ceara-topitor-dezinfectia-stupilor-goi-67612.html",
-      "published": "25.12.2026 10:00",
-      "published_ts": 1798192800,
       "pillar": "Politici UE & Comerț",
       "pillars_all": [
         "Politici UE & Comerț"
@@ -3643,26 +3666,6 @@
       "signal": "Neutru / Monitorizare →",
       "tone": "neutral",
       "severity": 40
-    },
-    {
-      "source": "Revista Ferma",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Recolta mondială de alune de pădure crește cu 33%. Turcia dă lovitura, realizează mai mult de jumătate din producţia globală",
-      "summary": "Recolta mondială de alune de pădure crește cu 33%. Turcia dă lovitura, realizează mai mult de jumătate din producţia globală Producţia mondială de alune de pădure va ajunge la 1,44 milioane de tone (alune în coajă), cu 3...",
-      "link": "https://revista-ferma.ro/recolta-mondiala-de-alune-de-padure-creste-cu-33-turcia-da-lovitura-realizeaza-mai-mult-de-jumatate-din-productia-globala/",
-      "published": "24.12.2026 10:35",
-      "published_ts": 1798108517,
-      "pillar": "Climă & Recolte",
-      "pillars_all": [
-        "Climă & Recolte"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 68
     }
   ]
 }
