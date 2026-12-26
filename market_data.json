@@ -1,5 +1,5 @@
 {
-  "updated_at": "26.12.2026 00:45 UTC",
+  "updated_at": "26.12.2026 03:39 UTC",
   "fx": {
     "eur_ron": 5.3489,
     "eur_delta_pct": 0.0,
@@ -1918,7 +1918,7 @@
     "regime": "Tensiune Ridicată"
   },
   "forecasts": {
-    "generated_at": "26.12.2026 00:45 UTC",
+    "generated_at": "26.12.2026 03:39 UTC",
     "methodology": "Model hibrid transparent: sentiment știri (agricultură, economie agrară, economie politică RO/UE) ponderat pe sensibilitatea fiecărei culturi + momentum bursier (MA20/MA60) + benzi de volatilitate istorică (±1σ).",
     "pillar_bias": {
       "Geopolitică & Marea Neagră": 0.331,
@@ -2443,8 +2443,8 @@
       "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
       "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
       "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "published": "25.12.2026 23:21",
-      "published_ts": 1798240896,
+      "published": "26.12.2026 02:03",
+      "published_ts": 1798250626,
       "pillar": "Geopolitică & Marea Neagră",
       "pillars_all": [
         "Geopolitică & Marea Neagră",
