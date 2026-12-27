@@ -1,5 +1,5 @@
 {
-  "updated_at": "27.12.2026 09:31 UTC",
+  "updated_at": "27.12.2026 12:40 UTC",
   "fx": {
     "eur_ron": 5.3489,
     "eur_delta_pct": 0.0,
@@ -1906,27 +1906,27 @@
   },
   "polycrisis": {
     "pillar_scores": {
-      "Geopolitică & Marea Neagră": 70.4,
-      "Energie & Inputuri": 65.5,
-      "Macro & Valutar (EUR/RON)": 60.0,
-      "Climă & Recolte": 37.2,
-      "Logistică & Port Constanța": 63.3,
-      "Politici UE & Comerț": 55.5
+      "Geopolitică & Marea Neagră": 61.4,
+      "Energie & Inputuri": 65.2,
+      "Macro & Valutar (EUR/RON)": 59.8,
+      "Climă & Recolte": 42.8,
+      "Logistică & Port Constanța": 66.5,
+      "Politici UE & Comerț": 56.0
     },
-    "composite": 71.2,
+    "composite": 70.7,
     "elevated_count": 5,
     "regime": "Critic / Contagiune Activă"
   },
   "forecasts": {
-    "generated_at": "27.12.2026 09:31 UTC",
+    "generated_at": "27.12.2026 12:40 UTC",
     "methodology": "Model hibrid transparent: sentiment știri (agricultură, economie agrară, economie politică RO/UE) ponderat pe sensibilitatea fiecărei culturi + momentum bursier (MA20/MA60) + benzi de volatilitate istorică (±1σ).",
     "pillar_bias": {
-      "Geopolitică & Marea Neagră": 0.524,
-      "Energie & Inputuri": 0.092,
-      "Macro & Valutar (EUR/RON)": 0.185,
+      "Geopolitică & Marea Neagră": 0.253,
+      "Energie & Inputuri": 0.113,
+      "Macro & Valutar (EUR/RON)": 0.175,
       "Climă & Recolte": 0.0,
-      "Logistică & Port Constanța": 0.269,
-      "Politici UE & Comerț": 0.083
+      "Logistică & Port Constanța": 0.457,
+      "Politici UE & Comerț": 0.095
     },
     "crops": {
       "grau": {
@@ -1934,41 +1934,48 @@
         "name": "Grâu",
         "spot_est": 950.0,
         "spot_fob": 950.0,
-        "news_count": 2,
-        "news_bias": 0.118,
+        "news_count": 3,
+        "news_bias": 0.105,
         "momentum_pct": -7.47,
         "volatility_pct": 27.2,
         "sentiment": "Bearish (Scădere ↓)",
         "horizons": {
           "30d": {
-            "base_pct": -0.87,
-            "bull_pct": 6.75,
-            "bear_pct": -8.49,
-            "base_price": 942.0,
+            "base_pct": -0.93,
+            "bull_pct": 6.69,
+            "bear_pct": -8.55,
+            "base_price": 941.0,
             "bull_price": 1014.0,
             "bear_price": 869.0,
-            "fob_base": 942.0
+            "fob_base": 941.0
           },
           "90d": {
-            "base_pct": -1.61,
-            "bull_pct": 11.99,
-            "bear_pct": -15.21,
-            "base_price": 935.0,
-            "bull_price": 1064.0,
-            "bear_price": 806.0,
-            "fob_base": 935.0
+            "base_pct": -1.72,
+            "bull_pct": 11.88,
+            "bear_pct": -15.32,
+            "base_price": 934.0,
+            "bull_price": 1063.0,
+            "bear_price": 804.0,
+            "fob_base": 934.0
           },
           "180d": {
-            "base_pct": -2.38,
-            "bull_pct": 17.21,
-            "bear_pct": -21.97,
-            "base_price": 927.0,
-            "bull_price": 1113.0,
-            "bear_price": 741.0,
-            "fob_base": 927.0
+            "base_pct": -2.54,
+            "bull_pct": 17.05,
+            "bear_pct": -22.13,
+            "base_price": 926.0,
+            "bull_price": 1112.0,
+            "bear_price": 740.0,
+            "fob_base": 926.0
           }
         },
         "drivers": [
+          {
+            "title": "Grecia a exportat iaurt de 640 de milioane de euro în 2026. La ce produse alimentare excelează România",
+            "source": "Economica.net",
+            "category": "Economie Agrară",
+            "tone": "neutral",
+            "pillar": "Politici UE & Comerț"
+          },
           {
             "title": "Paiele în hrana animalelor: cât pot înlocui fânul și cum le îmbunătățești cu melasă sau uree",
             "source": "Știri Agricole",
@@ -1982,13 +1989,6 @@
             "category": "Agricultură RO",
             "tone": "neutral",
             "pillar": "Politici UE & Comerț"
-          },
-          {
-            "title": "Rusia a câștigat mai puțin din petrol și gaze în 2026, în ciuda scumpirii țițeiului – Subvențiile pentru carburanți au ajuns la 27 mld. $, atacurile ucrainene au dus producția la minimul ultimilor 17 ani",
-            "source": "CursDeGuvernare",
-            "category": "Economie Politică",
-            "tone": "bullish",
-            "pillar": "Geopolitică & Marea Neagră"
           }
         ]
       },
@@ -1997,54 +1997,54 @@
         "name": "Orz",
         "spot_est": 850.0,
         "spot_fob": 850.0,
-        "news_count": 1,
-        "news_bias": 0.103,
+        "news_count": 2,
+        "news_bias": 0.097,
         "momentum_pct": -7.47,
         "volatility_pct": 27.2,
         "sentiment": "Bearish (Scădere ↓)",
         "horizons": {
           "30d": {
-            "base_pct": -0.93,
-            "bull_pct": 6.69,
-            "bear_pct": -8.55,
+            "base_pct": -0.96,
+            "bull_pct": 6.66,
+            "bear_pct": -8.58,
             "base_price": 842.0,
             "bull_price": 907.0,
             "bear_price": 777.0,
             "fob_base": 842.0
           },
           "90d": {
-            "base_pct": -1.74,
-            "bull_pct": 11.86,
-            "bear_pct": -15.34,
+            "base_pct": -1.79,
+            "bull_pct": 11.81,
+            "bear_pct": -15.39,
             "base_price": 835.0,
-            "bull_price": 951.0,
-            "bear_price": 720.0,
+            "bull_price": 950.0,
+            "bear_price": 719.0,
             "fob_base": 835.0
           },
           "180d": {
-            "base_pct": -2.56,
-            "bull_pct": 17.03,
-            "bear_pct": -22.15,
+            "base_pct": -2.64,
+            "bull_pct": 16.95,
+            "bear_pct": -22.23,
             "base_price": 828.0,
-            "bull_price": 995.0,
-            "bear_price": 662.0,
+            "bull_price": 994.0,
+            "bear_price": 661.0,
             "fob_base": 828.0
           }
         },
         "drivers": [
+          {
+            "title": "Grecia a exportat iaurt de 640 de milioane de euro în 2026. La ce produse alimentare excelează România",
+            "source": "Economica.net",
+            "category": "Economie Agrară",
+            "tone": "neutral",
+            "pillar": "Politici UE & Comerț"
+          },
           {
             "title": "Paiele în hrana animalelor: cât pot înlocui fânul și cum le îmbunătățești cu melasă sau uree",
             "source": "Știri Agricole",
             "category": "Agricultură RO",
             "tone": "neutral",
             "pillar": "Energie & Inputuri"
-          },
-          {
-            "title": "Rusia a câștigat mai puțin din petrol și gaze în 2026, în ciuda scumpirii țițeiului – Subvențiile pentru carburanți au ajuns la 27 mld. $, atacurile ucrainene au dus producția la minimul ultimilor 17 ani",
-            "source": "CursDeGuvernare",
-            "category": "Economie Politică",
-            "tone": "bullish",
-            "pillar": "Geopolitică & Marea Neagră"
           },
           {
             "title": "Rovinieta se scumpește de la 1 ianuarie. Noile prețuri în funcție de tipul mașinii",
@@ -2060,41 +2060,48 @@
         "name": "Porumb",
         "spot_est": 950.0,
         "spot_fob": 950.0,
-        "news_count": 1,
-        "news_bias": 0.084,
+        "news_count": 2,
+        "news_bias": 0.081,
         "momentum_pct": -2.36,
         "volatility_pct": 22.4,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": -0.06,
-            "bull_pct": 6.2,
-            "bear_pct": -6.32,
+            "base_pct": -0.07,
+            "bull_pct": 6.19,
+            "bear_pct": -6.33,
             "base_price": 949.0,
             "bull_price": 1009.0,
             "bear_price": 890.0,
             "fob_base": 949.0
           },
           "90d": {
-            "base_pct": -0.11,
-            "bull_pct": 11.07,
-            "bear_pct": -11.29,
+            "base_pct": -0.13,
+            "bull_pct": 11.05,
+            "bear_pct": -11.31,
             "base_price": 949.0,
             "bull_price": 1055.0,
             "bear_price": 843.0,
             "fob_base": 949.0
           },
           "180d": {
-            "base_pct": -0.16,
-            "bull_pct": 15.93,
-            "bear_pct": -16.25,
+            "base_pct": -0.2,
+            "bull_pct": 15.89,
+            "bear_pct": -16.29,
             "base_price": 948.0,
             "bull_price": 1101.0,
-            "bear_price": 796.0,
+            "bear_price": 795.0,
             "fob_base": 948.0
           }
         },
         "drivers": [
+          {
+            "title": "Grecia a exportat iaurt de 640 de milioane de euro în 2026. La ce produse alimentare excelează România",
+            "source": "Economica.net",
+            "category": "Economie Agrară",
+            "tone": "neutral",
+            "pillar": "Politici UE & Comerț"
+          },
           {
             "title": "Paiele în hrana animalelor: cât pot înlocui fânul și cum le îmbunătățești cu melasă sau uree",
             "source": "Știri Agricole",
@@ -2108,13 +2115,6 @@
             "category": "Agricultură RO",
             "tone": "bullish",
             "pillar": "Logistică & Port Constanța"
-          },
-          {
-            "title": "Explozie într-un bloc de locuințe din Suceava / Trei persoane au suferit arsuri, fiind transportate la spital",
-            "source": "G4Media Economie",
-            "category": "Economie Politică",
-            "tone": "bullish",
-            "pillar": "Logistică & Port Constanța"
           }
         ]
       },
@@ -2123,59 +2123,59 @@
         "name": "Floarea-soarelui",
         "spot_est": 2400.0,
         "spot_fob": 2400.0,
-        "news_count": 2,
-        "news_bias": 0.091,
+        "news_count": 1,
+        "news_bias": 0.075,
         "momentum_pct": 1.32,
         "volatility_pct": 17.0,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": 0.67,
-            "bull_pct": 5.43,
-            "bear_pct": -4.09,
-            "base_price": 2416.0,
-            "bull_price": 2530.0,
-            "bear_price": 2302.0,
-            "fob_base": 2416.0
+            "base_pct": 0.59,
+            "bull_pct": 5.35,
+            "bear_pct": -4.17,
+            "base_price": 2414.0,
+            "bull_price": 2528.0,
+            "bear_price": 2300.0,
+            "fob_base": 2414.0
           },
           "90d": {
-            "base_pct": 1.24,
-            "bull_pct": 9.74,
-            "bear_pct": -7.26,
-            "base_price": 2430.0,
-            "bull_price": 2634.0,
-            "bear_price": 2226.0,
-            "fob_base": 2430.0
+            "base_pct": 1.1,
+            "bull_pct": 9.6,
+            "bear_pct": -7.4,
+            "base_price": 2426.0,
+            "bull_price": 2630.0,
+            "bear_price": 2222.0,
+            "fob_base": 2426.0
           },
           "180d": {
-            "base_pct": 1.83,
-            "bull_pct": 14.07,
-            "bear_pct": -10.41,
-            "base_price": 2444.0,
-            "bull_price": 2738.0,
-            "bear_price": 2150.0,
-            "fob_base": 2444.0
+            "base_pct": 1.63,
+            "bull_pct": 13.87,
+            "bear_pct": -10.61,
+            "base_price": 2439.0,
+            "bull_price": 2733.0,
+            "bear_price": 2145.0,
+            "fob_base": 2439.0
           }
         },
         "drivers": [
           {
-            "title": "Lavanda pe o suprafață mică: înființare, tăiere, cât produce și cui vinzi florile și uleiul",
-            "source": "Știri Agricole",
-            "category": "Agricultură RO",
+            "title": "Grecia a exportat iaurt de 640 de milioane de euro în 2026. La ce produse alimentare excelează România",
+            "source": "Economica.net",
+            "category": "Economie Agrară",
             "tone": "neutral",
-            "pillar": "Climă & Recolte"
+            "pillar": "Politici UE & Comerț"
           },
           {
-            "title": "Schimbare de direcție în nordul Ciprului: partidele pro-reunificare vor forma guvernul – Șansă nouă pentru negocierile cu partea greacă a insulei, blocate din 2017",
-            "source": "CursDeGuvernare",
-            "category": "Economie Politică",
-            "tone": "neutral",
-            "pillar": "Macro & Valutar (EUR/RON)"
+            "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+            "source": "BBC World Geopolitics",
+            "category": "Internațional",
+            "tone": "bullish",
+            "pillar": "Geopolitică & Marea Neagră"
           },
           {
-            "title": "Rusia a câștigat mai puțin din petrol și gaze în 2026, în ciuda scumpirii țițeiului – Subvențiile pentru carburanți au ajuns la 27 mld. $, atacurile ucrainene au dus producția la minimul ultimilor 17 ani",
-            "source": "CursDeGuvernare",
-            "category": "Economie Politică",
+            "title": "China warns of global economic chaos over US chip law",
+            "source": "BBC Business",
+            "category": "Internațional",
             "tone": "bullish",
             "pillar": "Geopolitică & Marea Neagră"
           }
@@ -2187,60 +2187,60 @@
         "spot_est": 2300.0,
         "spot_fob": 2300.0,
         "news_count": 0,
-        "news_bias": 0.166,
+        "news_bias": 0.136,
         "momentum_pct": 1.32,
         "volatility_pct": 18.0,
         "sentiment": "Bullish (Creștere ↑)",
         "horizons": {
           "30d": {
-            "base_pct": 1.02,
-            "bull_pct": 6.06,
-            "bear_pct": -4.02,
-            "base_price": 2323.0,
-            "bull_price": 2439.0,
-            "bear_price": 2208.0,
-            "fob_base": 2323.0
+            "base_pct": 0.88,
+            "bull_pct": 5.92,
+            "bear_pct": -4.16,
+            "base_price": 2320.0,
+            "bull_price": 2436.0,
+            "bear_price": 2204.0,
+            "fob_base": 2320.0
           },
           "90d": {
-            "base_pct": 1.89,
-            "bull_pct": 10.89,
-            "bear_pct": -7.11,
-            "base_price": 2343.0,
-            "bull_price": 2550.0,
-            "bear_price": 2136.0,
-            "fob_base": 2343.0
+            "base_pct": 1.63,
+            "bull_pct": 10.63,
+            "bear_pct": -7.37,
+            "base_price": 2337.0,
+            "bull_price": 2544.0,
+            "bear_price": 2130.0,
+            "fob_base": 2337.0
           },
           "180d": {
-            "base_pct": 2.79,
-            "bull_pct": 15.75,
-            "bear_pct": -10.17,
-            "base_price": 2364.0,
-            "bull_price": 2662.0,
-            "bear_price": 2066.0,
-            "fob_base": 2364.0
+            "base_pct": 2.4,
+            "bull_pct": 15.36,
+            "bear_pct": -10.56,
+            "base_price": 2355.0,
+            "bull_price": 2653.0,
+            "bear_price": 2057.0,
+            "fob_base": 2355.0
           }
         },
         "drivers": [
           {
-            "title": "Companiile de tehnologie se întrec în a recruta experți în energie",
-            "source": "Economedia",
-            "category": "Economie Agrară",
+            "title": "Ultimele nave cu LNG rusesc se grăbesc să ajungă în Europa, înainte de interdicția de la 1 ianuarie – Gazele s-au ieftinit la jumătate pe bursa din România, iar prețul unui MWh în UE a coborât sub 65€",
+            "source": "CursDeGuvernare",
+            "category": "Economie Politică",
+            "tone": "bullish",
+            "pillar": "Energie & Inputuri"
+          },
+          {
+            "title": "Ambasadorul României în Republica Moldova condamnă încălcările spațiului aerian al țării vecine",
+            "source": "G4Media Economie",
+            "category": "Economie Politică",
             "tone": "neutral",
             "pillar": "Energie & Inputuri"
           },
           {
-            "title": "Enevo Group a finalizat un proiect de stocare a energiei de 72 MWh pentru Hidroelectrica, la parcul eolian Crucea Nord",
-            "source": "Economedia",
-            "category": "Economie Agrară",
+            "title": "Cătina: câte plante mascule pui la femele, cum recoltezi și ce producție poți aștepta la hectar",
+            "source": "Știri Agricole",
+            "category": "Agricultură RO",
             "tone": "neutral",
-            "pillar": "Energie & Inputuri"
-          },
-          {
-            "title": "Gazele s-au ieftinit masiv în România și în Europa pe final de an 2026. Ce urmează",
-            "source": "Economica.net",
-            "category": "Economie Agrară",
-            "tone": "neutral",
-            "pillar": "Energie & Inputuri"
+            "pillar": "Climă & Recolte"
           }
         ]
       },
@@ -2250,33 +2250,33 @@
         "spot_est": 200.0,
         "spot_fob": 200.0,
         "news_count": 0,
-        "news_bias": 0.105,
+        "news_bias": 0.109,
         "momentum_pct": 0.0,
         "volatility_pct": 10.0,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": 0.48,
-            "bull_pct": 3.28,
-            "bear_pct": -2.32,
+            "base_pct": 0.51,
+            "bull_pct": 3.31,
+            "bear_pct": -2.29,
             "base_price": 201.0,
             "bull_price": 207.0,
             "bear_price": 195.0,
             "fob_base": 201.0
           },
           "90d": {
-            "base_pct": 0.9,
-            "bull_pct": 5.9,
-            "bear_pct": -4.1,
+            "base_pct": 0.94,
+            "bull_pct": 5.94,
+            "bear_pct": -4.06,
             "base_price": 202.0,
             "bull_price": 212.0,
             "bear_price": 192.0,
             "fob_base": 202.0
           },
           "180d": {
-            "base_pct": 1.33,
-            "bull_pct": 8.53,
-            "bear_pct": -5.87,
+            "base_pct": 1.38,
+            "bull_pct": 8.58,
+            "bear_pct": -5.82,
             "base_price": 203.0,
             "bull_price": 217.0,
             "bear_price": 188.0,
@@ -2285,6 +2285,13 @@
         },
         "drivers": [
           {
+            "title": "Premieră a ultimilor ani: România a devenit exportator net de apă minerală",
+            "source": "Economica.net",
+            "category": "Economie Agrară",
+            "tone": "bullish",
+            "pillar": "Politici UE & Comerț"
+          },
+          {
             "title": "Bani pentru fermierii afectați de secetă: despăgubiri de până la 1.000 lei/ha din 2027",
             "source": "Agrointeligența",
             "category": "Agricultură RO",
@@ -2292,18 +2299,11 @@
             "pillar": "Politici UE & Comerț"
           },
           {
-            "title": "Nici prea rece, nici prea cald – Ghid practic pentru servirea vinului acasă",
-            "source": "AgroTV România",
-            "category": "Agricultură RO",
+            "title": "Ultimele nave cu LNG rusesc se grăbesc să ajungă în Europa, înainte de interdicția de la 1 ianuarie – Gazele s-au ieftinit la jumătate pe bursa din România, iar prețul unui MWh în UE a coborât sub 65€",
+            "source": "CursDeGuvernare",
+            "category": "Economie Politică",
             "tone": "bullish",
-            "pillar": "Politici UE & Comerț"
-          },
-          {
-            "title": "Și-a vândut calul, maşina i s-a stricat, iar acum nu mai poate ieși din stână! Nu mai are nici pâine!",
-            "source": "Revista Ferma",
-            "category": "Agricultură RO",
-            "tone": "neutral",
-            "pillar": "Politici UE & Comerț"
+            "pillar": "Energie & Inputuri"
           }
         ]
       },
@@ -2313,37 +2313,37 @@
         "spot_est": 1300.0,
         "spot_fob": 1300.0,
         "news_count": 1,
-        "news_bias": 0.058,
+        "news_bias": 0.064,
         "momentum_pct": 0.0,
         "volatility_pct": 12.0,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": 0.27,
-            "bull_pct": 3.63,
-            "bear_pct": -3.09,
+            "base_pct": 0.3,
+            "bull_pct": 3.66,
+            "bear_pct": -3.06,
             "base_price": 1304.0,
-            "bull_price": 1347.0,
+            "bull_price": 1348.0,
             "bear_price": 1260.0,
             "fob_base": 1304.0
           },
           "90d": {
-            "base_pct": 0.5,
-            "bull_pct": 6.5,
-            "bear_pct": -5.5,
-            "base_price": 1306.0,
-            "bull_price": 1384.0,
-            "bear_price": 1228.0,
-            "fob_base": 1306.0
+            "base_pct": 0.55,
+            "bull_pct": 6.55,
+            "bear_pct": -5.45,
+            "base_price": 1307.0,
+            "bull_price": 1385.0,
+            "bear_price": 1229.0,
+            "fob_base": 1307.0
           },
           "180d": {
-            "base_pct": 0.74,
-            "bull_pct": 9.38,
-            "bear_pct": -7.9,
-            "base_price": 1310.0,
-            "bull_price": 1422.0,
-            "bear_price": 1197.0,
-            "fob_base": 1310.0
+            "base_pct": 0.81,
+            "bull_pct": 9.45,
+            "bear_pct": -7.83,
+            "base_price": 1311.0,
+            "bull_price": 1423.0,
+            "bear_price": 1198.0,
+            "fob_base": 1311.0
           }
         },
         "drivers": [
@@ -2355,15 +2355,15 @@
             "pillar": "Macro & Valutar (EUR/RON)"
           },
           {
-            "title": "Bani pentru fermierii afectați de secetă: despăgubiri de până la 1.000 lei/ha din 2027",
-            "source": "Agrointeligența",
-            "category": "Agricultură RO",
+            "title": "Premieră a ultimilor ani: România a devenit exportator net de apă minerală",
+            "source": "Economica.net",
+            "category": "Economie Agrară",
             "tone": "bullish",
             "pillar": "Politici UE & Comerț"
           },
           {
-            "title": "Nici prea rece, nici prea cald – Ghid practic pentru servirea vinului acasă",
-            "source": "AgroTV România",
+            "title": "Bani pentru fermierii afectați de secetă: despăgubiri de până la 1.000 lei/ha din 2027",
+            "source": "Agrointeligența",
             "category": "Agricultură RO",
             "tone": "bullish",
             "pillar": "Politici UE & Comerț"
@@ -2376,7 +2376,7 @@
         "spot_est": 900.0,
         "spot_fob": 900.0,
         "news_count": 0,
-        "news_bias": 0.099,
+        "news_bias": 0.1,
         "momentum_pct": 0.0,
         "volatility_pct": 19.0,
         "sentiment": "Neutru / Lateral →",
@@ -2391,51 +2391,644 @@
             "fob_base": 904.0
           },
           "90d": {
-            "base_pct": 0.85,
-            "bull_pct": 10.35,
-            "bear_pct": -8.65,
+            "base_pct": 0.86,
+            "bull_pct": 10.36,
+            "bear_pct": -8.64,
             "base_price": 908.0,
             "bull_price": 993.0,
             "bear_price": 822.0,
             "fob_base": 908.0
           },
           "180d": {
-            "base_pct": 1.25,
-            "bull_pct": 14.93,
-            "bear_pct": -12.43,
+            "base_pct": 1.27,
+            "bull_pct": 14.95,
+            "bear_pct": -12.41,
             "base_price": 911.0,
-            "bull_price": 1034.0,
+            "bull_price": 1035.0,
             "bear_price": 788.0,
             "fob_base": 911.0
           }
         },
         "drivers": [
           {
-            "title": "Companiile de tehnologie se întrec în a recruta experți în energie",
-            "source": "Economedia",
-            "category": "Economie Agrară",
+            "title": "Ultimele nave cu LNG rusesc se grăbesc să ajungă în Europa, înainte de interdicția de la 1 ianuarie – Gazele s-au ieftinit la jumătate pe bursa din România, iar prețul unui MWh în UE a coborât sub 65€",
+            "source": "CursDeGuvernare",
+            "category": "Economie Politică",
+            "tone": "bullish",
+            "pillar": "Energie & Inputuri"
+          },
+          {
+            "title": "Ambasadorul României în Republica Moldova condamnă încălcările spațiului aerian al țării vecine",
+            "source": "G4Media Economie",
+            "category": "Economie Politică",
             "tone": "neutral",
             "pillar": "Energie & Inputuri"
           },
           {
-            "title": "Enevo Group a finalizat un proiect de stocare a energiei de 72 MWh pentru Hidroelectrica, la parcul eolian Crucea Nord",
-            "source": "Economedia",
-            "category": "Economie Agrară",
+            "title": "Cătina: câte plante mascule pui la femele, cum recoltezi și ce producție poți aștepta la hectar",
+            "source": "Știri Agricole",
+            "category": "Agricultură RO",
             "tone": "neutral",
-            "pillar": "Energie & Inputuri"
-          },
-          {
-            "title": "Gazele s-au ieftinit masiv în România și în Europa pe final de an 2026. Ce urmează",
-            "source": "Economica.net",
-            "category": "Economie Agrară",
-            "tone": "neutral",
-            "pillar": "Energie & Inputuri"
+            "pillar": "Climă & Recolte"
           }
         ]
       }
     }
   },
   "news": [
+    {
+      "source": "G4Media Economie",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Ion Țiriac a renunțat la ultimul său avion de business, care costă peste 10 milioane de euro",
+      "summary": "Omul de afaceri Ion Țiriac, originar din Brașov, a renunțat la ultimul avion de business deținut prin compania sa aeriană, Țiriac Air. Este vorba despre un Bombardier Global 5000, o aeronavă de lux destinată zborurilor p...",
+      "link": "https://www.g4media.ro/ion-tiriac-a-renuntat-la-ultimul-sau-avion-de-business-care-costa-peste-10-milioane-de-euro.html",
+      "published": "27.12.2026 12:39",
+      "published_ts": 1798375184,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "G4Media Economie",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Ambasadorul României în Republica Moldova condamnă încălcările spațiului aerian al țării vecine",
+      "summary": "Ambasadorul României în Republica Moldova, Cristian-Leon Țurcanu, condamnă noile încălcări ale spațiului aerian moldovean și incidentul din raionul Briceni, unde o dronă s-a prăbușit și a explodat, scrie Mediafax. Într-o...",
+      "link": "https://www.g4media.ro/ambasadorul-romaniei-in-republica-moldova-condamna-incalcarile-spatiului-aerian-al-tarii-vecine.html",
+      "published": "27.12.2026 12:36",
+      "published_ts": 1798374962,
+      "pillar": "Energie & Inputuri",
+      "pillars_all": [
+        "Energie & Inputuri"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Profit.ro",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Explozie de apeluri la 112 după masa de Crăciun, multe chiar din locuri publice. Peste 4.100 de cereri de intervenție, inclusiv cu cod galben și roșu, la Serviciul de Ambulanță București-Ilfov pentru probleme digestive",
+      "summary": "Peste 4.100 de cereri de intervenție, dintre care aproape 2.750 având cod galben și roșu, au fost înregistrate de Serviciul de Ambulanță București-Ilfov în intervalul 24 decembrie ora 20:00- 27 decembrie ora 07:00, cele ...",
+      "link": "https://www.profit.ro/stiri/social/explozie-apeluri-112-dupa-masa-craciun-multe-locuri-publice-peste-4-100-cereri-interventie-inclusiv-cod-galben-rosu-serviciul-ambulanta-bucuresti-ilfov-probleme-digestive-23092663?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "published": "27.12.2026 12:36",
+      "published_ts": 1798374960,
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Economedia",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Construcțiile au ținut economia României pe plus în trimestrul al treilea. După impulsul PNRR, sectorul începe să frâneze",
+      "summary": "În trimestrul al treilea, PIB-ul României a crescut cu 0,3% față de aceeași perioada din 2025, iar construcțiile au contribuit cu +1,4 puncte procentuale, mai mult decât orice alt sector. Cele mai recente cifre arată o c...",
+      "link": "https://economedia.ro/constructiile-au-tinut-economia-romaniei-pe-plus-in-trimestrul-al-treilea-dupa-impulsul-pnrr-sectorul-incepe-sa-franeze.html",
+      "published": "27.12.2026 12:27",
+      "published_ts": 1798374448,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Știri Agricole",
+      "scope": "Național",
+      "category": "Agricultură RO",
+      "title": "Cătina: câte plante mascule pui la femele, cum recoltezi și ce producție poți aștepta la hectar",
+      "summary": "Cătina are plante mascule și femele: ghidul AZM cere un mascul la 8 femele, plantare toamna, intrare pe rod în anul al treilea, recoltare înainte de 15 octombrie. Soiurile de la Frumușeni au potențial de până la 24,5 t/h...",
+      "link": "https://www.stiriagricole.ro/catina-plantare-raport-mascul-femele-recoltare-productie-hectar-67649.html",
+      "published": "27.12.2026 12:20",
+      "published_ts": 1798374000,
+      "pillar": "Climă & Recolte",
+      "pillars_all": [
+        "Climă & Recolte"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Economica.net",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Bursa de la Bucureşti (BVB) a câştigat 3,22 miliarde de lei la capitalizare în această săptămână",
+      "summary": "Bursa de Valori Bucureşti (BVB) a câştigat, în această săptămână, 3,22 miliarde de lei la capitalizare (+0,46%), în timp ce valoarea tranzacţiilor cu acţiuni a scăzut cu 94,04 milioane de lei (-25,36%), comparativ cu săp...",
+      "link": "https://www.economica.net/bursa-de-la-bucuresti-bvb-a-castigat-322-miliarde-de-lei-la-capitalizare-in-aceasta-saptamana_1008490.html",
+      "published": "27.12.2026 12:17",
+      "published_ts": 1798373841,
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Economica.net",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "China: Profiturile producătorilor auto au scăzut cu 28,5%, în pofida boom-ului exporturilor",
+      "summary": "Marii producători auto din China au înregistrat în perioada ianuarie-noiembrie un declin anual al exporturilor de 28,5%, în pofida boom-ului exporturilor, conform datelor publicate duminică de Biroul Naţional de Statisti...",
+      "link": "https://www.economica.net/china-profiturile-producatorilor-auto-au-scazut-cu-285-in-pofida-boom-ului-exporturilor_1008487.html",
+      "published": "27.12.2026 12:15",
+      "published_ts": 1798373720,
+      "pillar": "Logistică & Port Constanța",
+      "pillars_all": [
+        "Logistică & Port Constanța",
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "G4Media Economie",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Numărul cazurilor de Ebola din Congo a depășit 14.000: peste 7.000 de decese în cea mai mortală epidemie din istoria RDG",
+      "summary": "Epidemia de Ebola care afectează Republica Democrată Congo a provocat moartea a 7.066 de persoane, din 14.001 cazuri confirmate, potrivit celor mai recente date guvernamentale publicate duminică, transmite Reuters. Actua...",
+      "link": "https://www.g4media.ro/numarul-cazurilor-de-ebola-din-congo-a-depasit-14-000-peste-7-000-de-decese-in-cea-mai-mortala-epidemie-din-istoria-rdg.html",
+      "published": "27.12.2026 12:01",
+      "published_ts": 1798372887,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "AgroTV România",
+      "scope": "Național",
+      "category": "Agricultură RO",
+      "title": "Migdalul românesc, oportunitatea ignorată a pomiculturii",
+      "summary": "Deși România dispune de cinci soiuri autohtone de migdal adaptate condițiilor climatice locale, cultura rămâne aproape inexistentă în statisticile oficiale, în timp ce importurile acoperă integral cererea internă. În 202...",
+      "link": "https://agro-tv.ro/migdalul-romanesc-oportunitatea-ignorata-a-pomiculturii/",
+      "published": "27.12.2026 12:00",
+      "published_ts": 1798372831,
+      "pillar": "Climă & Recolte",
+      "pillars_all": [
+        "Climă & Recolte",
+        "Logistică & Port Constanța"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Profit.ro",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "FOTO SURPRIZĂ Bancnotă românească se luptă la titlul de cea mai bună bancnotă comemorativă din lume. Bancnota aniversară de 100 lei cu Eugeniu Carada este acum pe locul 2. Încă mai puteți vota",
+      "summary": "Bancnota românească de 100 de lei cu Eugeniu Carada, una aniversară, lansată în toamnă de BNR, se luptă la acest moment pentru titlul de cea mai bună bancnotă comemorativă din lume.",
+      "link": "https://www.profit.ro/povesti-cu-profit/financiar/foto-surpriza-bancnota-romaneasca-se-lupta-la-titlul-de-cea-mai-buna-bancnota-comemorativa-din-lume-bancnota-aniversara-de-100-lei-cu-eugeniu-carada-este-acum-pe-locul-2-inca-mai-puteti-vota-23092703?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "published": "27.12.2026 11:54",
+      "published_ts": 1798372440,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 68
+    },
+    {
+      "source": "Profit.ro",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Nu mai avem unde să punem bolnavii, au COVID sau gripă, suntem epuizați și, da, disperați. Consult cel puțin 30 de adulți pe gardă, toți pacienții în stare gravă nu sunt vaccinați - medic la Spitalul de Boli Infecțioase din Timișoara",
+      "summary": "”Nu mai avem unde să punem bolnavii. Foarte mulți au gripă sau COVID. Mutăm pacienți între UPU și secții, căutând un pat liber”, semnalează Ana Maria Mihai, medic la Spitalul de Boli Infecțioase din Timișoara.",
+      "link": "https://www.profit.ro/stiri/social/avem-unde-punem-bolnavii-au-covid-gripa-epuizati-da-disperati-consult-cel-putin-30-adulti-garda-toti-pacientii-stare-grava-vaccinati-medic-spitalul-boli-infectioase-timisoara-23092623?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "published": "27.12.2026 11:47",
+      "published_ts": 1798372020,
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Economica.net",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Grecia a exportat iaurt de 640 de milioane de euro în 2026. La ce produse alimentare excelează România",
+      "summary": "Iaurtul grecesc a depășit uleiul de măsline ca valoare a exporturilor, iar brânza feta se apropie de un miliard de euro. În România, cerealele rămân unul dintre punctele forte ale comerțului alimentar, însă importurile c...",
+      "link": "https://www.economica.net/grecia-a-exportat-iaurt-de-640-de-milioane-de-euro-in-2026-la-ce-produse-alimentare-exceleaza-romania_1008480.html",
+      "published": "27.12.2026 11:32",
+      "published_ts": 1798371154,
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț",
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "grau",
+        "orz",
+        "porumb",
+        "floare"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "G4Media Economie",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Armenia și Azerbaidjanul ar putea colabora la conducerea OSCE, după decenii de conflict",
+      "summary": "Două țări care s-au confruntat militar timp de decenii ar urma să colaboreze la conducerea organizației internaționale care a încercat să medieze conflictul dintre ele, scrie Mediafax. Potrivit Euronews, cele 57 de state...",
+      "link": "https://www.g4media.ro/armenia-si-azerbaidjanul-ar-putea-colabora-la-conducerea-osce-dupa-decenii-de-conflict.html",
+      "published": "27.12.2026 11:24",
+      "published_ts": 1798370669,
+      "pillar": "Geopolitică & Marea Neagră",
+      "pillars_all": [
+        "Geopolitică & Marea Neagră",
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Economica.net",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Premieră a ultimilor ani: România a devenit exportator net de apă minerală",
+      "summary": "Pentru prima dată în perioada 2020–2025, România a exportat anul trecut mai multă apă minerală decât a importat, după o creștere de 9,7% a volumelor livrate peste granițe față de 2024. Pe plan intern, consumul de băuturi...",
+      "link": "https://www.economica.net/romania-a-devenit-exportator-net-de-apa-minerala-producatorii-de-sucuri-au-pierdut-insa-125-de-milioane-de-litri-din-productie-intr-un-singur-an_1006237.html",
+      "published": "27.12.2026 11:20",
+      "published_ts": 1798370410,
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț",
+        "Logistică & Port Constanța"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 80
+    },
+    {
+      "source": "Economica.net",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Banii românești, pe locul 2 în lume! Bancnota de 100 de lei dedicată lui Eugeniu Carada se bate pentru titlul de „Cea mai bună bancnotă comemorativă din 2026”",
+      "summary": "Banii românești fac senzație la nivel internațional. Bancnota comemorativă de 100 de lei dedicată fondatorului BNR, Eugeniu Carada, a fost nominalizată la prestigiosul concurs „Cea mai bună bancnotă comemorativă a anului...",
+      "link": "https://www.economica.net/bancnota-100-lei-carada_1008475.html",
+      "published": "27.12.2026 11:17",
+      "published_ts": 1798370256,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 68
+    },
+    {
+      "source": "Economedia",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Ultima cursă a gazului rusesc spre Europa: Navele GNL se grăbesc să ajungă înainte de interdicția UE de la 1 ianuarie",
+      "summary": "Navele încărcate cu gaz natural lichefiat (GNL) rusesc se grăbesc să ajungă în Uniunea Europeană până în ajunul Anului Nou, în contextul în care, la 1 ianuarie 2027, Uniunea Europeană va sista complet achiziţiile de gaze...",
+      "link": "https://economedia.ro/ultima-cursa-a-gazului-rusesc-spre-europa-navele-gnl-se-grabesc-sa-ajunga-inainte-de-interdictia-ue-de-la-1-ianuarie.html",
+      "published": "27.12.2026 11:13",
+      "published_ts": 1798370024,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)",
+        "Energie & Inputuri"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 68
+    },
+    {
+      "source": "Știri Agricole",
+      "scope": "Național",
+      "category": "Agricultură RO",
+      "title": "Tăurașii la îngrășat: rația, sporul pe zi și la ce greutate îi vinzi",
+      "summary": "Tăurașii de Bălțată: 800-900 g spor pe zi în sistem semiintensiv, 1.200-1.500 g în cel intensiv, cu circa 7 UN la kg de spor. Cum crești rația pe etape, ce proteină cere finisarea, exemplu de cost pe kg de spor și ce gre...",
+      "link": "https://www.stiriagricole.ro/taurasi-la-ingrasat-ratie-spor-zilnic-greutate-vanzare-67648.html",
+      "published": "27.12.2026 11:10",
+      "published_ts": 1798369800,
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Economedia",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Energopetrol, companie de construcții electroenergetice pentru petrol și gaze, a intrat în faliment și dizolvare, după 13 ani de insolvență",
+      "summary": "Energopetrol, companie specializată în construcția rețelelor și instalațiilor electroenergetice în domeniul petrolului și gazelor, listată la Bursa de Valori București, a intrat în faliment. După peste 13 ani de insolven...",
+      "link": "https://economedia.ro/energopetrol-companie-de-constructii-electroenergetice-pentru-petrol-si-gaze-a-intrat-in-faliment-si-dizolvare-dupa-13-ani-de-insolventa.html",
+      "published": "27.12.2026 11:00",
+      "published_ts": 1798369256,
+      "pillar": "Energie & Inputuri",
+      "pillars_all": [
+        "Energie & Inputuri"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Economica.net",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "FOTO Cea mai mică „locuință” scoasă la vânzare în centrul Bucureștiului? Are sub 6 mp și costă 12.000 de euro",
+      "summary": "O încăpere de numai 5,93 metri pătrați, situată în zona ultracentrală a Bucureștiului, în apropiere de Parcul Cișmigiu, a fost scoasă la vânzare pentru 12.000 de euro. Prețul solicitat de proprietar echivalează cu aproxi...",
+      "link": "https://www.economica.net/foto-cea-mai-mica-locuinta-scoasa-la-vanzare-in-centrul-bucurestiului-are-sub-6-mp-si-costa-12-000-de-euro_1008463.html",
+      "published": "27.12.2026 11:00",
+      "published_ts": 1798369226,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "G4Media Economie",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Cercetătorii au inventat baterii comestibile în formă de tăiței: ar putea trata refluxul acid, tulburările de ritm cardiac și bolile inflamatorii intestinale",
+      "summary": "Bateriile comestibile sub formă de tăiței ar putea deveni o nouă modalitate de alimentare cu energie a dispozitivelor medicale implantate în organism, relatează LiveScience. Odată ingerată, această sursă de energie în fo...",
+      "link": "https://www.g4media.ro/cercetatorii-au-inventat-baterii-comestibile-in-forma-de-taitei-ar-putea-trata-refluxul-acid-tulburarile-de-ritm-cardiac-si-bolile-inflamatorii-intestinale.html",
+      "published": "27.12.2026 11:00",
+      "published_ts": 1798369205,
+      "pillar": "Energie & Inputuri",
+      "pillars_all": [
+        "Energie & Inputuri"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "G4Media Economie",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Statele Unite ar putea menține blocada navală asupra Iranului și în 2027 / Prețurile globale ale petrolului rămân sub 100 de dolari pe baril",
+      "summary": "Washingtonul ar putea menține blocada navală asupra Iranului pe tot parcursul anului 2027, în condițiile în care prețurile globale ale petrolului rămân sub 100 de dolari pe baril, potrivit firmei de analiză a pieței Kple...",
+      "link": "https://www.g4media.ro/statele-unite-ar-putea-mentine-blocada-navala-asupra-iranului-si-in-2027-preturile-globale-ale-petrolului-raman-sub-100-de-dolari-pe-baril.html",
+      "published": "27.12.2026 10:49",
+      "published_ts": 1798368546,
+      "pillar": "Geopolitică & Marea Neagră",
+      "pillars_all": [
+        "Geopolitică & Marea Neagră",
+        "Energie & Inputuri"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "CursDeGuvernare",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Ultimele nave cu LNG rusesc se grăbesc să ajungă în Europa, înainte de interdicția de la 1 ianuarie – Gazele s-au ieftinit la jumătate pe bursa din România, iar prețul unui MWh în UE a coborât sub 65€",
+      "summary": "Navele încărcate cu gaz natural lichefiat (GNL) rusesc se grăbesc să ajungă în Uniunea Europeană până în ajunul Anului Nou, în contextul în care, la 1 ianuarie 2027, Uniunea Europeană va sista complet achiziţiile de gaze...",
+      "link": "https://cursdeguvernare.ro/ultimele-nave-cu-lng-rusesc-se-grabesc-sa-ajunga-in-europa-inainte-de-interdictia-de-la-1-ianuarie-gazele-s-au-ieftinit-la-jumatate-pe-bursa-din-romania-iar-pretul-unui-mwh-in-ue-a-coborat.html",
+      "published": "27.12.2026 10:44",
+      "published_ts": 1798368294,
+      "pillar": "Energie & Inputuri",
+      "pillars_all": [
+        "Energie & Inputuri",
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 68
+    },
+    {
+      "source": "Știri Agricole",
+      "scope": "Național",
+      "category": "Agricultură RO",
+      "title": "Caietul gospodăriei pentru 2027: cum ții evidența cheltuielilor și a producției ca să știi ce cultură te costă",
+      "summary": "Caiet de evidență cu patru foi: cheltuieli pe cultură, producție și vânzări, inventar, parcele. Exemplu de calcul (cifre inventate) pe hectar și pe kg și termenele registrului agricol 2027.",
+      "link": "https://www.stiriagricole.ro/caietul-gospodariei-2027-evidenta-cheltuieli-productie-cost-pe-cultura-67647.html",
+      "published": "27.12.2026 10:00",
+      "published_ts": 1798365600,
+      "pillar": "Climă & Recolte",
+      "pillars_all": [
+        "Climă & Recolte"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Economedia",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "UE a importat 127.000 de tone de artificii în 2025, în valoare de aproape 400 de milioane de euro",
+      "summary": "În 2025, UE a importat 127.000 de tone de artificii în valoare de 398,5 milioane de euro din țări din afara UE. Aceasta reprezintă o creștere de 6,0 % în volum, dar o scădere de 2,0 % în valoare față de 2024, arată datel...",
+      "link": "https://economedia.ro/ue-a-importat-127-000-de-tone-de-artificii-in-2025-in-valoare-de-aproape-400-de-milioane-de-euro.html",
+      "published": "27.12.2026 09:53",
+      "published_ts": 1798365199,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)",
+        "Logistică & Port Constanța"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 80
+    },
+    {
+      "source": "CursDeGuvernare",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Atacurile cibernetice din România au crescut cu 120% în 2026: peste 30.000 de incidente în primele nouă luni, față de 13.739 în tot anul 2025",
+      "summary": "Atacurile cibernetice înregistrate în România au crescut cu aproximativ 120% în primele nouă luni din 2026, comparativ cu întregul an precedent, depășind 30.000 de incidente, potrivit datelor Directoratului Național de S...",
+      "link": "https://cursdeguvernare.ro/atacurile-cibernetice-din-romania-au-crescut-cu-120-in-2026-peste-30-000-de-incidente-in-primele-noua-luni-fata-de-13-739-in-tot-anul-2025.html",
+      "published": "27.12.2026 09:47",
+      "published_ts": 1798364852,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 68
+    },
+    {
+      "source": "CursDeGuvernare",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Nicio voce nu e prea mică. 2026, anul în care „degeaba” și-a pierdut argumentul",
+      "summary": "Un an pe care nu îl vom regreta odată ce s-a terminat Pentru întreprinderile mici și mijlocii din România, 2026 a fost cel mai greu an de la pandemie încoace. Consolidarea fiscală a venit în valuri, cu reguli schimbate d...",
+      "link": "https://cursdeguvernare.ro/nicio-voce-nu-e-prea-mica-2026-anul-in-care-degeaba-si-a-pierdut-argumentul.html",
+      "published": "27.12.2026 09:44",
+      "published_ts": 1798364657,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "CursDeGuvernare",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "În locul producției de muniție NATO la Dragomirești, Guvernul a decis să cumpere un avion F-35 și un tanc – Explicația oficială",
+      "summary": "Guvernul a aprobat în ședința de miercuri transferul către Ministerul Apărării Naționale (MApN) gestionarea sumei de 220 de milioane de dolari SUA alocate inițial Companiei Naționale ROMARM S.A. prin Acordul de împrumut ...",
+      "link": "https://cursdeguvernare.ro/in-locul-productiei-de-munitie-nato-la-dragomiresti-guvernul-a-decis-sa-cumpere-un-avion-f-35-si-un-tanc-explicatia-oficiala.html",
+      "published": "27.12.2026 09:39",
+      "published_ts": 1798364386,
+      "pillar": "Geopolitică & Marea Neagră",
+      "pillars_all": [
+        "Geopolitică & Marea Neagră",
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "CursDeGuvernare",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Apetit uriaș pentru euro – băncile au împrumutat de la BCE, într-o singură zi, 53 mld. euro – cea mai mare sumă de după 2016",
+      "summary": "Băncile au solicitat BCE, marți, aproape 53 de miliarde de euro prin intermediul operațiunii principale de refinanțare (MRO), care oferă lichidități pe termen scurt în schimbul unor garanții. Suma, care a acoperit ultime...",
+      "link": "https://cursdeguvernare.ro/bancile-solicitat-bce-53-miliarde-euro-o-singura-zi.html",
+      "published": "27.12.2026 09:36",
+      "published_ts": 1798364180,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "CursDeGuvernare",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Justiția își mai dă o mărire: Mii de magistrați pot cere plăți retroactive de mii și zeci de mii de euro – ÎCCJ extinde la toți magistrații un spor de 2% pe zi – CCR e cointeresată",
+      "summary": "Înalta Curte de Casație și Justiție (ÎCCJ) condusă de Lia Savonea a publicat în Monitorul Oficial din 22 decembrie decizia prin care extinde la toți magistrații în activitate în perioada 2018–2022 sporul de 2% pe zi acor...",
+      "link": "https://cursdeguvernare.ro/mii-de-magistrati-pot-cere-plati-retroactive-de-mii-si-zeci-de-mii-de-euro-iccj-a-publicat-decizia-prin-care-extinde-la-toti-magistratii-sporul-de-2-pe-zi-acordat-initial-doar-procurorilor-siij.html",
+      "published": "27.12.2026 09:34",
+      "published_ts": 1798364052,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
     {
       "source": "Revista Ferma",
       "scope": "Național",
@@ -2478,47 +3071,6 @@
       "severity": 40
     },
     {
-      "source": "G4Media Economie",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "„Divorțul secolului” din Coreea de Sud s-a încheiat: acord de despăgubire de peste 700 de milioane de dolari",
-      "summary": "O dispută aprigă în instanță privind divorțul președintelui uneia dintre cele mai mari companii din Coreea de Sud a luat sfârșit, după ce Curtea Supremă a țării a respins recursul acestuia împotriva hotărârii privind par...",
-      "link": "https://www.g4media.ro/divortul-secolului-din-coreea-de-sud-s-a-incheiat-acord-de-despagubire-de-peste-700-de-milioane-de-dolari.html",
-      "published": "27.12.2026 09:14",
-      "published_ts": 1798362849,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "G4Media Economie",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "Premierul britanic pune presiune pe Uniunea Europeană să folosească activele rusești care deocamdată sunt doar înghețate",
-      "summary": "Andy Burnham afirmă că deblocarea activelor rusești ar putea schimba radical situația pentru Ucraina. Prim-ministrul britanic îndeamnă aliații europeni să găsească modalități „inovatoare” de a elibera miliardele înghețat...",
-      "link": "https://www.g4media.ro/premierul-britanic-pune-presiune-pe-uniunea-europeana-sa-foloseasca-activele-rusesti-care-deocamdata-sunt-doar-inghetate.html",
-      "published": "27.12.2026 08:54",
-      "published_ts": 1798361685,
-      "pillar": "Geopolitică & Marea Neagră",
-      "pillars_all": [
-        "Geopolitică & Marea Neagră",
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 68
-    },
-    {
       "source": "Știri Agricole",
       "scope": "Național",
       "category": "Agricultură RO",
@@ -2527,26 +3079,6 @@
       "link": "https://www.stiriagricole.ro/taierea-nucului-plans-seva-cand-tai-formarea-coroanei-67646.html",
       "published": "27.12.2026 08:50",
       "published_ts": 1798361400,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Economica.net",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "FOTO Crater de cinci metri după ce a explodat o dronă la doar 250 de metri de case în Republica Moldova",
-      "summary": "Un crater de cinci metri a fost găsit în apropierea satului Mihăileni din Republica Moldova, unde în noaptea de sâmbătă spre duminică s-a prăbușit și a explodat o dronă.",
-      "link": "https://www.economica.net/foto-crater-de-cinci-metri-dupa-ce-a-explodat-o-drona-la-doar-250-de-metri-de-case-in-republica-moldova_1008450.html",
-      "published": "27.12.2026 08:48",
-      "published_ts": 1798361324,
       "pillar": "Politici UE & Comerț",
       "pillars_all": [
         "Politici UE & Comerț"
@@ -2570,26 +3102,6 @@
       "pillar": "Energie & Inputuri",
       "pillars_all": [
         "Energie & Inputuri",
-        "Logistică & Port Constanța"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "G4Media Economie",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "Patru persoane și-au pierdut viața în urma prăbuşirii unui elicopter în Nepal",
-      "summary": "Patru persoane au murit în urma prăbuşirii unui elicopter în centrul Nepalului, duminică, în timp ce transporta echipamente pentru un proiect hidroenergetic, a anunţat poliţia într-un comunicat, scrie Agerpres. La locul ...",
-      "link": "https://www.g4media.ro/patru-persoane-si-au-pierdut-viata-in-urma-prabusirii-unui-elicopter-in-nepal.html",
-      "published": "27.12.2026 08:38",
-      "published_ts": 1798360686,
-      "pillar": "Logistică & Port Constanța",
-      "pillars_all": [
         "Logistică & Port Constanța"
       ],
       "crops": [
@@ -2641,68 +3153,6 @@
       "severity": 40
     },
     {
-      "source": "Economica.net",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Cod galben de ceaţă în zone din opt judeţe, în următoarele două ore",
-      "summary": "Administraţia Naţională de Meteorologie a emis duminică dimineaţa atenţionări nowcasting cod galben de ceaţă pentru zone din opt judeţe, valabile pe parcursul următoarelor două ore.",
-      "link": "https://www.economica.net/cod-galben-de-ceata-in-zone-din-opt-judete-in-urmatoarele-doua-ore_1008444.html",
-      "published": "27.12.2026 08:24",
-      "published_ts": 1798359858,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Economica.net",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Undă verde pentru un nou gigant al depozitelor din Europa: Băncile susțin fuziunea WDP–ARGAN, care se apropie de final",
-      "summary": "Fuziunea WDP – ARGAN intră în linie dreaptă: Acționarii care s-au opus primesc 17,4 milioane de euro, iar băncile și J.P. Morgan susțin tranzacția cu un credit punte de 500 de milioane de euro.",
-      "link": "https://www.economica.net/unda-verde-pentru-un-nou-gigant-al-depozitelor-din-europa-bancile-sustin-fuziunea-wdp-argan-care-se-apropie-de-final_1007994.html",
-      "published": "27.12.2026 07:55",
-      "published_ts": 1798358108,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)",
-        "Logistică & Port Constanța"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Economica.net",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Gazele s-au ieftinit masiv în România și în Europa pe final de an 2026. Ce urmează",
-      "summary": "Gazele naturale s-au ieftinit puternic în ultimele zile și în România și în Europa, deși volumele înmagazinate sunt la niveluri extrem de reduse în Europa pentru această perioadă a anului. Prețurile rămân însă destul de ...",
-      "link": "https://www.economica.net/gazele-s-au-ieftinit-masiv-in-romania-si-in-europa-pe-final-de-an-2026-ce-urmeaza_1008433.html",
-      "published": "27.12.2026 07:49",
-      "published_ts": 1798357773,
-      "pillar": "Energie & Inputuri",
-      "pillars_all": [
-        "Energie & Inputuri",
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
       "source": "Știri Agricole",
       "scope": "Național",
       "category": "Agricultură RO",
@@ -2721,126 +3171,6 @@
       "signal": "Neutru / Monitorizare →",
       "tone": "neutral",
       "severity": 40
-    },
-    {
-      "source": "G4Media Economie",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "Explozie într-un bloc de locuințe din Suceava / Trei persoane au suferit arsuri, fiind transportate la spital",
-      "summary": "Trei persoane au suferit arsuri, iar o alta a avut un atac de panică, în urma unei explozii care s-a produs duminică dimineaţă într-un bloc de locuinţe de pe Aleea Dumbrăvii din municipiul Suceava, a informat Inspectorat...",
-      "link": "https://www.g4media.ro/explozie-intr-un-bloc-de-locuinte-din-suceava-trei-persoane-au-suferit-arsuri-fiind-transportate-la-spital.html",
-      "published": "27.12.2026 07:33",
-      "published_ts": 1798356836,
-      "pillar": "Logistică & Port Constanța",
-      "pillars_all": [
-        "Logistică & Port Constanța"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 68
-    },
-    {
-      "source": "Economedia",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Peste 4.000 de alerte privind produse neconforme în România, în acest an. Jucăriile, cosmeticele și aparatele electrice, printre cele mai vizate categorii",
-      "summary": "Un număr de 4.063 de alerte ce vizau neconformitatea unor produse nealimentare au fost raportate de la începutul anului până în prezent, în România, transmite Agerpres, care citează informații de la InfoCons. Din totalul...",
-      "link": "https://economedia.ro/peste-4-000-de-alerte-privind-produse-neconforme-in-romania-in-acest-an-jucariile-cosmeticele-si-aparatele-electrice-printre-cele-mai-vizate-categorii.html",
-      "published": "27.12.2026 07:14",
-      "published_ts": 1798355672,
-      "pillar": "Logistică & Port Constanța",
-      "pillars_all": [
-        "Logistică & Port Constanța"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Profit.ro",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Vinul zilei: un Brunello di Montalcino din Toscana, cu arome de fructe roșii și vanilie, taninuri bine definite și un final persistent. Un roșu de încercat alături de vânat sau brânzeturi maturate. Cotat cu 96 de puncte Suckling și 94 de puncte de la Park",
-      "summary": "Recomandarea de astăzi, Brunello di Montalcino Capanna 2021, este un vin roșu din Toscana, obținut exclusiv din Sangiovese.",
-      "link": "https://www.profit.ro/povesti-cu-profit/retail/vinul-zilei-brunello-di-montalcino-toscana-arome-fructe-rosii-vanilie-taninuri-bine-definite-final-persistent-rosu-incercat-alaturi-vanat-branzeturi-maturate-cotat-96-puncte-suckling-94-puncte-23085112?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "published": "27.12.2026 07:05",
-      "published_ts": 1798355100,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Profit.ro",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "România nu poate folosi împotriva incursiunilor de drone singurul avion intern care mai zboară - IAR-99 Șoim - un proiect de peste 40 de ani. Cât costa avionul pe vremea lui Ceaușescu",
-      "summary": "România a contractat în ultimii șase ani lucrări de modernizare a celor 20 de avioane IAR-99, din dotarea Forțelor Aeriene, în valoare de peste 612 milioane de lei, după ce, în 2004, statul încheia un alt contract, de 43...",
-      "link": "https://www.profit.ro/povesti-cu-profit/auto-transporturi/romania-nu-poate-folosi-impotriva-incursiunilor-de-drone-singurul-avion-intern-care-mai-zboara-iar-99-soim-un-proiect-de-peste-40-de-ani-cat-costa-avionul-pe-vremea-lui-ceausescu-23076903?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "published": "27.12.2026 07:00",
-      "published_ts": 1798354800,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "G4Media Economie",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "60 de intervenții ale salvamontiștilor în ultimele 24 de ore / 62 de persoane salvate de pe munte și 24 transportate la spital",
-      "summary": "Salvamontiştii din întreaga ţară au fost solicitaţi să intervină în 60 de cazuri în ultimele 24 de ore, în urma cărora au fost salvate 62 de persoane, dintre care 24 au fost transportate la spital, a informat, duminică, ...",
-      "link": "https://www.g4media.ro/60-de-interventii-ale-salvamontistilor-in-ultimele-24-de-ore-62-de-persoane-salvate-de-pe-munte-si-24-transportate-la-spital.html",
-      "published": "27.12.2026 06:33",
-      "published_ts": 1798353180,
-      "pillar": "Logistică & Port Constanța",
-      "pillars_all": [
-        "Logistică & Port Constanța"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Economedia",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Destinație turistică europeană comparată cu Maldivele, trecută pe lista locurilor de evitat în 2027. Ce probleme au apărut",
-      "summary": "Una dintre cele mai populare zone turistice din Europa a fost introdusă pe o listă a destinațiilor nerecomandate turiștilor: Riviera Albaneză a fost introdusă pe „lista roșie” a destinațiilor pentru anul 2027 de către pu...",
-      "link": "https://economedia.ro/destinatie-turistica-europeana-comparata-cu-maldivele-trecuta-pe-lista-locurilor-de-evitat-in-2027-ce-probleme-au-aparut.html",
-      "published": "27.12.2026 06:30",
-      "published_ts": 1798353042,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 68
     },
     {
       "source": "Știri Agricole",
@@ -2865,46 +3195,6 @@
       "severity": 40
     },
     {
-      "source": "G4Media Economie",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "Sute de pasageri blocați pe aeroportul Düsseldorf din Germania / Defecțiune la sistemul de control al bagajelor de cală",
-      "summary": "Sute de pasageri au fost nevoiți să aștepte ore întregi pe aeroportul din Düsseldorf, în a doua zi de Crăciun, din cauza unei defecțiuni la sistemul de control al bagajelor de cală. Unii și-au pierdut zborurile, în timp ...",
-      "link": "https://www.g4media.ro/sute-de-pasageri-blocati-pe-aeroportul-dusseldorf-din-germania-defectiune-la-sistemul-de-control-al-bagajelor-de-cala.html",
-      "published": "27.12.2026 06:26",
-      "published_ts": 1798352803,
-      "pillar": "Logistică & Port Constanța",
-      "pillars_all": [
-        "Logistică & Port Constanța"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Economedia",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Semnale GPS false, detectate la mii de zboruri comerciale. Wizz Air și Ryanair, pe lista companiilor afectate (The Telegraph)",
-      "summary": "Peste 2.300 de incidente de falsificare a semnalelor GPS au fost înregistrate în ultimul an la zborurile a șase mari companii aeriene, printre care Wizz Air și Ryanair UK, transmite Mediafax, care citează The Telegraph. ...",
-      "link": "https://economedia.ro/semnale-gps-false-detectate-la-mii-de-zboruri-comerciale-wizz-air-si-ryanair-pe-lista-companiilor-afectate-the-telegraph.html",
-      "published": "27.12.2026 06:23",
-      "published_ts": 1798352589,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
       "source": "AgroTV România",
       "scope": "Național",
       "category": "Agricultură RO",
@@ -2923,108 +3213,6 @@
       "signal": "Neutru / Monitorizare →",
       "tone": "neutral",
       "severity": 40
-    },
-    {
-      "source": "Profit.ro",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Pe Profit Insider: Investitori străini fugăriți",
-      "summary": "Investitori străini fugăriți. Detalii pe PROFIT INSIDER, un instrument de business pe bază de abonament prin intermediul căruia sunt furnizate informații exclusive privind modificările fiscale și legislative pregătite de...",
-      "link": "https://www.profit.ro/stiri/economie/pe-profit-insider-investitori-straini-fugariti-23088825?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "published": "27.12.2026 05:48",
-      "published_ts": 1798350490,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Știri Agricole",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Cumpărături pentru Revelion la 10 persoane: cantități pe persoană, cost estimat, reducere și resturi",
-      "summary": "Masa de Revelion la 10 persoane: 5,8 kg de carne și mezeluri, 30 de sarmale, 2 kg de salată de boeuf, 1,5 kg de cozonac. Cost orientativ 248-363 de lei fără băuturi, cum reduci costul și cum planifici resturile.",
-      "link": "https://www.stiriagricole.ro/cumparaturi-revelion-10-persoane-cantitati-pe-persoana-cost-estimat-si-resturi-67786.html",
-      "published": "27.12.2026 05:45",
-      "published_ts": 1798350300,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Știri Agricole",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Purcei aduși acasă iarna: temperatura din boxă pe greutăți, hrana pe săptămâni, apa și semnele de boală",
-      "summary": "Purcei aduși acasă iarna: 21-24 °C în boxă la 20 kg, 0,95-1,6 kg de furaj pe zi, 3,2-4,5 litri de apă la 23-36 kg, tabel cu hrana pe săptămâni, calcul pentru doi purcei și semnele de boală la frig.",
-      "link": "https://www.stiriagricole.ro/purcei-iarna-temperatura-boxa-hrana-pe-saptamani-apa-68037.html",
-      "published": "27.12.2026 05:00",
-      "published_ts": 1798347600,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Economedia",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Stocurile de gaze ale Europei se golesc accelerat: Germania sub presiune, Slovacia în alertă. Cum stă România?",
-      "summary": "Stocurile de gaze ale Europei se depletează accelerat, cu cel puțin încă două luni înainte de sezon rece: media UE este la 54,78%, iar presiunea se vede cel mai clar în centrul continentului &#8211; cu cea mai mare probl...",
-      "link": "https://economedia.ro/stocurile-de-gaze-ale-europei-se-golesc-accelerat-germania-sub-presiune-slovacia-in-alerta-cum-sta-romania.html",
-      "published": "27.12.2026 04:00",
-      "published_ts": 1798344008,
-      "pillar": "Energie & Inputuri",
-      "pillars_all": [
-        "Energie & Inputuri",
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Profit.ro",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Telefonul va ține loc de portofel cu acte în România. Firme deschise, contracte semnate și operațiuni bancare direct de pe telefon",
-      "summary": "Prezentarea buletinului la ghișee, verificarea vârstei la intrarea într-un club și dovedirea identității în relația cu o companie pot deveni, în următorii ani, operațiuni mult mai simple pentru români.",
-      "link": "https://www.profit.ro/povesti-cu-profit/it-c/telefonul-va-tine-loc-de-portofel-cu-acte-in-romania-firme-deschise-contracte-semnate-si-operatiuni-bancare-direct-de-pe-telefon-23006983?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "published": "26.12.2026 22:02",
-      "published_ts": 1798322520,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)",
-        "Logistică & Port Constanța"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 68
     },
     {
       "source": "BBC World Geopolitics",
@@ -3082,26 +3270,6 @@
       ],
       "crops": [
         "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Știri Agricole",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Lavanda pe o suprafață mică: înființare, tăiere, cât produce și cui vinzi florile și uleiul",
-      "summary": "Lavanda se plantează din butași și dă producție mare din anul 3: 3.638-4.375 kg flori proaspete și 31-35 l ulei la hectar, în testul de la Timișoara. Lavandă sau lavandin, tăiere, canale de vânzare din surse de cercetare...",
-      "link": "https://www.stiriagricole.ro/lavanda-cultura-mica-infiintare-taiere-productie-vanzare-67641.html",
-      "published": "26.12.2026 15:50",
-      "published_ts": 1798300200,
-      "pillar": "Climă & Recolte",
-      "pillars_all": [
-        "Climă & Recolte"
-      ],
-      "crops": [
-        "floare"
       ],
       "signal": "Neutru / Monitorizare →",
       "tone": "neutral",
@@ -3169,27 +3337,6 @@
       "severity": 40
     },
     {
-      "source": "CursDeGuvernare",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "Dacia nu intră în războiul prețurilor cu mărcile chinezești, deși înmatriculările au scăzut cu 10% în 2026 – Katrin Adt, șefa mărcii românești: „Aș prefera să reduc volumele decât să acord reduceri”",
-      "summary": "Dacia se confruntă cu o concurență tot mai puternică din partea producătorilor auto chinezi de mașini, în condițiile în care înmatriculările mărcii românești în Europa au scăzut cu 10% în 2026. Directoarea generală a Dac...",
-      "link": "https://cursdeguvernare.ro/dacia-nu-intra-in-razboiul-preturilor-cu-marcile-chinezesti-desi-inmatricularile-au-scazut-cu-10-in-2026-katrin-adt-sefa-marcii-romanesti-as-prefera-sa-reduc-volumele-decat-sa-ac.html",
-      "published": "26.12.2026 12:28",
-      "published_ts": 1798288126,
-      "pillar": "Geopolitică & Marea Neagră",
-      "pillars_all": [
-        "Geopolitică & Marea Neagră",
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 68
-    },
-    {
       "source": "Agrobiznes RO",
       "scope": "Național",
       "category": "Agricultură RO",
@@ -3209,48 +3356,6 @@
       "signal": "Neutru / Monitorizare →",
       "tone": "neutral",
       "severity": 40
-    },
-    {
-      "source": "CursDeGuvernare",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "Rusia a câștigat mai puțin din petrol și gaze în 2026, în ciuda scumpirii țițeiului – Subvențiile pentru carburanți au ajuns la 27 mld. $, atacurile ucrainene au dus producția la minimul ultimilor 17 ani",
-      "summary": "Veniturile bugetare ale Rusiei din petrol și gaze sunt estimate să scadă cu 6% pe întreg anul 2026, la cel mai redus nivel din 2020, în pofida creșterii puternice a prețurilor mondiale ale petrolului declanșate de război...",
-      "link": "https://cursdeguvernare.ro/rusia-a-castigat-mai-putin-din-petrol-si-gaze-in-2026-in-ciuda-scumpirii-titeiului-subventiile-pentru-carburanti-au-ajuns-la-27-mld-atacurile-ucrainene-au-dus-productia-la-minimul-ultim.html",
-      "published": "26.12.2026 11:18",
-      "published_ts": 1798283914,
-      "pillar": "Geopolitică & Marea Neagră",
-      "pillars_all": [
-        "Geopolitică & Marea Neagră",
-        "Energie & Inputuri"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 92
-    },
-    {
-      "source": "CursDeGuvernare",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "AUR a atacat la CCR legea bugetului pe 2027, adoptată prin angajarea răspunderii: parlamentarii, „privați de posibilitatea de a dezbate și de a vota”",
-      "summary": "AUR a anunțat, sâmbătă, că a sesizat Curtea Constituțională cu privire la procedura adoptării bugetului pentru anul 2027. „Prin procedura aleasă de Executiv, parlamentarii au fost privați de posibilitatea de a dezbate și...",
-      "link": "https://cursdeguvernare.ro/aur-a-atacat-la-ccr-legea-bugetului-pe-2027-adoptata-prin-angajarea-raspunderii-parlamentarii-privati-de-posibilitatea-de-a-dezbate-si-de-a-vota.html",
-      "published": "26.12.2026 10:56",
-      "published_ts": 1798282574,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)",
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 68
     },
     {
       "source": "Agrointeligența",
@@ -3378,27 +3483,6 @@
       "severity": 92
     },
     {
-      "source": "CursDeGuvernare",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "Donald Trump anunță că va promulga legea care restricționează exporturile de cipuri avansate către China",
-      "summary": "Președintele american Donald Trump a declarat recent că intenționează să promulge un act normativ aprobat de Congres care restricționează exporturile de cipuri avansate pentru inteligența artificială (AI), în pofida îngr...",
-      "link": "https://cursdeguvernare.ro/donald-trump-anunta-ca-va-promulga-legea-care-restrictioneaza-exporturile-de-cipuri-avansate-catre-china-dupa-ce-washingtonul-si-beijingul-au-prelungit-armistitiul-comercial.html",
-      "published": "26.12.2026 09:45",
-      "published_ts": 1798278347,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț",
-        "Logistică & Port Constanța"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
       "source": "AgroTV România",
       "scope": "Național",
       "category": "Agricultură RO",
@@ -3417,47 +3501,6 @@
       "signal": "Neutru / Monitorizare →",
       "tone": "neutral",
       "severity": 40
-    },
-    {
-      "source": "CursDeGuvernare",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "Schimbare de direcție în nordul Ciprului: partidele pro-reunificare vor forma guvernul – Șansă nouă pentru negocierile cu partea greacă a insulei, blocate din 2017",
-      "summary": "Partidele pro-reunificare din Republica Turcă a Ciprului de Nord (RTCN) au ajuns vineri la un acord pentru formarea unui nou guvern, a declarat Sila Usar Incirli (foto centru), care urmează să preia funcția de prim-minis...",
-      "link": "https://cursdeguvernare.ro/schimbare-de-directie-in-nordul-ciprului-partidele-pro-reunificare-vor-forma-guvernul-sansa-noua-pentru-negocierile-cu-partea-greaca-a-insulei-blocate-din-2017.html",
-      "published": "26.12.2026 09:07",
-      "published_ts": 1798276037,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "floare"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "CursDeGuvernare",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "Analiză: Planul Europei pentru un acord de securitate cu Rusia – Retragerea NATO din fostele țări comuniste, o precondiție inacceptabilă a Moscovei",
-      "summary": "Rusia a cerut o reevaluare a arhitecturii de securitate a Europei și retragerea trupelor NATO din Europa de Est și Centrală ca precondiții pentru încheierea războiului contra Ucrainei. O analiză publicată de site-ul Fore...",
-      "link": "https://cursdeguvernare.ro/analiza-retragerea-nato-din-fostele-tari-comuniste-o-preconditie-inacceptabila-a-moscovei-pentru-pacea-din-ucraina-planul-europei-pentru-un-acord-de-securitate-cu-rusia-vrem-pace.html",
-      "published": "26.12.2026 08:43",
-      "published_ts": 1798274605,
-      "pillar": "Geopolitică & Marea Neagră",
-      "pillars_all": [
-        "Geopolitică & Marea Neagră",
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 68
     },
     {
       "source": "Revista Ferma",
@@ -3612,47 +3655,6 @@
       "pillar": "Politici UE & Comerț",
       "pillars_all": [
         "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Revista Ferma",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Crăciun la fermă, în jurul lumii: de la parada tractoarelor în SUA la mesele în aer liber din Brazilia. Tradiții surprinzătoare din ferme de pe 5 continente!",
-      "summary": "Crăciun la fermă, în jurul lumii: de la parada tractoarelor în SUA la mesele în aer liber din Brazilia. Tradiții surprinzătoare din ferme de pe 5 continente! Cum petrec fermierii Crăciunul în lume? Tradiții, obiceiuri și...",
-      "link": "https://revista-ferma.ro/craciun-la-ferma-in-jurul-lumii-de-la-parada-tractoarelor-in-sua-la-mesele-in-aer-liber-din-brazilia-traditii-surprinzatoare-din-ferme-de-pe-5-continente/",
-      "published": "25.12.2026 09:40",
-      "published_ts": 1798191615,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Agrobiznes RO",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Aproape 50% din cheltuielile cu energia electrică pentru irigații în 2026 vor fi decontate",
-      "summary": "Ministerul Agriculturii și Dezvoltării Rurale (MADR) a stabilit cota de 49,99% pentru decontarea cheltuielilor aferente consumului de energie electrică pentru irigații realizat în anul 2026. Suma totală care urmează să f...",
-      "link": "https://agrobiznes.ro/66360-aproape-50-din-cheltuielile-cu-energia-electrica-pentru-irigatii-in-2026-vor-fi-decontate/",
-      "published": "25.12.2026 08:53",
-      "published_ts": 1798188808,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț",
-        "Energie & Inputuri"
       ],
       "crops": [
         "all"
