@@ -1,5 +1,5 @@
 {
-  "updated_at": "28.12.2026 18:42 UTC",
+  "updated_at": "28.12.2026 21:33 UTC",
   "fx": {
     "eur_ron": 5.3487,
     "eur_delta_pct": -0.0,
@@ -9,48 +9,48 @@
     "is_live": true
   },
   "brm": {
-    "week_label": "SAPTAMANA 50/2026 (Saptamana 10 - 16 decembrie 2026)",
-    "is_live": true,
+    "week_label": "Săptămâna 47/2026 (Referință BRM)",
+    "is_live": false,
     "prices": [
       {
         "zone": "FOB CONSTANȚA",
-        "wheat": null,
-        "wheat_var": 0.0,
-        "corn": null,
-        "corn_var": 0.0,
-        "barley": null,
+        "wheat": 1352.0,
+        "wheat_var": 5.21,
+        "corn": 1323.0,
+        "corn_var": 1.61,
+        "barley": 1240.0,
         "sunflower": null,
         "rapeseed": null
       },
       {
         "zone": "EST",
-        "wheat": null,
-        "wheat_var": 0.0,
-        "corn": null,
-        "corn_var": 0.0,
-        "barley": null,
-        "sunflower": null,
-        "rapeseed": null
+        "wheat": 1178.0,
+        "wheat_var": -2.64,
+        "corn": 1050.0,
+        "corn_var": -5.49,
+        "barley": 1108.0,
+        "sunflower": 2631.0,
+        "rapeseed": 2880.0
       },
       {
         "zone": "VEST",
-        "wheat": null,
-        "wheat_var": 0.0,
-        "corn": null,
-        "corn_var": 0.0,
-        "barley": null,
-        "sunflower": null,
-        "rapeseed": null
+        "wheat": 1077.0,
+        "wheat_var": 4.87,
+        "corn": 1088.0,
+        "corn_var": -1.36,
+        "barley": 1009.0,
+        "sunflower": 2635.0,
+        "rapeseed": 2549.0
       },
       {
         "zone": "SUD",
-        "wheat": null,
-        "wheat_var": 0.0,
-        "corn": null,
-        "corn_var": 0.0,
-        "barley": null,
-        "sunflower": null,
-        "rapeseed": null
+        "wheat": 1013.0,
+        "wheat_var": -2.41,
+        "corn": 985.0,
+        "corn_var": -6.55,
+        "barley": 980.0,
+        "sunflower": 2617.0,
+        "rapeseed": 2665.0
       }
     ],
     "fob_history": [
@@ -117,12 +117,12 @@
     "observations": 286,
     "wheat_eur": 184.98,
     "wheat_chg": -2.31,
-    "corn_eur": 161.41,
-    "corn_chg": -1.79,
-    "oilseeds_eur": 492.46,
-    "oilseeds_chg": -1.86,
-    "brent_usd": 87.89,
-    "brent_chg": -3.2,
+    "corn_eur": 161.5,
+    "corn_chg": -1.74,
+    "oilseeds_eur": 492.17,
+    "oilseeds_chg": -1.92,
+    "brent_usd": 88.16,
+    "brent_chg": -2.91,
     "natgas_usd": 2.74,
     "natgas_chg": -20.35
   },
@@ -134,13 +134,13 @@
       "fob_wheat": 1624.5,
       "est_wheat": 1415.5,
       "corn_exch_ron": 914.6,
-      "fob_corn": 1401.2,
-      "est_corn": 1112.1,
-      "fob_barley": 1428.1,
-      "est_barley": 1276.1,
+      "fob_corn": 1400.4,
+      "est_corn": 1111.4,
+      "fob_barley": 1427.9,
+      "est_barley": 1275.9,
       "oil_exch_ron": 2474.6,
-      "est_sunflower": 2471.2,
-      "est_rapeseed": 2850.3,
+      "est_sunflower": 2472.6,
+      "est_rapeseed": 2850.0,
       "brent_usd": 112.1,
       "natgas_usd": 3.02,
       "eur_ron": 5.2
@@ -152,13 +152,13 @@
       "fob_wheat": 1624.1,
       "est_wheat": 1415.1,
       "corn_exch_ron": 898.1,
-      "fob_corn": 1376.0,
-      "est_corn": 1092.1,
-      "fob_barley": 1419.6,
-      "est_barley": 1268.5,
+      "fob_corn": 1375.2,
+      "est_corn": 1091.5,
+      "fob_barley": 1419.4,
+      "est_barley": 1268.3,
       "oil_exch_ron": 2461.7,
-      "est_sunflower": 2458.3,
-      "est_rapeseed": 2803.5,
+      "est_sunflower": 2459.7,
+      "est_rapeseed": 2803.3,
       "brent_usd": 105.02,
       "natgas_usd": 3.0,
       "eur_ron": 5.23
@@ -170,13 +170,13 @@
       "fob_wheat": 1592.1,
       "est_wheat": 1387.2,
       "corn_exch_ron": 895.0,
-      "fob_corn": 1371.3,
-      "est_corn": 1088.3,
-      "fob_barley": 1399.0,
-      "est_barley": 1250.0,
+      "fob_corn": 1370.5,
+      "est_corn": 1087.7,
+      "fob_barley": 1398.7,
+      "est_barley": 1249.8,
       "oil_exch_ron": 2459.7,
-      "est_sunflower": 2456.3,
-      "est_rapeseed": 2794.4,
+      "est_sunflower": 2457.7,
+      "est_rapeseed": 2794.2,
       "brent_usd": 103.54,
       "natgas_usd": 2.91,
       "eur_ron": 5.24
@@ -188,13 +188,13 @@
       "fob_wheat": 1589.0,
       "est_wheat": 1384.5,
       "corn_exch_ron": 893.3,
-      "fob_corn": 1368.6,
-      "est_corn": 1086.2,
-      "fob_barley": 1396.3,
-      "est_barley": 1247.6,
+      "fob_corn": 1367.9,
+      "est_corn": 1085.6,
+      "fob_barley": 1396.0,
+      "est_barley": 1247.4,
       "oil_exch_ron": 2455.0,
-      "est_sunflower": 2451.6,
-      "est_rapeseed": 2790.0,
+      "est_sunflower": 2453.0,
+      "est_rapeseed": 2789.8,
       "brent_usd": 103.54,
       "natgas_usd": 2.91,
       "eur_ron": 5.23
@@ -206,13 +206,13 @@
       "fob_wheat": 1533.6,
       "est_wheat": 1336.2,
       "corn_exch_ron": 874.3,
-      "fob_corn": 1339.5,
-      "est_corn": 1063.1,
-      "fob_barley": 1353.7,
-      "est_barley": 1209.6,
+      "fob_corn": 1338.7,
+      "est_corn": 1062.5,
+      "fob_barley": 1353.4,
+      "est_barley": 1209.3,
       "oil_exch_ron": 2436.6,
-      "est_sunflower": 2433.2,
-      "est_rapeseed": 2727.4,
+      "est_sunflower": 2434.6,
+      "est_rapeseed": 2727.3,
       "brent_usd": 94.29,
       "natgas_usd": 3.04,
       "eur_ron": 5.24
@@ -224,13 +224,13 @@
       "fob_wheat": 1504.0,
       "est_wheat": 1310.5,
       "corn_exch_ron": 863.2,
-      "fob_corn": 1322.5,
-      "est_corn": 1049.6,
-      "fob_barley": 1330.5,
-      "est_barley": 1188.8,
+      "fob_corn": 1321.7,
+      "est_corn": 1049.0,
+      "fob_barley": 1330.2,
+      "est_barley": 1188.6,
       "oil_exch_ron": 2439.7,
-      "est_sunflower": 2436.3,
-      "est_rapeseed": 2719.3,
+      "est_sunflower": 2437.7,
+      "est_rapeseed": 2719.2,
       "brent_usd": 92.05,
       "natgas_usd": 3.29,
       "eur_ron": 5.24
@@ -242,13 +242,13 @@
       "fob_wheat": 1499.7,
       "est_wheat": 1306.7,
       "corn_exch_ron": 857.8,
-      "fob_corn": 1314.3,
-      "est_corn": 1043.1,
-      "fob_barley": 1325.2,
-      "est_barley": 1184.1,
+      "fob_corn": 1313.5,
+      "est_corn": 1042.5,
+      "fob_barley": 1325.0,
+      "est_barley": 1183.9,
       "oil_exch_ron": 2427.3,
-      "est_sunflower": 2424.0,
-      "est_rapeseed": 2722.2,
+      "est_sunflower": 2425.4,
+      "est_rapeseed": 2722.1,
       "brent_usd": 94.98,
       "natgas_usd": 3.18,
       "eur_ron": 5.24
@@ -260,13 +260,13 @@
       "fob_wheat": 1449.5,
       "est_wheat": 1263.0,
       "corn_exch_ron": 835.3,
-      "fob_corn": 1279.7,
-      "est_corn": 1015.6,
-      "fob_barley": 1283.9,
-      "est_barley": 1147.3,
+      "fob_corn": 1279.0,
+      "est_corn": 1015.1,
+      "fob_barley": 1283.7,
+      "est_barley": 1147.0,
       "oil_exch_ron": 2376.9,
-      "est_sunflower": 2373.6,
-      "est_rapeseed": 2689.2,
+      "est_sunflower": 2375.0,
+      "est_rapeseed": 2689.1,
       "brent_usd": 97.81,
       "natgas_usd": 3.21,
       "eur_ron": 5.25
@@ -278,13 +278,13 @@
       "fob_wheat": 1431.6,
       "est_wheat": 1247.3,
       "corn_exch_ron": 808.2,
-      "fob_corn": 1238.2,
-      "est_corn": 982.7,
-      "fob_barley": 1259.6,
-      "est_barley": 1125.5,
+      "fob_corn": 1237.5,
+      "est_corn": 982.1,
+      "fob_barley": 1259.4,
+      "est_barley": 1125.3,
       "oil_exch_ron": 2309.9,
-      "est_sunflower": 2306.7,
-      "est_rapeseed": 2603.9,
+      "est_sunflower": 2308.1,
+      "est_rapeseed": 2603.7,
       "brent_usd": 93.09,
       "natgas_usd": 3.23,
       "eur_ron": 5.25
@@ -296,13 +296,13 @@
       "fob_wheat": 1436.9,
       "est_wheat": 1252.0,
       "corn_exch_ron": 809.1,
-      "fob_corn": 1239.5,
-      "est_corn": 983.7,
-      "fob_barley": 1263.2,
-      "est_barley": 1128.7,
+      "fob_corn": 1238.8,
+      "est_corn": 983.2,
+      "fob_barley": 1263.0,
+      "est_barley": 1128.5,
       "oil_exch_ron": 2293.7,
-      "est_sunflower": 2290.5,
-      "est_rapeseed": 2594.5,
+      "est_sunflower": 2291.9,
+      "est_rapeseed": 2594.3,
       "brent_usd": 94.25,
       "natgas_usd": 3.15,
       "eur_ron": 5.24
@@ -314,13 +314,13 @@
       "fob_wheat": 1444.6,
       "est_wheat": 1258.7,
       "corn_exch_ron": 808.0,
-      "fob_corn": 1237.9,
-      "est_corn": 982.4,
-      "fob_barley": 1267.3,
-      "est_barley": 1132.4,
+      "fob_corn": 1237.2,
+      "est_corn": 981.9,
+      "fob_barley": 1267.0,
+      "est_barley": 1132.2,
       "oil_exch_ron": 2304.2,
-      "est_sunflower": 2301.0,
-      "est_rapeseed": 2598.6,
+      "est_sunflower": 2302.4,
+      "est_rapeseed": 2598.5,
       "brent_usd": 93.1,
       "natgas_usd": 3.18,
       "eur_ron": 5.23
@@ -332,13 +332,13 @@
       "fob_wheat": 1437.2,
       "est_wheat": 1252.2,
       "corn_exch_ron": 796.0,
-      "fob_corn": 1219.4,
-      "est_corn": 967.8,
-      "fob_barley": 1256.8,
-      "est_barley": 1123.0,
+      "fob_corn": 1218.8,
+      "est_corn": 967.3,
+      "fob_barley": 1256.6,
+      "est_barley": 1122.8,
       "oil_exch_ron": 2284.7,
-      "est_sunflower": 2281.6,
-      "est_rapeseed": 2552.1,
+      "est_sunflower": 2282.9,
+      "est_rapeseed": 2552.0,
       "brent_usd": 87.33,
       "natgas_usd": 3.12,
       "eur_ron": 5.23
@@ -350,12 +350,12 @@
       "fob_wheat": 1450.1,
       "est_wheat": 1263.5,
       "corn_exch_ron": 801.2,
-      "fob_corn": 1227.5,
-      "est_corn": 974.2,
-      "fob_barley": 1267.2,
-      "est_barley": 1132.3,
+      "fob_corn": 1226.9,
+      "est_corn": 973.7,
+      "fob_barley": 1267.0,
+      "est_barley": 1132.1,
       "oil_exch_ron": 2296.5,
-      "est_sunflower": 2293.4,
+      "est_sunflower": 2294.7,
       "est_rapeseed": 2542.6,
       "brent_usd": 83.17,
       "natgas_usd": 3.15,
@@ -368,13 +368,13 @@
       "fob_wheat": 1506.7,
       "est_wheat": 1312.8,
       "corn_exch_ron": 811.9,
-      "fob_corn": 1243.8,
-      "est_corn": 987.1,
-      "fob_barley": 1306.2,
-      "est_barley": 1167.2,
+      "fob_corn": 1243.1,
+      "est_corn": 986.6,
+      "fob_barley": 1306.0,
+      "est_barley": 1167.0,
       "oil_exch_ron": 2322.7,
-      "est_sunflower": 2319.5,
-      "est_rapeseed": 2549.1,
+      "est_sunflower": 2320.8,
+      "est_rapeseed": 2549.2,
       "brent_usd": 79.55,
       "natgas_usd": 3.14,
       "eur_ron": 5.23
@@ -386,12 +386,12 @@
       "fob_wheat": 1492.3,
       "est_wheat": 1300.2,
       "corn_exch_ron": 806.6,
-      "fob_corn": 1235.8,
-      "est_corn": 980.8,
-      "fob_barley": 1295.0,
-      "est_barley": 1157.2,
+      "fob_corn": 1235.1,
+      "est_corn": 980.3,
+      "fob_barley": 1294.8,
+      "est_barley": 1157.0,
       "oil_exch_ron": 2308.1,
-      "est_sunflower": 2304.9,
+      "est_sunflower": 2306.3,
       "est_rapeseed": 2537.1,
       "brent_usd": 79.85,
       "natgas_usd": 3.23,
@@ -404,12 +404,12 @@
       "fob_wheat": 1445.5,
       "est_wheat": 1259.5,
       "corn_exch_ron": 791.7,
-      "fob_corn": 1212.9,
-      "est_corn": 962.6,
-      "fob_barley": 1259.6,
-      "est_barley": 1125.5,
+      "fob_corn": 1212.2,
+      "est_corn": 962.1,
+      "fob_barley": 1259.4,
+      "est_barley": 1125.3,
       "oil_exch_ron": 2296.3,
-      "est_sunflower": 2293.1,
+      "est_sunflower": 2294.4,
       "est_rapeseed": 2512.5,
       "brent_usd": 77.08,
       "natgas_usd": 3.15,
@@ -422,13 +422,13 @@
       "fob_wheat": 1453.2,
       "est_wheat": 1266.2,
       "corn_exch_ron": 799.8,
-      "fob_corn": 1225.4,
-      "est_corn": 972.5,
-      "fob_barley": 1268.3,
-      "est_barley": 1133.3,
+      "fob_corn": 1224.7,
+      "est_corn": 972.0,
+      "fob_barley": 1268.1,
+      "est_barley": 1133.1,
       "oil_exch_ron": 2313.4,
-      "est_sunflower": 2310.2,
-      "est_rapeseed": 2519.5,
+      "est_sunflower": 2311.6,
+      "est_rapeseed": 2519.6,
       "brent_usd": 75.26,
       "natgas_usd": 3.34,
       "eur_ron": 5.23
@@ -440,13 +440,13 @@
       "fob_wheat": 1421.8,
       "est_wheat": 1238.9,
       "corn_exch_ron": 796.0,
-      "fob_corn": 1219.4,
-      "est_corn": 967.8,
-      "fob_barley": 1247.7,
-      "est_barley": 1114.9,
+      "fob_corn": 1218.8,
+      "est_corn": 967.3,
+      "fob_barley": 1247.4,
+      "est_barley": 1114.7,
       "oil_exch_ron": 2310.9,
-      "est_sunflower": 2307.7,
-      "est_rapeseed": 2501.0,
+      "est_sunflower": 2309.0,
+      "est_rapeseed": 2501.2,
       "brent_usd": 71.99,
       "natgas_usd": 3.23,
       "eur_ron": 5.23
@@ -458,13 +458,13 @@
       "fob_wheat": 1430.7,
       "est_wheat": 1246.6,
       "corn_exch_ron": 797.5,
-      "fob_corn": 1221.8,
-      "est_corn": 969.7,
-      "fob_barley": 1253.7,
-      "est_barley": 1120.3,
+      "fob_corn": 1221.1,
+      "est_corn": 969.1,
+      "fob_barley": 1253.5,
+      "est_barley": 1120.1,
       "oil_exch_ron": 2295.8,
-      "est_sunflower": 2292.6,
-      "est_rapeseed": 2491.6,
+      "est_sunflower": 2294.0,
+      "est_rapeseed": 2491.7,
       "brent_usd": 72.92,
       "natgas_usd": 3.28,
       "eur_ron": 5.24
@@ -476,13 +476,13 @@
       "fob_wheat": 1452.0,
       "est_wheat": 1265.1,
       "corn_exch_ron": 819.6,
-      "fob_corn": 1255.7,
-      "est_corn": 996.6,
-      "fob_barley": 1277.5,
-      "est_barley": 1141.5,
+      "fob_corn": 1255.0,
+      "est_corn": 996.0,
+      "fob_barley": 1277.3,
+      "est_barley": 1141.3,
       "oil_exch_ron": 2322.2,
-      "est_sunflower": 2318.9,
-      "est_rapeseed": 2510.6,
+      "est_sunflower": 2320.3,
+      "est_rapeseed": 2510.8,
       "brent_usd": 71.8,
       "natgas_usd": 3.2,
       "eur_ron": 5.23
@@ -494,13 +494,13 @@
       "fob_wheat": 1487.2,
       "est_wheat": 1295.8,
       "corn_exch_ron": 848.3,
-      "fob_corn": 1299.6,
-      "est_corn": 1031.5,
-      "fob_barley": 1313.0,
-      "est_barley": 1173.2,
+      "fob_corn": 1298.9,
+      "est_corn": 1030.9,
+      "fob_barley": 1312.7,
+      "est_barley": 1173.0,
       "oil_exch_ron": 2421.1,
-      "est_sunflower": 2417.8,
-      "est_rapeseed": 2603.5,
+      "est_sunflower": 2419.2,
+      "est_rapeseed": 2603.7,
       "brent_usd": 71.99,
       "natgas_usd": 3.24,
       "eur_ron": 5.22
@@ -512,13 +512,13 @@
       "fob_wheat": 1474.1,
       "est_wheat": 1284.4,
       "corn_exch_ron": 838.4,
-      "fob_corn": 1284.4,
-      "est_corn": 1019.4,
-      "fob_barley": 1300.1,
-      "est_barley": 1161.7,
+      "fob_corn": 1283.7,
+      "est_corn": 1018.8,
+      "fob_barley": 1299.9,
+      "est_barley": 1161.5,
       "oil_exch_ron": 2451.9,
-      "est_sunflower": 2448.5,
-      "est_rapeseed": 2661.7,
+      "est_sunflower": 2450.0,
+      "est_rapeseed": 2661.9,
       "brent_usd": 78.02,
       "natgas_usd": 3.21,
       "eur_ron": 5.23
@@ -530,13 +530,13 @@
       "fob_wheat": 1554.0,
       "est_wheat": 1354.0,
       "corn_exch_ron": 844.6,
-      "fob_corn": 1294.0,
-      "est_corn": 1027.0,
-      "fob_barley": 1350.9,
-      "est_barley": 1207.1,
+      "fob_corn": 1293.3,
+      "est_corn": 1026.4,
+      "fob_barley": 1350.7,
+      "est_barley": 1206.9,
       "oil_exch_ron": 2455.0,
-      "est_sunflower": 2451.6,
-      "est_rapeseed": 2654.7,
+      "est_sunflower": 2453.0,
+      "est_rapeseed": 2654.9,
       "brent_usd": 76.01,
       "natgas_usd": 2.94,
       "eur_ron": 5.23
@@ -548,13 +548,13 @@
       "fob_wheat": 1541.7,
       "est_wheat": 1343.3,
       "corn_exch_ron": 844.2,
-      "fob_corn": 1293.3,
-      "est_corn": 1026.4,
-      "fob_barley": 1343.4,
-      "est_barley": 1200.4,
+      "fob_corn": 1292.6,
+      "est_corn": 1025.9,
+      "fob_barley": 1343.1,
+      "est_barley": 1200.2,
       "oil_exch_ron": 2466.3,
-      "est_sunflower": 2462.9,
-      "est_rapeseed": 2701.0,
+      "est_sunflower": 2464.3,
+      "est_rapeseed": 2701.1,
       "brent_usd": 83.3,
       "natgas_usd": 2.9,
       "eur_ron": 5.23
@@ -566,13 +566,13 @@
       "fob_wheat": 1665.9,
       "est_wheat": 1451.5,
       "corn_exch_ron": 863.0,
-      "fob_corn": 1322.1,
-      "est_corn": 1049.3,
-      "fob_barley": 1426.8,
-      "est_barley": 1275.0,
+      "fob_corn": 1321.4,
+      "est_corn": 1048.7,
+      "fob_barley": 1426.6,
+      "est_barley": 1274.7,
       "oil_exch_ron": 2466.8,
-      "est_sunflower": 2463.4,
-      "est_rapeseed": 2709.6,
+      "est_sunflower": 2464.9,
+      "est_rapeseed": 2709.7,
       "brent_usd": 84.95,
       "natgas_usd": 2.92,
       "eur_ron": 5.23
@@ -584,12 +584,12 @@
       "fob_wheat": 1678.8,
       "est_wheat": 1462.7,
       "corn_exch_ron": 857.7,
-      "fob_corn": 1314.0,
-      "est_corn": 1042.9,
-      "fob_barley": 1431.9,
-      "est_barley": 1279.4,
+      "fob_corn": 1313.3,
+      "est_corn": 1042.3,
+      "fob_barley": 1431.6,
+      "est_barley": 1279.2,
       "oil_exch_ron": 2471.4,
-      "est_sunflower": 2468.0,
+      "est_sunflower": 2469.5,
       "est_rapeseed": 2729.4,
       "brent_usd": 88.1,
       "natgas_usd": 2.91,
@@ -602,12 +602,12 @@
       "fob_wheat": 1660.4,
       "est_wheat": 1446.7,
       "corn_exch_ron": 868.5,
-      "fob_corn": 1330.6,
-      "est_corn": 1056.0,
-      "fob_barley": 1426.4,
-      "est_barley": 1274.5,
+      "fob_corn": 1329.8,
+      "est_corn": 1055.4,
+      "fob_barley": 1426.1,
+      "est_barley": 1274.3,
       "oil_exch_ron": 2520.4,
-      "est_sunflower": 2516.9,
+      "est_sunflower": 2518.4,
       "est_rapeseed": 2780.4,
       "brent_usd": 89.22,
       "natgas_usd": 2.86,
@@ -620,12 +620,12 @@
       "fob_wheat": 1735.4,
       "est_wheat": 1512.0,
       "corn_exch_ron": 890.9,
-      "fob_corn": 1365.0,
-      "est_corn": 1083.3,
-      "fob_barley": 1482.3,
-      "est_barley": 1324.5,
+      "fob_corn": 1364.2,
+      "est_corn": 1082.7,
+      "fob_barley": 1482.1,
+      "est_barley": 1324.3,
       "oil_exch_ron": 2529.9,
-      "est_sunflower": 2526.4,
+      "est_sunflower": 2527.9,
       "est_rapeseed": 2813.0,
       "brent_usd": 94.07,
       "natgas_usd": 2.92,
@@ -638,13 +638,13 @@
       "fob_wheat": 1667.1,
       "est_wheat": 1452.6,
       "corn_exch_ron": 895.3,
-      "fob_corn": 1371.6,
-      "est_corn": 1088.6,
-      "fob_barley": 1443.8,
-      "est_barley": 1290.1,
+      "fob_corn": 1370.8,
+      "est_corn": 1088.0,
+      "fob_barley": 1443.6,
+      "est_barley": 1289.9,
       "oil_exch_ron": 2560.7,
-      "est_sunflower": 2557.2,
-      "est_rapeseed": 2855.0,
+      "est_sunflower": 2558.7,
+      "est_rapeseed": 2854.9,
       "brent_usd": 96.78,
       "natgas_usd": 2.87,
       "eur_ron": 5.23
@@ -656,12 +656,12 @@
       "fob_wheat": 1619.7,
       "est_wheat": 1411.3,
       "corn_exch_ron": 869.5,
-      "fob_corn": 1332.1,
-      "est_corn": 1057.2,
-      "fob_barley": 1402.6,
-      "est_barley": 1253.3,
+      "fob_corn": 1331.4,
+      "est_corn": 1056.6,
+      "fob_barley": 1402.4,
+      "est_barley": 1253.1,
       "oil_exch_ron": 2474.9,
-      "est_sunflower": 2471.5,
+      "est_sunflower": 2472.9,
       "est_rapeseed": 2733.9,
       "brent_usd": 88.36,
       "natgas_usd": 2.77,
@@ -674,13 +674,13 @@
       "fob_wheat": 1624.7,
       "est_wheat": 1415.6,
       "corn_exch_ron": 865.9,
-      "fob_corn": 1326.6,
-      "est_corn": 1052.8,
-      "fob_barley": 1403.7,
-      "est_barley": 1254.3,
+      "fob_corn": 1325.8,
+      "est_corn": 1052.3,
+      "fob_barley": 1403.5,
+      "est_barley": 1254.1,
       "oil_exch_ron": 2417.1,
-      "est_sunflower": 2413.7,
-      "est_rapeseed": 2691.9,
+      "est_sunflower": 2415.2,
+      "est_rapeseed": 2691.8,
       "brent_usd": 90.74,
       "natgas_usd": 2.72,
       "eur_ron": 5.23
@@ -692,12 +692,12 @@
       "fob_wheat": 1574.8,
       "est_wheat": 1372.1,
       "corn_exch_ron": 851.6,
-      "fob_corn": 1304.6,
-      "est_corn": 1035.4,
-      "fob_barley": 1366.8,
-      "est_barley": 1221.3,
+      "fob_corn": 1303.9,
+      "est_corn": 1034.8,
+      "fob_barley": 1366.6,
+      "est_barley": 1221.1,
       "oil_exch_ron": 2409.4,
-      "est_sunflower": 2406.0,
+      "est_sunflower": 2407.4,
       "est_rapeseed": 2681.6,
       "brent_usd": 90.12,
       "natgas_usd": 2.75,
@@ -710,13 +710,13 @@
       "fob_wheat": 1603.8,
       "est_wheat": 1397.4,
       "corn_exch_ron": 868.0,
-      "fob_corn": 1329.8,
-      "est_corn": 1055.4,
-      "fob_barley": 1392.4,
-      "est_barley": 1244.1,
+      "fob_corn": 1329.1,
+      "est_corn": 1054.8,
+      "fob_barley": 1392.1,
+      "est_barley": 1243.9,
       "oil_exch_ron": 2402.7,
-      "est_sunflower": 2399.4,
-      "est_rapeseed": 2644.2,
+      "est_sunflower": 2400.8,
+      "est_rapeseed": 2644.3,
       "brent_usd": 83.77,
       "natgas_usd": 2.78,
       "eur_ron": 5.24
@@ -728,13 +728,13 @@
       "fob_wheat": 1582.3,
       "est_wheat": 1378.6,
       "corn_exch_ron": 843.8,
-      "fob_corn": 1292.8,
-      "est_corn": 1026.1,
-      "fob_barley": 1367.4,
-      "est_barley": 1221.8,
+      "fob_corn": 1292.1,
+      "est_corn": 1025.5,
+      "fob_barley": 1367.1,
+      "est_barley": 1221.6,
       "oil_exch_ron": 2367.2,
-      "est_sunflower": 2363.9,
-      "est_rapeseed": 2590.0,
+      "est_sunflower": 2365.3,
+      "est_rapeseed": 2590.1,
       "brent_usd": 79.45,
       "natgas_usd": 2.69,
       "eur_ron": 5.24
@@ -746,13 +746,13 @@
       "fob_wheat": 1579.0,
       "est_wheat": 1375.8,
       "corn_exch_ron": 849.8,
-      "fob_corn": 1302.0,
-      "est_corn": 1033.3,
-      "fob_barley": 1368.5,
-      "est_barley": 1222.8,
+      "fob_corn": 1301.2,
+      "est_corn": 1032.7,
+      "fob_barley": 1368.2,
+      "est_barley": 1222.6,
       "oil_exch_ron": 2382.0,
-      "est_sunflower": 2378.7,
-      "est_rapeseed": 2623.9,
+      "est_sunflower": 2380.1,
+      "est_rapeseed": 2624.0,
       "brent_usd": 83.55,
       "natgas_usd": 2.66,
       "eur_ron": 5.25
@@ -764,12 +764,12 @@
       "fob_wheat": 1577.9,
       "est_wheat": 1374.8,
       "corn_exch_ron": 846.7,
-      "fob_corn": 1297.2,
-      "est_corn": 1029.6,
-      "fob_barley": 1366.2,
-      "est_barley": 1220.8,
+      "fob_corn": 1296.5,
+      "est_corn": 1029.0,
+      "fob_barley": 1366.0,
+      "est_barley": 1220.6,
       "oil_exch_ron": 2380.1,
-      "est_sunflower": 2376.8,
+      "est_sunflower": 2378.2,
       "est_rapeseed": 2642.6,
       "brent_usd": 87.72,
       "natgas_usd": 2.79,
@@ -782,12 +782,12 @@
       "fob_wheat": 1605.0,
       "est_wheat": 1398.5,
       "corn_exch_ron": 881.3,
-      "fob_corn": 1350.2,
-      "est_corn": 1071.6,
-      "fob_barley": 1399.8,
-      "est_barley": 1250.8,
+      "fob_corn": 1349.5,
+      "est_corn": 1071.0,
+      "fob_barley": 1399.5,
+      "est_barley": 1250.6,
       "oil_exch_ron": 2389.9,
-      "est_sunflower": 2386.6,
+      "est_sunflower": 2388.0,
       "est_rapeseed": 2657.9,
       "brent_usd": 88.98,
       "natgas_usd": 2.8,
@@ -800,12 +800,12 @@
       "fob_wheat": 1659.1,
       "est_wheat": 1445.6,
       "corn_exch_ron": 885.1,
-      "fob_corn": 1356.1,
-      "est_corn": 1076.2,
-      "fob_barley": 1433.9,
-      "est_barley": 1281.3,
+      "fob_corn": 1355.3,
+      "est_corn": 1075.6,
+      "fob_barley": 1433.7,
+      "est_barley": 1281.1,
       "oil_exch_ron": 2408.4,
-      "est_sunflower": 2405.0,
+      "est_sunflower": 2406.4,
       "est_rapeseed": 2672.8,
       "brent_usd": 88.52,
       "natgas_usd": 2.73,
@@ -818,12 +818,12 @@
       "fob_wheat": 1659.1,
       "est_wheat": 1445.6,
       "corn_exch_ron": 896.7,
-      "fob_corn": 1373.9,
-      "est_corn": 1090.4,
-      "fob_barley": 1439.8,
-      "est_barley": 1286.5,
+      "fob_corn": 1373.1,
+      "est_corn": 1089.8,
+      "fob_barley": 1439.5,
+      "est_barley": 1286.3,
       "oil_exch_ron": 2464.3,
-      "est_sunflower": 2460.8,
+      "est_sunflower": 2462.3,
       "est_rapeseed": 2736.3,
       "brent_usd": 90.87,
       "natgas_usd": 2.69,
@@ -836,12 +836,12 @@
       "fob_wheat": 1675.8,
       "est_wheat": 1460.2,
       "corn_exch_ron": 913.9,
-      "fob_corn": 1400.2,
-      "est_corn": 1111.2,
-      "fob_barley": 1458.4,
-      "est_barley": 1303.1,
+      "fob_corn": 1399.4,
+      "est_corn": 1110.6,
+      "fob_barley": 1458.1,
+      "est_barley": 1302.9,
       "oil_exch_ron": 2512.7,
-      "est_sunflower": 2509.2,
+      "est_sunflower": 2510.7,
       "est_rapeseed": 2785.0,
       "brent_usd": 91.62,
       "natgas_usd": 2.81,
@@ -854,12 +854,12 @@
       "fob_wheat": 1682.1,
       "est_wheat": 1465.6,
       "corn_exch_ron": 936.4,
-      "fob_corn": 1434.7,
-      "est_corn": 1138.6,
-      "fob_barley": 1473.4,
-      "est_barley": 1316.6,
+      "fob_corn": 1433.9,
+      "est_corn": 1138.0,
+      "fob_barley": 1473.2,
+      "est_barley": 1316.4,
       "oil_exch_ron": 2523.1,
-      "est_sunflower": 2519.6,
+      "est_sunflower": 2521.1,
       "est_rapeseed": 2808.3,
       "brent_usd": 94.39,
       "natgas_usd": 2.77,
@@ -872,13 +872,13 @@
       "fob_wheat": 1682.8,
       "est_wheat": 1466.2,
       "corn_exch_ron": 951.5,
-      "fob_corn": 1457.7,
-      "est_corn": 1156.9,
-      "fob_barley": 1481.4,
-      "est_barley": 1323.7,
+      "fob_corn": 1456.9,
+      "est_corn": 1156.3,
+      "fob_barley": 1481.1,
+      "est_barley": 1323.4,
       "oil_exch_ron": 2504.6,
-      "est_sunflower": 2501.1,
-      "est_rapeseed": 2780.2,
+      "est_sunflower": 2502.6,
+      "est_rapeseed": 2780.1,
       "brent_usd": 92.17,
       "natgas_usd": 2.78,
       "eur_ron": 5.25
@@ -890,13 +890,13 @@
       "fob_wheat": 1803.1,
       "est_wheat": 1571.1,
       "corn_exch_ron": 995.0,
-      "fob_corn": 1524.4,
-      "est_corn": 1209.8,
-      "fob_barley": 1575.0,
-      "est_barley": 1407.3,
+      "fob_corn": 1523.5,
+      "est_corn": 1209.1,
+      "fob_barley": 1574.7,
+      "est_barley": 1407.1,
       "oil_exch_ron": 2583.4,
-      "est_sunflower": 2579.8,
-      "est_rapeseed": 2832.1,
+      "est_sunflower": 2581.3,
+      "est_rapeseed": 2832.2,
       "brent_usd": 87.84,
       "natgas_usd": 2.84,
       "eur_ron": 5.25
@@ -908,13 +908,13 @@
       "fob_wheat": 1893.2,
       "est_wheat": 1649.5,
       "corn_exch_ron": 991.1,
-      "fob_corn": 1518.5,
-      "est_corn": 1205.2,
-      "fob_barley": 1626.8,
-      "est_barley": 1453.6,
+      "fob_corn": 1517.7,
+      "est_corn": 1204.5,
+      "fob_barley": 1626.5,
+      "est_barley": 1453.3,
       "oil_exch_ron": 2628.7,
-      "est_sunflower": 2625.0,
-      "est_rapeseed": 2881.4,
+      "est_sunflower": 2626.6,
+      "est_rapeseed": 2881.5,
       "brent_usd": 89.31,
       "natgas_usd": 2.89,
       "eur_ron": 5.25
@@ -926,13 +926,13 @@
       "fob_wheat": 1867.2,
       "est_wheat": 1626.9,
       "corn_exch_ron": 996.9,
-      "fob_corn": 1527.3,
-      "est_corn": 1212.2,
-      "fob_barley": 1614.2,
-      "est_barley": 1442.4,
+      "fob_corn": 1526.5,
+      "est_corn": 1211.5,
+      "fob_barley": 1613.9,
+      "est_barley": 1442.1,
       "oil_exch_ron": 2626.6,
-      "est_sunflower": 2623.0,
-      "est_rapeseed": 2885.3,
+      "est_sunflower": 2624.5,
+      "est_rapeseed": 2885.4,
       "brent_usd": 90.49,
       "natgas_usd": 2.93,
       "eur_ron": 5.25
@@ -944,12 +944,12 @@
       "fob_wheat": 1862.9,
       "est_wheat": 1623.2,
       "corn_exch_ron": 1004.2,
-      "fob_corn": 1538.4,
-      "est_corn": 1221.0,
-      "fob_barley": 1615.3,
-      "est_barley": 1443.3,
+      "fob_corn": 1537.6,
+      "est_corn": 1220.3,
+      "fob_barley": 1615.0,
+      "est_barley": 1443.1,
       "oil_exch_ron": 2681.2,
-      "est_sunflower": 2677.5,
+      "est_sunflower": 2679.1,
       "est_rapeseed": 2961.3,
       "brent_usd": 95.63,
       "natgas_usd": 2.96,
@@ -962,12 +962,12 @@
       "fob_wheat": 1764.0,
       "est_wheat": 1536.9,
       "corn_exch_ron": 989.3,
-      "fob_corn": 1515.6,
-      "est_corn": 1202.9,
-      "fob_barley": 1548.8,
-      "est_barley": 1383.9,
+      "fob_corn": 1514.8,
+      "est_corn": 1202.2,
+      "fob_barley": 1548.5,
+      "est_barley": 1383.7,
       "oil_exch_ron": 2659.7,
-      "est_sunflower": 2656.0,
+      "est_sunflower": 2657.5,
       "est_rapeseed": 2944.5,
       "brent_usd": 96.28,
       "natgas_usd": 2.97,
@@ -980,12 +980,12 @@
       "fob_wheat": 1764.0,
       "est_wheat": 1536.9,
       "corn_exch_ron": 989.3,
-      "fob_corn": 1515.6,
-      "est_corn": 1202.9,
-      "fob_barley": 1548.8,
-      "est_barley": 1383.9,
+      "fob_corn": 1514.8,
+      "est_corn": 1202.2,
+      "fob_barley": 1548.5,
+      "est_barley": 1383.7,
       "oil_exch_ron": 2659.7,
-      "est_sunflower": 2656.0,
+      "est_sunflower": 2657.5,
       "est_rapeseed": 2944.5,
       "brent_usd": 96.28,
       "natgas_usd": 2.97,
@@ -998,13 +998,13 @@
       "fob_wheat": 1755.6,
       "est_wheat": 1529.6,
       "corn_exch_ron": 982.9,
-      "fob_corn": 1505.9,
-      "est_corn": 1195.1,
-      "fob_barley": 1540.6,
-      "est_barley": 1376.6,
+      "fob_corn": 1505.0,
+      "est_corn": 1194.5,
+      "fob_barley": 1540.3,
+      "est_barley": 1376.3,
       "oil_exch_ron": 2667.8,
-      "est_sunflower": 2664.1,
-      "est_rapeseed": 2976.3,
+      "est_sunflower": 2665.7,
+      "est_rapeseed": 2976.2,
       "brent_usd": 101.21,
       "natgas_usd": 2.82,
       "eur_ron": 5.25
@@ -1016,13 +1016,13 @@
       "fob_wheat": 1745.1,
       "est_wheat": 1520.5,
       "corn_exch_ron": 987.7,
-      "fob_corn": 1513.3,
-      "est_corn": 1201.0,
-      "fob_barley": 1536.8,
-      "est_barley": 1373.2,
+      "fob_corn": 1512.4,
+      "est_corn": 1200.3,
+      "fob_barley": 1536.5,
+      "est_barley": 1372.9,
       "oil_exch_ron": 2636.9,
-      "est_sunflower": 2633.3,
-      "est_rapeseed": 2964.3,
+      "est_sunflower": 2634.8,
+      "est_rapeseed": 2964.1,
       "brent_usd": 104.61,
       "natgas_usd": 2.83,
       "eur_ron": 5.25
@@ -1034,13 +1034,13 @@
       "fob_wheat": 1745.1,
       "est_wheat": 1520.5,
       "corn_exch_ron": 991.1,
-      "fob_corn": 1518.5,
-      "est_corn": 1205.2,
-      "fob_barley": 1538.5,
-      "est_barley": 1374.7,
+      "fob_corn": 1517.7,
+      "est_corn": 1204.5,
+      "fob_barley": 1538.2,
+      "est_barley": 1374.5,
       "oil_exch_ron": 2647.2,
-      "est_sunflower": 2643.5,
-      "est_rapeseed": 2979.1,
+      "est_sunflower": 2645.1,
+      "est_rapeseed": 2979.0,
       "brent_usd": 105.68,
       "natgas_usd": 2.9,
       "eur_ron": 5.25
@@ -1052,13 +1052,13 @@
       "fob_wheat": 1807.1,
       "est_wheat": 1574.5,
       "corn_exch_ron": 1036.2,
-      "fob_corn": 1587.5,
-      "est_corn": 1259.9,
-      "fob_barley": 1598.1,
-      "est_barley": 1428.0,
+      "fob_corn": 1586.6,
+      "est_corn": 1259.2,
+      "fob_barley": 1597.8,
+      "est_barley": 1427.7,
       "oil_exch_ron": 2725.0,
-      "est_sunflower": 2721.2,
-      "est_rapeseed": 3052.1,
+      "est_sunflower": 2722.8,
+      "est_rapeseed": 3052.0,
       "brent_usd": 105.83,
       "natgas_usd": 2.89,
       "eur_ron": 5.26
@@ -1070,13 +1070,13 @@
       "fob_wheat": 1766.3,
       "est_wheat": 1539.0,
       "corn_exch_ron": 1023.1,
-      "fob_corn": 1567.4,
-      "est_corn": 1244.0,
-      "fob_barley": 1567.2,
-      "est_barley": 1400.3,
+      "fob_corn": 1566.5,
+      "est_corn": 1243.3,
+      "fob_barley": 1566.9,
+      "est_barley": 1400.1,
       "oil_exch_ron": 2689.9,
-      "est_sunflower": 2686.2,
-      "est_rapeseed": 3009.9,
+      "est_sunflower": 2687.8,
+      "est_rapeseed": 3009.8,
       "brent_usd": 103.87,
       "natgas_usd": 2.91,
       "eur_ron": 5.26
@@ -1088,12 +1088,12 @@
       "fob_wheat": 1797.3,
       "est_wheat": 1566.0,
       "corn_exch_ron": 1053.2,
-      "fob_corn": 1613.5,
-      "est_corn": 1280.6,
-      "fob_barley": 1600.7,
-      "est_barley": 1430.3,
+      "fob_corn": 1612.6,
+      "est_corn": 1279.8,
+      "fob_barley": 1600.5,
+      "est_barley": 1430.1,
       "oil_exch_ron": 2740.5,
-      "est_sunflower": 2736.7,
+      "est_sunflower": 2738.3,
       "est_rapeseed": 3039.5,
       "brent_usd": 100.34,
       "natgas_usd": 2.84,
@@ -1106,12 +1106,12 @@
       "fob_wheat": 1755.4,
       "est_wheat": 1529.5,
       "corn_exch_ron": 1027.9,
-      "fob_corn": 1574.8,
-      "est_corn": 1249.9,
-      "fob_barley": 1563.1,
-      "est_barley": 1396.7,
+      "fob_corn": 1573.9,
+      "est_corn": 1249.2,
+      "fob_barley": 1562.8,
+      "est_barley": 1396.5,
       "oil_exch_ron": 2725.0,
-      "est_sunflower": 2721.2,
+      "est_sunflower": 2722.8,
       "est_rapeseed": 3038.6,
       "brent_usd": 103.08,
       "natgas_usd": 3.02,
@@ -1124,13 +1124,13 @@
       "fob_wheat": 1742.4,
       "est_wheat": 1518.2,
       "corn_exch_ron": 1026.5,
-      "fob_corn": 1572.6,
-      "est_corn": 1248.1,
-      "fob_barley": 1554.7,
-      "est_barley": 1389.2,
+      "fob_corn": 1571.8,
+      "est_corn": 1247.4,
+      "fob_barley": 1554.4,
+      "est_barley": 1388.9,
       "oil_exch_ron": 2727.1,
-      "est_sunflower": 2723.3,
-      "est_rapeseed": 3046.6,
+      "est_sunflower": 2724.9,
+      "est_rapeseed": 3046.5,
       "brent_usd": 104.32,
       "natgas_usd": 3.2,
       "eur_ron": 5.27
@@ -1142,13 +1142,13 @@
       "fob_wheat": 1706.5,
       "est_wheat": 1486.9,
       "corn_exch_ron": 1016.3,
-      "fob_corn": 1557.0,
-      "est_corn": 1235.7,
-      "fob_barley": 1528.1,
-      "est_barley": 1365.4,
+      "fob_corn": 1556.1,
+      "est_corn": 1235.0,
+      "fob_barley": 1527.8,
+      "est_barley": 1365.2,
       "oil_exch_ron": 2663.5,
-      "est_sunflower": 2659.8,
-      "est_rapeseed": 2992.3,
+      "est_sunflower": 2661.4,
+      "est_rapeseed": 2992.2,
       "brent_usd": 105.28,
       "natgas_usd": 3.0,
       "eur_ron": 5.27
@@ -1160,13 +1160,13 @@
       "fob_wheat": 1674.3,
       "est_wheat": 1458.8,
       "corn_exch_ron": 973.1,
-      "fob_corn": 1490.8,
-      "est_corn": 1183.2,
-      "fob_barley": 1487.2,
-      "est_barley": 1328.8,
+      "fob_corn": 1489.9,
+      "est_corn": 1182.5,
+      "fob_barley": 1486.9,
+      "est_barley": 1328.6,
       "oil_exch_ron": 2673.3,
-      "est_sunflower": 2669.6,
-      "est_rapeseed": 2992.8,
+      "est_sunflower": 2671.2,
+      "est_rapeseed": 2992.7,
       "brent_usd": 103.53,
       "natgas_usd": 3.03,
       "eur_ron": 5.27
@@ -1178,13 +1178,13 @@
       "fob_wheat": 1714.7,
       "est_wheat": 1494.1,
       "corn_exch_ron": 980.1,
-      "fob_corn": 1501.5,
-      "est_corn": 1191.7,
-      "fob_barley": 1514.8,
-      "est_barley": 1353.6,
+      "fob_corn": 1500.7,
+      "est_corn": 1191.0,
+      "fob_barley": 1514.5,
+      "est_barley": 1353.3,
       "oil_exch_ron": 2678.0,
-      "est_sunflower": 2674.2,
-      "est_rapeseed": 2990.8,
+      "est_sunflower": 2675.8,
+      "est_rapeseed": 2990.7,
       "brent_usd": 102.25,
       "natgas_usd": 3.04,
       "eur_ron": 5.34
@@ -1196,13 +1196,13 @@
       "fob_wheat": 1737.9,
       "est_wheat": 1514.3,
       "corn_exch_ron": 979.1,
-      "fob_corn": 1500.0,
-      "est_corn": 1190.5,
-      "fob_barley": 1528.2,
-      "est_barley": 1365.5,
+      "fob_corn": 1499.2,
+      "est_corn": 1189.8,
+      "fob_barley": 1527.9,
+      "est_barley": 1365.2,
       "oil_exch_ron": 2683.2,
-      "est_sunflower": 2679.5,
-      "est_rapeseed": 2986.2,
+      "est_sunflower": 2681.0,
+      "est_rapeseed": 2986.1,
       "brent_usd": 100.32,
       "natgas_usd": 3.07,
       "eur_ron": 5.34
@@ -1214,12 +1214,12 @@
       "fob_wheat": 1726.7,
       "est_wheat": 1504.5,
       "corn_exch_ron": 990.3,
-      "fob_corn": 1517.2,
-      "est_corn": 1204.1,
-      "fob_barley": 1527.1,
-      "est_barley": 1364.5,
+      "fob_corn": 1516.3,
+      "est_corn": 1203.4,
+      "fob_barley": 1526.8,
+      "est_barley": 1364.3,
       "oil_exch_ron": 2723.4,
-      "est_sunflower": 2719.6,
+      "est_sunflower": 2721.2,
       "est_rapeseed": 3022.9,
       "brent_usd": 100.2,
       "natgas_usd": 3.2,
@@ -1232,13 +1232,13 @@
       "fob_wheat": 1684.6,
       "est_wheat": 1467.8,
       "corn_exch_ron": 944.6,
-      "fob_corn": 1447.2,
-      "est_corn": 1148.5,
-      "fob_barley": 1479.0,
-      "est_barley": 1321.6,
+      "fob_corn": 1446.4,
+      "est_corn": 1147.9,
+      "fob_barley": 1478.8,
+      "est_barley": 1321.3,
       "oil_exch_ron": 2706.7,
-      "est_sunflower": 2703.0,
-      "est_rapeseed": 3029.7,
+      "est_sunflower": 2704.6,
+      "est_rapeseed": 3029.6,
       "brent_usd": 104.72,
       "natgas_usd": 3.22,
       "eur_ron": 5.34
@@ -1250,13 +1250,13 @@
       "fob_wheat": 1684.6,
       "est_wheat": 1467.8,
       "corn_exch_ron": 949.2,
-      "fob_corn": 1454.3,
-      "est_corn": 1154.2,
-      "fob_barley": 1481.3,
-      "est_barley": 1323.6,
+      "fob_corn": 1453.5,
+      "est_corn": 1153.5,
+      "fob_barley": 1481.1,
+      "est_barley": 1323.4,
       "oil_exch_ron": 2692.8,
-      "est_sunflower": 2689.0,
-      "est_rapeseed": 3026.2,
+      "est_sunflower": 2690.6,
+      "est_rapeseed": 3026.1,
       "brent_usd": 106.65,
       "natgas_usd": 3.17,
       "eur_ron": 5.33
@@ -1268,13 +1268,13 @@
       "fob_wheat": 1687.1,
       "est_wheat": 1469.9,
       "corn_exch_ron": 944.8,
-      "fob_corn": 1447.5,
-      "est_corn": 1148.8,
-      "fob_barley": 1480.6,
-      "est_barley": 1323.0,
+      "fob_corn": 1446.7,
+      "est_corn": 1148.2,
+      "fob_barley": 1480.3,
+      "est_barley": 1322.7,
       "oil_exch_ron": 2670.8,
-      "est_sunflower": 2667.1,
-      "est_rapeseed": 3002.9,
+      "est_sunflower": 2668.7,
+      "est_rapeseed": 3002.8,
       "brent_usd": 106.06,
       "natgas_usd": 3.2,
       "eur_ron": 5.33
@@ -1286,13 +1286,13 @@
       "fob_wheat": 1655.2,
       "est_wheat": 1442.2,
       "corn_exch_ron": 932.1,
-      "fob_corn": 1428.0,
-      "est_corn": 1133.3,
-      "fob_barley": 1455.2,
-      "est_barley": 1300.3,
+      "fob_corn": 1427.2,
+      "est_corn": 1132.7,
+      "fob_barley": 1454.9,
+      "est_barley": 1300.0,
       "oil_exch_ron": 2637.4,
-      "est_sunflower": 2633.7,
-      "est_rapeseed": 2990.5,
+      "est_sunflower": 2635.3,
+      "est_rapeseed": 2990.3,
       "brent_usd": 109.86,
       "natgas_usd": 3.12,
       "eur_ron": 5.33
@@ -1304,13 +1304,13 @@
       "fob_wheat": 1638.9,
       "est_wheat": 1428.0,
       "corn_exch_ron": 916.1,
-      "fob_corn": 1403.4,
-      "est_corn": 1113.8,
-      "fob_barley": 1437.4,
-      "est_barley": 1284.4,
+      "fob_corn": 1402.7,
+      "est_corn": 1113.2,
+      "fob_barley": 1437.2,
+      "est_barley": 1284.2,
       "oil_exch_ron": 2616.3,
-      "est_sunflower": 2612.6,
-      "est_rapeseed": 2969.4,
+      "est_sunflower": 2614.2,
+      "est_rapeseed": 2969.2,
       "brent_usd": 109.55,
       "natgas_usd": 3.06,
       "eur_ron": 5.32
@@ -1322,13 +1322,13 @@
       "fob_wheat": 1574.3,
       "est_wheat": 1371.7,
       "corn_exch_ron": 910.4,
-      "fob_corn": 1394.8,
-      "est_corn": 1107.0,
-      "fob_barley": 1396.1,
-      "est_barley": 1247.5,
+      "fob_corn": 1394.0,
+      "est_corn": 1106.4,
+      "fob_barley": 1395.9,
+      "est_barley": 1247.3,
       "oil_exch_ron": 2603.9,
-      "est_sunflower": 2600.3,
-      "est_rapeseed": 2954.3,
+      "est_sunflower": 2601.8,
+      "est_rapeseed": 2954.1,
       "brent_usd": 108.82,
       "natgas_usd": 2.79,
       "eur_ron": 5.33
@@ -1340,13 +1340,13 @@
       "fob_wheat": 1569.1,
       "est_wheat": 1367.2,
       "corn_exch_ron": 897.9,
-      "fob_corn": 1375.6,
-      "est_corn": 1091.7,
-      "fob_barley": 1386.7,
-      "est_barley": 1239.1,
+      "fob_corn": 1374.8,
+      "est_corn": 1091.1,
+      "fob_barley": 1386.4,
+      "est_barley": 1238.9,
       "oil_exch_ron": 2632.4,
-      "est_sunflower": 2628.7,
-      "est_rapeseed": 3019.6,
+      "est_sunflower": 2630.2,
+      "est_rapeseed": 3019.2,
       "brent_usd": 116.72,
       "natgas_usd": 2.64,
       "eur_ron": 5.34
@@ -1358,13 +1358,13 @@
       "fob_wheat": 1532.1,
       "est_wheat": 1334.9,
       "corn_exch_ron": 883.6,
-      "fob_corn": 1353.7,
-      "est_corn": 1074.3,
-      "fob_barley": 1357.4,
-      "est_barley": 1212.9,
+      "fob_corn": 1352.9,
+      "est_corn": 1073.7,
+      "fob_barley": 1357.2,
+      "est_barley": 1212.7,
       "oil_exch_ron": 2575.3,
-      "est_sunflower": 2571.7,
-      "est_rapeseed": 2952.6,
+      "est_sunflower": 2573.2,
+      "est_rapeseed": 2952.3,
       "brent_usd": 113.88,
       "natgas_usd": 2.7,
       "eur_ron": 5.34
@@ -1376,13 +1376,13 @@
       "fob_wheat": 1518.6,
       "est_wheat": 1323.2,
       "corn_exch_ron": 890.2,
-      "fob_corn": 1363.8,
-      "est_corn": 1082.4,
-      "fob_barley": 1352.7,
-      "est_barley": 1208.7,
+      "fob_corn": 1363.1,
+      "est_corn": 1081.8,
+      "fob_barley": 1352.5,
+      "est_barley": 1208.5,
       "oil_exch_ron": 2560.1,
-      "est_sunflower": 2556.6,
-      "est_rapeseed": 2943.4,
+      "est_sunflower": 2558.1,
+      "est_rapeseed": 2943.1,
       "brent_usd": 114.88,
       "natgas_usd": 2.95,
       "eur_ron": 5.35
@@ -1394,13 +1394,13 @@
       "fob_wheat": 1519.8,
       "est_wheat": 1324.2,
       "corn_exch_ron": 880.9,
-      "fob_corn": 1349.7,
-      "est_corn": 1071.2,
-      "fob_barley": 1348.8,
-      "est_barley": 1205.2,
+      "fob_corn": 1348.9,
+      "est_corn": 1070.6,
+      "fob_barley": 1348.5,
+      "est_barley": 1205.0,
       "oil_exch_ron": 2519.2,
-      "est_sunflower": 2515.7,
-      "est_rapeseed": 2855.7,
+      "est_sunflower": 2517.2,
+      "est_rapeseed": 2855.5,
       "brent_usd": 104.77,
       "natgas_usd": 2.86,
       "eur_ron": 5.33
@@ -1412,12 +1412,12 @@
       "fob_wheat": 1502.6,
       "est_wheat": 1309.2,
       "corn_exch_ron": 874.7,
-      "fob_corn": 1340.1,
-      "est_corn": 1063.6,
-      "fob_barley": 1335.4,
-      "est_barley": 1193.2,
+      "fob_corn": 1339.3,
+      "est_corn": 1063.0,
+      "fob_barley": 1335.1,
+      "est_barley": 1193.0,
       "oil_exch_ron": 2499.9,
-      "est_sunflower": 2496.4,
+      "est_sunflower": 2497.9,
       "est_rapeseed": 2787.8,
       "brent_usd": 94.62,
       "natgas_usd": 2.96,
@@ -1430,13 +1430,13 @@
       "fob_wheat": 1481.6,
       "est_wheat": 1290.9,
       "corn_exch_ron": 867.7,
-      "fob_corn": 1329.3,
-      "est_corn": 1055.0,
-      "fob_barley": 1319.3,
-      "est_barley": 1178.9,
+      "fob_corn": 1328.6,
+      "est_corn": 1054.4,
+      "fob_barley": 1319.1,
+      "est_barley": 1178.7,
       "oil_exch_ron": 2486.3,
-      "est_sunflower": 2482.8,
-      "est_rapeseed": 2793.4,
+      "est_sunflower": 2484.3,
+      "est_rapeseed": 2793.3,
       "brent_usd": 98.32,
       "natgas_usd": 3.0,
       "eur_ron": 5.33
@@ -1448,12 +1448,12 @@
       "fob_wheat": 1488.2,
       "est_wheat": 1296.6,
       "corn_exch_ron": 884.1,
-      "fob_corn": 1354.5,
-      "est_corn": 1075.0,
-      "fob_barley": 1331.5,
-      "est_barley": 1189.8,
+      "fob_corn": 1353.7,
+      "est_corn": 1074.4,
+      "fob_barley": 1331.2,
+      "est_barley": 1189.5,
       "oil_exch_ron": 2565.3,
-      "est_sunflower": 2561.8,
+      "est_sunflower": 2563.3,
       "est_rapeseed": 2833.3,
       "brent_usd": 91.49,
       "natgas_usd": 3.3,
@@ -1466,12 +1466,12 @@
       "fob_wheat": 1466.8,
       "est_wheat": 1278.0,
       "corn_exch_ron": 871.3,
-      "fob_corn": 1334.8,
-      "est_corn": 1059.4,
-      "fob_barley": 1312.3,
-      "est_barley": 1172.6,
+      "fob_corn": 1334.1,
+      "est_corn": 1058.8,
+      "fob_barley": 1312.1,
+      "est_barley": 1172.4,
       "oil_exch_ron": 2570.6,
-      "est_sunflower": 2567.0,
+      "est_sunflower": 2568.5,
       "est_rapeseed": 2859.4,
       "brent_usd": 95.82,
       "natgas_usd": 3.34,
@@ -1484,12 +1484,12 @@
       "fob_wheat": 1473.7,
       "est_wheat": 1284.0,
       "corn_exch_ron": 883.6,
-      "fob_corn": 1353.7,
-      "est_corn": 1074.3,
-      "fob_barley": 1322.6,
-      "est_barley": 1181.8,
+      "fob_corn": 1352.9,
+      "est_corn": 1073.7,
+      "fob_barley": 1322.4,
+      "est_barley": 1181.6,
       "oil_exch_ron": 2574.7,
-      "est_sunflower": 2571.2,
+      "est_sunflower": 2572.7,
       "est_rapeseed": 2846.7,
       "brent_usd": 92.44,
       "natgas_usd": 3.12,
@@ -1502,12 +1502,12 @@
       "fob_wheat": 1431.0,
       "est_wheat": 1246.9,
       "corn_exch_ron": 857.5,
-      "fob_corn": 1313.7,
-      "est_corn": 1042.6,
-      "fob_barley": 1284.1,
-      "est_barley": 1147.4,
+      "fob_corn": 1313.0,
+      "est_corn": 1042.1,
+      "fob_barley": 1283.8,
+      "est_barley": 1147.2,
       "oil_exch_ron": 2549.1,
-      "est_sunflower": 2545.6,
+      "est_sunflower": 2547.1,
       "est_rapeseed": 2820.5,
       "brent_usd": 91.95,
       "natgas_usd": 3.37,
@@ -1520,12 +1520,12 @@
       "fob_wheat": 1441.7,
       "est_wheat": 1256.1,
       "corn_exch_ron": 855.5,
-      "fob_corn": 1310.7,
-      "est_corn": 1040.2,
-      "fob_barley": 1289.4,
-      "est_barley": 1152.2,
+      "fob_corn": 1310.0,
+      "est_corn": 1039.7,
+      "fob_barley": 1289.2,
+      "est_barley": 1152.0,
       "oil_exch_ron": 2557.5,
-      "est_sunflower": 2553.9,
+      "est_sunflower": 2555.4,
       "est_rapeseed": 2831.3,
       "brent_usd": 92.57,
       "natgas_usd": 3.41,
@@ -1538,13 +1538,13 @@
       "fob_wheat": 1430.4,
       "est_wheat": 1246.3,
       "corn_exch_ron": 854.6,
-      "fob_corn": 1309.2,
-      "est_corn": 1039.1,
-      "fob_barley": 1282.2,
-      "est_barley": 1145.7,
+      "fob_corn": 1308.5,
+      "est_corn": 1038.5,
+      "fob_barley": 1282.0,
+      "est_barley": 1145.5,
       "oil_exch_ron": 2585.3,
-      "est_sunflower": 2581.7,
-      "est_rapeseed": 2851.3,
+      "est_sunflower": 2583.2,
+      "est_rapeseed": 2851.4,
       "brent_usd": 91.4,
       "natgas_usd": 3.32,
       "eur_ron": 5.34
@@ -1556,12 +1556,12 @@
       "fob_wheat": 1417.1,
       "est_wheat": 1234.7,
       "corn_exch_ron": 864.3,
-      "fob_corn": 1324.1,
-      "est_corn": 1050.9,
-      "fob_barley": 1279.2,
-      "est_barley": 1143.0,
+      "fob_corn": 1323.4,
+      "est_corn": 1050.3,
+      "fob_barley": 1278.9,
+      "est_barley": 1142.8,
       "oil_exch_ron": 2601.3,
-      "est_sunflower": 2597.7,
+      "est_sunflower": 2599.2,
       "est_rapeseed": 2882.0,
       "brent_usd": 94.61,
       "natgas_usd": 3.27,
@@ -1574,12 +1574,12 @@
       "fob_wheat": 1407.2,
       "est_wheat": 1226.1,
       "corn_exch_ron": 867.3,
-      "fob_corn": 1328.8,
-      "est_corn": 1054.6,
-      "fob_barley": 1274.8,
-      "est_barley": 1139.1,
+      "fob_corn": 1328.0,
+      "est_corn": 1054.0,
+      "fob_barley": 1274.6,
+      "est_barley": 1138.9,
       "oil_exch_ron": 2641.8,
-      "est_sunflower": 2638.1,
+      "est_sunflower": 2639.7,
       "est_rapeseed": 2924.8,
       "brent_usd": 95.66,
       "natgas_usd": 3.38,
@@ -1592,12 +1592,12 @@
       "fob_wheat": 1414.6,
       "est_wheat": 1232.5,
       "corn_exch_ron": 882.4,
-      "fob_corn": 1351.9,
-      "est_corn": 1073.0,
-      "fob_barley": 1286.8,
-      "est_barley": 1149.8,
+      "fob_corn": 1351.2,
+      "est_corn": 1072.4,
+      "fob_barley": 1286.6,
+      "est_barley": 1149.6,
       "oil_exch_ron": 2662.4,
-      "est_sunflower": 2658.7,
+      "est_sunflower": 2660.3,
       "est_rapeseed": 2942.4,
       "brent_usd": 95.33,
       "natgas_usd": 3.55,
@@ -1610,12 +1610,12 @@
       "fob_wheat": 1399.7,
       "est_wheat": 1219.5,
       "corn_exch_ron": 875.2,
-      "fob_corn": 1340.9,
-      "est_corn": 1064.2,
-      "fob_barley": 1274.3,
-      "est_barley": 1138.6,
+      "fob_corn": 1340.2,
+      "est_corn": 1063.6,
+      "fob_barley": 1274.0,
+      "est_barley": 1138.4,
       "oil_exch_ron": 2635.5,
-      "est_sunflower": 2631.8,
+      "est_sunflower": 2633.4,
       "est_rapeseed": 2899.2,
       "brent_usd": 91.63,
       "natgas_usd": 3.58,
@@ -1628,13 +1628,13 @@
       "fob_wheat": 1389.0,
       "est_wheat": 1210.2,
       "corn_exch_ron": 860.4,
-      "fob_corn": 1318.2,
-      "est_corn": 1046.2,
-      "fob_barley": 1260.5,
-      "est_barley": 1126.3,
+      "fob_corn": 1317.5,
+      "est_corn": 1045.6,
+      "fob_barley": 1260.3,
+      "est_barley": 1126.1,
       "oil_exch_ron": 2649.1,
-      "est_sunflower": 2645.4,
-      "est_rapeseed": 2907.5,
+      "est_sunflower": 2647.0,
+      "est_rapeseed": 2907.6,
       "brent_usd": 90.75,
       "natgas_usd": 3.61,
       "eur_ron": 5.34
@@ -1646,13 +1646,13 @@
       "fob_wheat": 1358.2,
       "est_wheat": 1183.4,
       "corn_exch_ron": 850.1,
-      "fob_corn": 1302.4,
-      "est_corn": 1033.7,
-      "fob_barley": 1237.0,
-      "est_barley": 1105.3,
+      "fob_corn": 1301.7,
+      "est_corn": 1033.1,
+      "fob_barley": 1236.7,
+      "est_barley": 1105.1,
       "oil_exch_ron": 2664.8,
-      "est_sunflower": 2661.1,
-      "est_rapeseed": 2919.3,
+      "est_sunflower": 2662.7,
+      "est_rapeseed": 2919.4,
       "brent_usd": 90.18,
       "natgas_usd": 3.97,
       "eur_ron": 5.34
@@ -1664,13 +1664,13 @@
       "fob_wheat": 1327.5,
       "est_wheat": 1156.7,
       "corn_exch_ron": 837.3,
-      "fob_corn": 1282.8,
-      "est_corn": 1018.1,
-      "fob_barley": 1212.2,
-      "est_barley": 1083.2,
+      "fob_corn": 1282.1,
+      "est_corn": 1017.5,
+      "fob_barley": 1212.0,
+      "est_barley": 1083.0,
       "oil_exch_ron": 2627.1,
-      "est_sunflower": 2623.5,
-      "est_rapeseed": 2857.7,
+      "est_sunflower": 2625.0,
+      "est_rapeseed": 2857.9,
       "brent_usd": 84.78,
       "natgas_usd": 3.94,
       "eur_ron": 5.34
@@ -1682,13 +1682,13 @@
       "fob_wheat": 1371.4,
       "est_wheat": 1194.9,
       "corn_exch_ron": 861.9,
-      "fob_corn": 1320.5,
-      "est_corn": 1048.0,
-      "fob_barley": 1250.8,
-      "est_barley": 1117.6,
+      "fob_corn": 1319.8,
+      "est_corn": 1047.5,
+      "fob_barley": 1250.5,
+      "est_barley": 1117.4,
       "oil_exch_ron": 2602.0,
-      "est_sunflower": 2598.4,
-      "est_rapeseed": 2841.2,
+      "est_sunflower": 2599.9,
+      "est_rapeseed": 2841.3,
       "brent_usd": 86.18,
       "natgas_usd": 3.9,
       "eur_ron": 5.34
@@ -1700,13 +1700,13 @@
       "fob_wheat": 1382.1,
       "est_wheat": 1204.2,
       "corn_exch_ron": 868.8,
-      "fob_corn": 1331.1,
-      "est_corn": 1056.4,
-      "fob_barley": 1260.6,
-      "est_barley": 1126.4,
+      "fob_corn": 1330.3,
+      "est_corn": 1055.8,
+      "fob_barley": 1260.3,
+      "est_barley": 1126.2,
       "oil_exch_ron": 2663.3,
-      "est_sunflower": 2659.6,
-      "est_rapeseed": 2917.1,
+      "est_sunflower": 2661.1,
+      "est_rapeseed": 2917.2,
       "brent_usd": 90.02,
       "natgas_usd": 3.57,
       "eur_ron": 5.34
@@ -1718,13 +1718,13 @@
       "fob_wheat": 1374.6,
       "est_wheat": 1197.7,
       "corn_exch_ron": 871.8,
-      "fob_corn": 1335.6,
-      "est_corn": 1060.0,
-      "fob_barley": 1257.6,
-      "est_barley": 1123.7,
+      "fob_corn": 1334.8,
+      "est_corn": 1059.4,
+      "fob_barley": 1257.3,
+      "est_barley": 1123.5,
       "oil_exch_ron": 2655.4,
-      "est_sunflower": 2651.7,
-      "est_rapeseed": 2928.8,
+      "est_sunflower": 2653.3,
+      "est_rapeseed": 2928.9,
       "brent_usd": 93.9,
       "natgas_usd": 3.58,
       "eur_ron": 5.34
@@ -1736,13 +1736,13 @@
       "fob_wheat": 1381.4,
       "est_wheat": 1203.6,
       "corn_exch_ron": 877.7,
-      "fob_corn": 1344.7,
-      "est_corn": 1067.2,
-      "fob_barley": 1264.6,
-      "est_barley": 1130.0,
+      "fob_corn": 1343.9,
+      "est_corn": 1066.6,
+      "fob_barley": 1264.4,
+      "est_barley": 1129.8,
       "oil_exch_ron": 2679.5,
-      "est_sunflower": 2675.8,
-      "est_rapeseed": 2936.0,
+      "est_sunflower": 2677.4,
+      "est_rapeseed": 2936.1,
       "brent_usd": 90.8,
       "natgas_usd": 3.44,
       "eur_ron": 5.34
@@ -1753,15 +1753,15 @@
       "wheat_exch_ron": 989.6,
       "fob_wheat": 1352.0,
       "est_wheat": 1178.0,
-      "corn_exch_ron": 863.5,
+      "corn_exch_ron": 864.0,
       "fob_corn": 1323.0,
       "est_corn": 1050.0,
       "fob_barley": 1240.0,
       "est_barley": 1108.0,
-      "oil_exch_ron": 2634.7,
+      "oil_exch_ron": 2633.1,
       "est_sunflower": 2631.0,
       "est_rapeseed": 2880.0,
-      "brent_usd": 87.89,
+      "brent_usd": 88.16,
       "natgas_usd": 2.74,
       "eur_ron": 5.35
     }
@@ -1810,7 +1810,7 @@
         0.48,
         1.0,
         -0.18,
-        0.24,
+        0.25,
         0.31
       ],
       [
@@ -1826,7 +1826,7 @@
         -0.7,
         -0.47,
         0.14,
-        0.24,
+        0.25,
         0.64,
         1.0,
         -0.65
@@ -1906,69 +1906,76 @@
   },
   "polycrisis": {
     "pillar_scores": {
-      "Geopolitică & Marea Neagră": 37.2,
-      "Energie & Inputuri": 61.9,
-      "Macro & Valutar (EUR/RON)": 60.0,
-      "Climă & Recolte": 58.4,
-      "Logistică & Port Constanța": 69.5,
-      "Politici UE & Comerț": 54.8
+      "Geopolitică & Marea Neagră": 59.8,
+      "Energie & Inputuri": 54.3,
+      "Macro & Valutar (EUR/RON)": 58.6,
+      "Climă & Recolte": 61.7,
+      "Logistică & Port Constanța": 74.5,
+      "Politici UE & Comerț": 56.2
     },
-    "composite": 64.9,
-    "elevated_count": 4,
-    "regime": "Tensiune Ridicată"
+    "composite": 72.8,
+    "elevated_count": 5,
+    "regime": "Critic / Contagiune Activă"
   },
   "forecasts": {
-    "generated_at": "28.12.2026 18:42 UTC",
+    "generated_at": "28.12.2026 21:33 UTC",
     "methodology": "Model hibrid transparent: sentiment știri (agricultură, economie agrară, economie politică RO/UE) ponderat pe sensibilitatea fiecărei culturi + momentum bursier (MA20/MA60) + benzi de volatilitate istorică (±1σ).",
     "pillar_bias": {
-      "Geopolitică & Marea Neagră": 0.0,
-      "Energie & Inputuri": 0.227,
-      "Macro & Valutar (EUR/RON)": 0.223,
-      "Climă & Recolte": 0.2,
-      "Logistică & Port Constanța": 0.329,
-      "Politici UE & Comerț": 0.059
+      "Geopolitică & Marea Neagră": 0.27,
+      "Energie & Inputuri": 0.0,
+      "Macro & Valutar (EUR/RON)": 0.136,
+      "Climă & Recolte": 0.33,
+      "Logistică & Port Constanța": 0.348,
+      "Politici UE & Comerț": 0.061
     },
     "crops": {
       "grau": {
         "id": "grau",
         "name": "Grâu",
-        "spot_est": 950.0,
-        "spot_fob": 950.0,
-        "news_count": 1,
-        "news_bias": 0.077,
+        "spot_est": 1178.0,
+        "spot_fob": 1352.0,
+        "news_count": 2,
+        "news_bias": -0.056,
         "momentum_pct": -7.28,
         "volatility_pct": 26.8,
         "sentiment": "Bearish (Scădere ↓)",
         "horizons": {
           "30d": {
-            "base_pct": -1.02,
-            "bull_pct": 6.48,
-            "bear_pct": -8.52,
-            "base_price": 940.0,
-            "bull_price": 1012.0,
-            "bear_price": 869.0,
-            "fob_base": 940.0
+            "base_pct": -1.63,
+            "bull_pct": 5.87,
+            "bear_pct": -9.13,
+            "base_price": 1159.0,
+            "bull_price": 1247.0,
+            "bear_price": 1070.0,
+            "fob_base": 1330.0
           },
           "90d": {
-            "base_pct": -1.89,
-            "bull_pct": 11.5,
-            "bear_pct": -15.28,
-            "base_price": 932.0,
-            "bull_price": 1059.0,
-            "bear_price": 805.0,
-            "fob_base": 932.0
+            "base_pct": -3.03,
+            "bull_pct": 10.36,
+            "bear_pct": -16.42,
+            "base_price": 1142.0,
+            "bull_price": 1300.0,
+            "bear_price": 985.0,
+            "fob_base": 1311.0
           },
           "180d": {
-            "base_pct": -2.79,
-            "bull_pct": 16.49,
-            "bear_pct": -22.07,
-            "base_price": 923.0,
-            "bull_price": 1107.0,
-            "bear_price": 740.0,
-            "fob_base": 923.0
+            "base_pct": -4.47,
+            "bull_pct": 14.81,
+            "bear_pct": -23.75,
+            "base_price": 1125.0,
+            "bull_price": 1352.0,
+            "bear_price": 898.0,
+            "fob_base": 1292.0
           }
         },
         "drivers": [
+          {
+            "title": "Exporturile americane mai slabe pun presiune pe cotațiile grâului și porumbului",
+            "source": "Agrobiznes RO",
+            "category": "Agricultură RO",
+            "tone": "bearish",
+            "pillar": "Climă & Recolte"
+          },
           {
             "title": "Lovitură pentru porumbul românesc! SUA și Brazilia împing cerealele din România și Ucraina în afara piețelor de export",
             "source": "Agrointeligența",
@@ -1980,13 +1987,6 @@
             "title": "Video / Donald Trump, ultimatum pentru regimul comunist din Cuba: ”Răbdarea noastră are limite. Suntem dispuși să discutăm pentru o perioadă scurtă, dar apoi vom acționa” – Declarațiile integrale",
             "source": "CursDeGuvernare",
             "category": "Economie Politică",
-            "tone": "bullish",
-            "pillar": "Logistică & Port Constanța"
-          },
-          {
-            "title": "Consumul de carne de vită în Argentina a coborât la cel mai redus nivel din ultimele două decenii",
-            "source": "Agrobiznes RO",
-            "category": "Agricultură RO",
             "tone": "bullish",
             "pillar": "Logistică & Port Constanța"
           }
@@ -1995,40 +1995,40 @@
       "orz": {
         "id": "orz",
         "name": "Orz",
-        "spot_est": 850.0,
-        "spot_fob": 850.0,
-        "news_count": 1,
-        "news_bias": 0.079,
+        "spot_est": 1108.0,
+        "spot_fob": 1240.0,
+        "news_count": 2,
+        "news_bias": 0.111,
         "momentum_pct": -7.28,
         "volatility_pct": 26.8,
         "sentiment": "Bearish (Scădere ↓)",
         "horizons": {
           "30d": {
-            "base_pct": -1.01,
-            "bull_pct": 6.49,
-            "bear_pct": -8.51,
-            "base_price": 841.0,
-            "bull_price": 905.0,
-            "bear_price": 778.0,
-            "fob_base": 841.0
+            "base_pct": -0.86,
+            "bull_pct": 6.64,
+            "bear_pct": -8.36,
+            "base_price": 1098.0,
+            "bull_price": 1182.0,
+            "bear_price": 1015.0,
+            "fob_base": 1229.0
           },
           "90d": {
-            "base_pct": -1.88,
-            "bull_pct": 11.51,
-            "bear_pct": -15.27,
-            "base_price": 834.0,
-            "bull_price": 948.0,
-            "bear_price": 720.0,
-            "fob_base": 834.0
+            "base_pct": -1.6,
+            "bull_pct": 11.79,
+            "bear_pct": -14.99,
+            "base_price": 1090.0,
+            "bull_price": 1239.0,
+            "bear_price": 942.0,
+            "fob_base": 1220.0
           },
           "180d": {
-            "base_pct": -2.77,
-            "bull_pct": 16.51,
-            "bear_pct": -22.05,
-            "base_price": 826.0,
-            "bull_price": 990.0,
-            "bear_price": 663.0,
-            "fob_base": 826.0
+            "base_pct": -2.36,
+            "bull_pct": 16.92,
+            "bear_pct": -21.64,
+            "base_price": 1082.0,
+            "bull_price": 1295.0,
+            "bear_price": 868.0,
+            "fob_base": 1211.0
           }
         },
         "drivers": [
@@ -2036,6 +2036,13 @@
             "title": "Lovitură pentru porumbul românesc! SUA și Brazilia împing cerealele din România și Ucraina în afara piețelor de export",
             "source": "Agrointeligența",
             "category": "Agricultură RO",
+            "tone": "neutral",
+            "pillar": "Geopolitică & Marea Neagră"
+          },
+          {
+            "title": "Barley Prices Steady in Black Sea and EU, 22 Dec 2026: EUR 0.128/kg FOB - CMB News",
+            "source": "Google News: Global Grain & Black Sea",
+            "category": "Internațional",
             "tone": "neutral",
             "pillar": "Geopolitică & Marea Neagră"
           },
@@ -2045,56 +2052,56 @@
             "category": "Economie Politică",
             "tone": "bullish",
             "pillar": "Logistică & Port Constanța"
-          },
-          {
-            "title": "Consumul de carne de vită în Argentina a coborât la cel mai redus nivel din ultimele două decenii",
-            "source": "Agrobiznes RO",
-            "category": "Agricultură RO",
-            "tone": "bullish",
-            "pillar": "Logistică & Port Constanța"
           }
         ]
       },
       "porumb": {
         "id": "porumb",
         "name": "Porumb",
-        "spot_est": 950.0,
-        "spot_fob": 950.0,
-        "news_count": 3,
-        "news_bias": 0.084,
+        "spot_est": 1050.0,
+        "spot_fob": 1323.0,
+        "news_count": 2,
+        "news_bias": -0.058,
         "momentum_pct": -2.21,
         "volatility_pct": 21.7,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": -0.03,
-            "bull_pct": 6.06,
-            "bear_pct": -6.12,
-            "base_price": 950.0,
-            "bull_price": 1008.0,
-            "bear_price": 892.0,
-            "fob_base": 950.0
+            "base_pct": -0.69,
+            "bull_pct": 5.4,
+            "bear_pct": -6.78,
+            "base_price": 1043.0,
+            "bull_price": 1107.0,
+            "bear_price": 979.0,
+            "fob_base": 1314.0
           },
           "90d": {
-            "base_pct": -0.06,
-            "bull_pct": 10.81,
-            "bear_pct": -10.93,
-            "base_price": 949.0,
-            "bull_price": 1053.0,
-            "bear_price": 846.0,
-            "fob_base": 949.0
+            "base_pct": -1.27,
+            "bull_pct": 9.6,
+            "bear_pct": -12.14,
+            "base_price": 1037.0,
+            "bull_price": 1151.0,
+            "bear_price": 923.0,
+            "fob_base": 1306.0
           },
           "180d": {
-            "base_pct": -0.09,
-            "bull_pct": 15.57,
-            "bear_pct": -15.75,
-            "base_price": 949.0,
-            "bull_price": 1098.0,
-            "bear_price": 800.0,
-            "fob_base": 949.0
+            "base_pct": -1.88,
+            "bull_pct": 13.77,
+            "bear_pct": -17.53,
+            "base_price": 1030.0,
+            "bull_price": 1195.0,
+            "bear_price": 866.0,
+            "fob_base": 1298.0
           }
         },
         "drivers": [
+          {
+            "title": "Exporturile americane mai slabe pun presiune pe cotațiile grâului și porumbului",
+            "source": "Agrobiznes RO",
+            "category": "Agricultură RO",
+            "tone": "bearish",
+            "pillar": "Climă & Recolte"
+          },
           {
             "title": "Lovitură pentru porumbul românesc! SUA și Brazilia împing cerealele din România și Ucraina în afara piețelor de export",
             "source": "Agrointeligența",
@@ -2103,17 +2110,10 @@
             "pillar": "Geopolitică & Marea Neagră"
           },
           {
-            "title": "Porumb boabe, uruială sau fulgi: cum macini pentru porci, păsări, oi și vaci",
-            "source": "Știri Agricole",
+            "title": "Fragmentarea comerțului agricol mondial ar putea duce la creșterea prețurilor alimentelor",
+            "source": "Agrobiznes RO",
             "category": "Agricultură RO",
-            "tone": "neutral",
-            "pillar": "Climă & Recolte"
-          },
-          {
-            "title": "Florin Ciurdariu: E cel mai prost an din toată agricultura pe care o fac de 30 de ani! Din 2027, porumb doar la irigat",
-            "source": "Revista Ferma",
-            "category": "Agricultură RO",
-            "tone": "neutral",
+            "tone": "bullish",
             "pillar": "Climă & Recolte"
           }
         ]
@@ -2121,50 +2121,43 @@
       "floare": {
         "id": "floare",
         "name": "Floarea-soarelui",
-        "spot_est": 2400.0,
-        "spot_fob": 2400.0,
-        "news_count": 1,
-        "news_bias": 0.074,
-        "momentum_pct": 1.35,
+        "spot_est": 2631.0,
+        "spot_fob": 2631.0,
+        "news_count": 0,
+        "news_bias": 0.231,
+        "momentum_pct": 1.34,
         "volatility_pct": 17.0,
-        "sentiment": "Neutru / Lateral →",
+        "sentiment": "Bullish (Creștere ↑)",
         "horizons": {
           "30d": {
-            "base_pct": 0.6,
-            "bull_pct": 5.36,
-            "bear_pct": -4.16,
-            "base_price": 2414.0,
-            "bull_price": 2529.0,
-            "bear_price": 2300.0,
-            "fob_base": 2414.0
+            "base_pct": 1.32,
+            "bull_pct": 6.08,
+            "bear_pct": -3.44,
+            "base_price": 2666.0,
+            "bull_price": 2791.0,
+            "bear_price": 2540.0,
+            "fob_base": 2666.0
           },
           "90d": {
-            "base_pct": 1.11,
-            "bull_pct": 9.61,
-            "bear_pct": -7.39,
-            "base_price": 2427.0,
-            "bull_price": 2631.0,
-            "bear_price": 2223.0,
-            "fob_base": 2427.0
+            "base_pct": 2.45,
+            "bull_pct": 10.95,
+            "bear_pct": -6.05,
+            "base_price": 2695.0,
+            "bull_price": 2919.0,
+            "bear_price": 2472.0,
+            "fob_base": 2695.0
           },
           "180d": {
-            "base_pct": 1.64,
-            "bull_pct": 13.88,
-            "bear_pct": -10.6,
-            "base_price": 2439.0,
-            "bull_price": 2733.0,
-            "bear_price": 2146.0,
-            "fob_base": 2439.0
+            "base_pct": 3.62,
+            "bull_pct": 15.86,
+            "bear_pct": -8.62,
+            "base_price": 2726.0,
+            "bull_price": 3048.0,
+            "bear_price": 2404.0,
+            "fob_base": 2726.0
           }
         },
         "drivers": [
-          {
-            "title": "Floarea-soarelui, o nouă sursă de materie primă pentru combustibili",
-            "source": "AgroTV România",
-            "category": "Agricultură RO",
-            "tone": "neutral",
-            "pillar": "Climă & Recolte"
-          },
           {
             "title": "Fragmentarea comerțului agricol mondial ar putea duce la creșterea prețurilor alimentelor",
             "source": "Agrobiznes RO",
@@ -2173,51 +2166,58 @@
             "pillar": "Climă & Recolte"
           },
           {
-            "title": "Lovitură pentru porumbul românesc! SUA și Brazilia împing cerealele din România și Ucraina în afara piețelor de export",
-            "source": "Agrointeligența",
-            "category": "Agricultură RO",
-            "tone": "neutral",
+            "title": "Demand for cash jumps in Canada after cyber-attack warning",
+            "source": "BBC Business",
+            "category": "Internațional",
+            "tone": "bullish",
             "pillar": "Geopolitică & Marea Neagră"
+          },
+          {
+            "title": "Cuba, atacată de SUA: Condusă de comuniști de aproape 68 de ani, o țară cu aproximativ jumătate din populația României. Medicii, principala sursă de valută. Aproape trei sferturi dintre hoteluri au fost închise",
+            "source": "Profit.ro",
+            "category": "Economie Agrară",
+            "tone": "bullish",
+            "pillar": "Climă & Recolte"
           }
         ]
       },
       "rapita": {
         "id": "rapita",
         "name": "Rapiță",
-        "spot_est": 2300.0,
-        "spot_fob": 2300.0,
+        "spot_est": 2880.0,
+        "spot_fob": 2880.0,
         "news_count": 0,
-        "news_bias": 0.162,
-        "momentum_pct": 1.35,
+        "news_bias": 0.171,
+        "momentum_pct": 1.34,
         "volatility_pct": 18.0,
         "sentiment": "Bullish (Creștere ↑)",
         "horizons": {
           "30d": {
-            "base_pct": 1.0,
-            "bull_pct": 6.04,
-            "bear_pct": -4.04,
-            "base_price": 2323.0,
-            "bull_price": 2439.0,
-            "bear_price": 2207.0,
-            "fob_base": 2323.0
+            "base_pct": 1.04,
+            "bull_pct": 6.08,
+            "bear_pct": -4.0,
+            "base_price": 2910.0,
+            "bull_price": 3055.0,
+            "bear_price": 2765.0,
+            "fob_base": 2910.0
           },
           "90d": {
-            "base_pct": 1.86,
-            "bull_pct": 10.86,
-            "bear_pct": -7.14,
-            "base_price": 2343.0,
-            "bull_price": 2550.0,
-            "bear_price": 2136.0,
-            "fob_base": 2343.0
+            "base_pct": 1.94,
+            "bull_pct": 10.94,
+            "bear_pct": -7.06,
+            "base_price": 2936.0,
+            "bull_price": 3195.0,
+            "bear_price": 2677.0,
+            "fob_base": 2936.0
           },
           "180d": {
-            "base_pct": 2.74,
-            "bull_pct": 15.7,
-            "bear_pct": -10.22,
-            "base_price": 2363.0,
-            "bull_price": 2661.0,
-            "bear_price": 2065.0,
-            "fob_base": 2363.0
+            "base_pct": 2.86,
+            "bull_pct": 15.82,
+            "bear_pct": -10.1,
+            "base_price": 2962.0,
+            "bull_price": 3336.0,
+            "bear_price": 2589.0,
+            "fob_base": 2962.0
           }
         },
         "drivers": [
@@ -2229,18 +2229,18 @@
             "pillar": "Climă & Recolte"
           },
           {
-            "title": "Plăţi subvenţii APIA pentru motorină şi irigaţii. Fermierii primesc bani înainte de Anul Nou!",
-            "source": "Revista Ferma",
-            "category": "Agricultură RO",
+            "title": "Cuba, atacată de SUA: Condusă de comuniști de aproape 68 de ani, o țară cu aproximativ jumătate din populația României. Medicii, principala sursă de valută. Aproape trei sferturi dintre hoteluri au fost închise",
+            "source": "Profit.ro",
+            "category": "Economie Agrară",
             "tone": "bullish",
-            "pillar": "Energie & Inputuri"
+            "pillar": "Climă & Recolte"
           },
           {
-            "title": "Cum arată formularul pe care ANRE vrea să îl trimită celor 2,3 milioane de români rămași în serviciul universal. AFEER: „Așteptăm cu îngrijorare forma finală a ordinului”",
-            "source": "Economedia",
-            "category": "Economie Agrară",
-            "tone": "neutral",
-            "pillar": "Energie & Inputuri"
+            "title": "Exporturile americane mai slabe pun presiune pe cotațiile grâului și porumbului",
+            "source": "Agrobiznes RO",
+            "category": "Agricultură RO",
+            "tone": "bearish",
+            "pillar": "Climă & Recolte"
           }
         ]
       },
@@ -2250,60 +2250,60 @@
         "spot_est": 200.0,
         "spot_fob": 200.0,
         "news_count": 0,
-        "news_bias": 0.171,
+        "news_bias": 0.139,
         "momentum_pct": 0.0,
         "volatility_pct": 10.0,
-        "sentiment": "Bullish (Creștere ↑)",
+        "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": 0.79,
-            "bull_pct": 3.59,
-            "bear_pct": -2.01,
-            "base_price": 202.0,
+            "base_pct": 0.64,
+            "bull_pct": 3.44,
+            "bear_pct": -2.16,
+            "base_price": 201.0,
             "bull_price": 207.0,
             "bear_price": 196.0,
-            "fob_base": 202.0
+            "fob_base": 201.0
           },
           "90d": {
-            "base_pct": 1.47,
-            "bull_pct": 6.47,
-            "bear_pct": -3.53,
-            "base_price": 203.0,
-            "bull_price": 213.0,
-            "bear_price": 193.0,
-            "fob_base": 203.0
+            "base_pct": 1.19,
+            "bull_pct": 6.19,
+            "bear_pct": -3.81,
+            "base_price": 202.0,
+            "bull_price": 212.0,
+            "bear_price": 192.0,
+            "fob_base": 202.0
           },
           "180d": {
-            "base_pct": 2.17,
-            "bull_pct": 9.37,
-            "bear_pct": -5.03,
+            "base_pct": 1.76,
+            "bull_pct": 8.96,
+            "bear_pct": -5.44,
             "base_price": 204.0,
-            "bull_price": 219.0,
-            "bear_price": 190.0,
+            "bull_price": 218.0,
+            "bear_price": 189.0,
             "fob_base": 204.0
           }
         },
         "drivers": [
           {
-            "title": "Plăţi subvenţii APIA pentru motorină şi irigaţii. Fermierii primesc bani înainte de Anul Nou!",
-            "source": "Revista Ferma",
-            "category": "Agricultură RO",
+            "title": "Atacul SUA asupra Cubei - MESAJUL Ambasadei României la Havana: Nu participați la manifestații! Câți cetățeni români sunt rezidenți în insulă",
+            "source": "Profit.ro",
+            "category": "Economie Agrară",
             "tone": "bullish",
-            "pillar": "Energie & Inputuri"
+            "pillar": "Politici UE & Comerț"
           },
           {
-            "title": "Cum arată formularul pe care ANRE vrea să îl trimită celor 2,3 milioane de români rămași în serviciul universal. AFEER: „Așteptăm cu îngrijorare forma finală a ordinului”",
-            "source": "Economedia",
+            "title": "Ordin MADR ACUM! Bani APIA aprobați pentru fermieri! - AgroInfo",
+            "source": "Google News: Agricultură RO",
+            "category": "Agricultură RO",
+            "tone": "bullish",
+            "pillar": "Politici UE & Comerț"
+          },
+          {
+            "title": "Record absolut în energia verde, România este unul dintre campionii Europei: a instalat 3.000 MW în fotovoltaice și 3.200 MWh în baterii doar în 2026. A intrat în clubul select al piețelor de 10 GW",
+            "source": "Economica.net",
             "category": "Economie Agrară",
             "tone": "neutral",
             "pillar": "Energie & Inputuri"
-          },
-          {
-            "title": "Din câmp, la masa deciziilor din agricultură: Ștefan-Bogdan Popoiu, consilier onorific al ministrului Agriculturii pentru regiunea Sud-Est",
-            "source": "Agrointeligența",
-            "category": "Agricultură RO",
-            "tone": "neutral",
-            "pillar": "Politici UE & Comerț"
           }
         ]
       },
@@ -2313,37 +2313,37 @@
         "spot_est": 1300.0,
         "spot_fob": 1300.0,
         "news_count": 0,
-        "news_bias": 0.173,
+        "news_bias": 0.196,
         "momentum_pct": 0.0,
         "volatility_pct": 12.0,
         "sentiment": "Bullish (Creștere ↑)",
         "horizons": {
           "30d": {
-            "base_pct": 0.8,
-            "bull_pct": 4.16,
-            "bear_pct": -2.56,
-            "base_price": 1310.0,
-            "bull_price": 1354.0,
-            "bear_price": 1267.0,
-            "fob_base": 1310.0
+            "base_pct": 0.91,
+            "bull_pct": 4.27,
+            "bear_pct": -2.45,
+            "base_price": 1312.0,
+            "bull_price": 1356.0,
+            "bear_price": 1268.0,
+            "fob_base": 1312.0
           },
           "90d": {
-            "base_pct": 1.48,
-            "bull_pct": 7.48,
-            "bear_pct": -4.52,
-            "base_price": 1319.0,
-            "bull_price": 1397.0,
-            "bear_price": 1241.0,
-            "fob_base": 1319.0
+            "base_pct": 1.68,
+            "bull_pct": 7.68,
+            "bear_pct": -4.32,
+            "base_price": 1322.0,
+            "bull_price": 1400.0,
+            "bear_price": 1244.0,
+            "fob_base": 1322.0
           },
           "180d": {
-            "base_pct": 2.18,
-            "bull_pct": 10.82,
-            "bear_pct": -6.46,
-            "base_price": 1328.0,
-            "bull_price": 1441.0,
-            "bear_price": 1216.0,
-            "fob_base": 1328.0
+            "base_pct": 2.48,
+            "bull_pct": 11.12,
+            "bear_pct": -6.16,
+            "base_price": 1332.0,
+            "bull_price": 1445.0,
+            "bear_price": 1220.0,
+            "fob_base": 1332.0
           }
         },
         "drivers": [
@@ -2355,18 +2355,18 @@
             "pillar": "Climă & Recolte"
           },
           {
-            "title": "Măceșul, aronia și goji în grădină: distanțe, tăiere, recoltare și cum folosești fructele",
-            "source": "Știri Agricole",
-            "category": "Agricultură RO",
-            "tone": "neutral",
-            "pillar": "Climă & Recolte"
+            "title": "Atacul SUA asupra Cubei - MESAJUL Ambasadei României la Havana: Nu participați la manifestații! Câți cetățeni români sunt rezidenți în insulă",
+            "source": "Profit.ro",
+            "category": "Economie Agrară",
+            "tone": "bullish",
+            "pillar": "Politici UE & Comerț"
           },
           {
-            "title": "Din câmp, la masa deciziilor din agricultură: Ștefan-Bogdan Popoiu, consilier onorific al ministrului Agriculturii pentru regiunea Sud-Est",
-            "source": "Agrointeligența",
-            "category": "Agricultură RO",
-            "tone": "neutral",
-            "pillar": "Politici UE & Comerț"
+            "title": "Cuba, atacată de SUA: Condusă de comuniști de aproape 68 de ani, o țară cu aproximativ jumătate din populația României. Medicii, principala sursă de valută. Aproape trei sferturi dintre hoteluri au fost închise",
+            "source": "Profit.ro",
+            "category": "Economie Agrară",
+            "tone": "bullish",
+            "pillar": "Climă & Recolte"
           }
         ]
       },
@@ -2375,48 +2375,41 @@
         "name": "Cartof",
         "spot_est": 900.0,
         "spot_fob": 900.0,
-        "news_count": 1,
-        "news_bias": 0.085,
+        "news_count": 0,
+        "news_bias": 0.177,
         "momentum_pct": 0.0,
         "volatility_pct": 19.0,
-        "sentiment": "Neutru / Lateral →",
+        "sentiment": "Bullish (Creștere ↑)",
         "horizons": {
           "30d": {
-            "base_pct": 0.39,
-            "bull_pct": 5.71,
-            "bear_pct": -4.93,
-            "base_price": 904.0,
-            "bull_price": 951.0,
-            "bear_price": 856.0,
-            "fob_base": 904.0
-          },
-          "90d": {
-            "base_pct": 0.73,
-            "bull_pct": 10.23,
-            "bear_pct": -8.77,
+            "base_pct": 0.82,
+            "bull_pct": 6.14,
+            "bear_pct": -4.5,
             "base_price": 907.0,
-            "bull_price": 992.0,
-            "bear_price": 821.0,
+            "bull_price": 955.0,
+            "bear_price": 860.0,
             "fob_base": 907.0
           },
+          "90d": {
+            "base_pct": 1.51,
+            "bull_pct": 11.01,
+            "bear_pct": -7.99,
+            "base_price": 914.0,
+            "bull_price": 999.0,
+            "bear_price": 828.0,
+            "fob_base": 914.0
+          },
           "180d": {
-            "base_pct": 1.07,
-            "bull_pct": 14.75,
-            "bear_pct": -12.61,
-            "base_price": 910.0,
-            "bull_price": 1033.0,
-            "bear_price": 787.0,
-            "fob_base": 910.0
+            "base_pct": 2.23,
+            "bull_pct": 15.91,
+            "bear_pct": -11.45,
+            "base_price": 920.0,
+            "bull_price": 1043.0,
+            "bear_price": 797.0,
+            "fob_base": 920.0
           }
         },
         "drivers": [
-          {
-            "title": "Solar de legume: dimensiuni, arcade, folie și cum calculezi costul pe mp, cu exemplu pe 180 mp",
-            "source": "Știri Agricole",
-            "category": "Agricultură RO",
-            "tone": "neutral",
-            "pillar": "Politici UE & Comerț"
-          },
           {
             "title": "Fragmentarea comerțului agricol mondial ar putea duce la creșterea prețurilor alimentelor",
             "source": "Agrobiznes RO",
@@ -2425,17 +2418,349 @@
             "pillar": "Climă & Recolte"
           },
           {
-            "title": "Plăţi subvenţii APIA pentru motorină şi irigaţii. Fermierii primesc bani înainte de Anul Nou!",
-            "source": "Revista Ferma",
-            "category": "Agricultură RO",
+            "title": "Cuba, atacată de SUA: Condusă de comuniști de aproape 68 de ani, o țară cu aproximativ jumătate din populația României. Medicii, principala sursă de valută. Aproape trei sferturi dintre hoteluri au fost închise",
+            "source": "Profit.ro",
+            "category": "Economie Agrară",
             "tone": "bullish",
-            "pillar": "Energie & Inputuri"
+            "pillar": "Climă & Recolte"
+          },
+          {
+            "title": "Exporturile americane mai slabe pun presiune pe cotațiile grâului și porumbului",
+            "source": "Agrobiznes RO",
+            "category": "Agricultură RO",
+            "tone": "bearish",
+            "pillar": "Climă & Recolte"
           }
         ]
       }
     }
   },
   "news": [
+    {
+      "source": "G4Media Economie",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Guvernul a alocat sume suplimentare pentru mai multe unităţi administrativ-teritoriale din Fondul de rezervă bugetară, în mare parte în vederea finanţării unor cheltuieli curente şi de capital",
+      "summary": "Guvernul a decis, luni, alocarea mai multor sume, din Fondul de rezervă bugetară, pentru judeţele Ilfov, Braşov, Suceava, pentru municipiile Giurgiu, Brad, Râmnicu Vâlcea, Râmnicu Sărat, precum şi pentru oraşul Târgu Buj...",
+      "link": "https://www.g4media.ro/guvernul-a-alocat-sume-suplimentare-pentru-mai-multe-unitati-administrativ-teritoriale-din-fondul-de-rezerva-bugetara-in-mare-parte-in-vederea-finantarii-unor-cheltuieli-curente-si-de-capital.html",
+      "published": "28.12.2026 21:14",
+      "published_ts": 1798492440,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "G4Media Economie",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Guvernul a aprobat plata contribuţiei de 3 milioane de dolari pentru Muzeul Victimelor Comunismului din Washington DC",
+      "summary": "Guvernul PSD &#8211; Luca Niculescu a aprobat, luni, plata contribuţiei financiare voluntare a României pentru Muzeul Victimelor Comunismului din Washington D.C., în cuantum de 3 milioane de dolari, relatează Agerpres. P...",
+      "link": "https://www.g4media.ro/guvernul-a-aprobat-plata-contributiei-de-3-milioane-de-dolari-pentru-muzeul-victimelor-comunismului-din-washington-dc.html",
+      "published": "28.12.2026 20:52",
+      "published_ts": 1798491161,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Economica.net",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Record absolut în energia verde, România este unul dintre campionii Europei: a instalat 3.000 MW în fotovoltaice și 3.200 MWh în baterii doar în 2026. A intrat în clubul select al piețelor de 10 GW",
+      "summary": "În România s-au instalat în 2026 circa 3.000 MW în fotovoltaice și 3.200 MWh în baterii de stocare a energiei, ceea ce face ca țara noastră să depășească ținta stabilită pentru 2030 pentru energia solară. Este al patrule...",
+      "link": "https://www.economica.net/record-absolut-in-energia-verde-romania-este-unul-dintre-campionii-europei-a-instalat-3-000-mw-in-fotovoltaice-si-3-200-mwh-in-baterii-doar-in-2026-a-intrat-in-clubul-select-al-pietelor-de-10-gw_1008553.html",
+      "published": "28.12.2026 20:14",
+      "published_ts": 1798488880,
+      "pillar": "Energie & Inputuri",
+      "pillars_all": [
+        "Energie & Inputuri",
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Economica.net",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Vești proaste dinspre Banca Națională. Cresc ratele pentru majoritatea românilor. De această dată, majorarea IRCC se va simți în buzunare",
+      "summary": "Românii cu credite în lei cu dobândă variabilă, calculată în funcție de IRCC, vor plăti rate ușor mai mari începând cu 1 ianuarie 2027. Indicele de referință pentru creditele consumatorilor va crește de la 5,57% la 5,61%...",
+      "link": "https://www.economica.net/vesti-proaste-dinspre-banca-nationala-cresc-ratele-pentru-majoritatea-romanilor-de-aceasta-data-majorarea-ircc-se-va-simti-in-buzunare_1007719.html",
+      "published": "28.12.2026 20:12",
+      "published_ts": 1798488722,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 92
+    },
+    {
+      "source": "Economica.net",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Guvernul a suplimentat bugetele a cinci ministere din Fondul de rezervă",
+      "summary": "Guvernul a decis, în şedinţa extraordinară de luni, suplimentarea bugetelor ministerelor Dezvoltării, Investiţiilor şi Proiectelor Europene, Mediului, Finanţelor şi Afacerilor Externe, din Fondul de rezervă bugetară la d...",
+      "link": "https://www.economica.net/guvernul-a-suplimentat-bugetele-a-cinci-ministere-din-fondul-de-rezerva_1008890.html",
+      "published": "28.12.2026 19:59",
+      "published_ts": 1798487951,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "G4Media Economie",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "În vârstă de 52 de ani, actrița Hilary Swank a născut al treilea copil",
+      "summary": "Actriţa americană Hilary Swank, câştigătoare a două premii Oscar, a dezvăluit pe Instagram, în ziua de Crăciun, că a devenit mamă pentru a treia oară, a anunţat duminică revista The Hollywood Reporter conorm Agerpres. &#...",
+      "link": "https://www.g4media.ro/in-varsta-de-52-de-ani-actrita-hilary-swank-a-nascut-al-treilea-copil.html",
+      "published": "28.12.2026 19:54",
+      "published_ts": 1798487680,
+      "pillar": "Logistică & Port Constanța",
+      "pillars_all": [
+        "Logistică & Port Constanța"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "G4Media Economie",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Guvernul a aprobat contribuţia voluntară a României la mecanismul „Prioritised Ukraine Requirement List”, cu 300 milioane de lei / Programul vizează achiziţia de sisteme de armament şi muniţii critice direct din SUA",
+      "summary": "Guvernul a aprobat, luni, contribuţia voluntară a României la mecanismul Prioritised Ukraine Requirement List (PURL), în cuantum de 300 de milioane de lei, relatează Agerpres. &#8222;România continuă să participe la meca...",
+      "link": "https://www.g4media.ro/guvernul-a-aprobat-contributia-voluntara-a-romaniei-la-mecanismul-prioritised-ukraine-requirement-list-cu-300-milioane-de-lei-programul-vizeaza-achizitia-de-sisteme-de-armament-si.html",
+      "published": "28.12.2026 19:44",
+      "published_ts": 1798487062,
+      "pillar": "Geopolitică & Marea Neagră",
+      "pillars_all": [
+        "Geopolitică & Marea Neagră",
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Profit.ro",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Bursa sare cu 2% la intrarea în linie dreaptă pentru închiderea anului 2026. Indicele BET ajunge la un nivel pe care nu l-a mai înregistrat din august GRAFIC",
+      "summary": "Pe o lichiditate cu puțin peste echivalentul a 10 milioane euro, indicele celor mai lichide acțiuni românești a urcat la cel mai ridicat nivel din ultimele 4 luni.",
+      "link": "https://www.profit.ro/povesti-cu-profit/financiar/piata-de-capital/bursa-sare-cu-2-la-intrarea-in-linie-dreapta-pentru-inchiderea-anului-2026-indicele-bet-ajunge-la-un-nivel-pe-care-nu-l-a-mai-inregistrat-din-august-grafic-23096788?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "published": "28.12.2026 19:30",
+      "published_ts": 1798486200,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Profit.ro",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Atacul SUA asupra Cubei - MESAJUL Ambasadei României la Havana: Nu participați la manifestații! Câți cetățeni români sunt rezidenți în insulă",
+      "summary": "În contextul actualei situații de securitate din Republica Cuba, la nivelul Ambasadei României la Havana nu au fost înregistrate, până la acest moment, solicitări de asistență consulară din partea cetățenilor români, a t...",
+      "link": "https://www.profit.ro/stiri/politic/atacul-sua-asupra-cubei-mesajul-ambasadei-romaniei-la-havana-nu-participati-la-manifestatii-cati-cetateni-romani-sunt-rezidenti-in-insula-23096765?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "published": "28.12.2026 19:22",
+      "published_ts": 1798485720,
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 68
+    },
+    {
+      "source": "Profit.ro",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Grecia reduce taxele în 2027. Familiile cu trei copii nu vor mai plăti impozit pentru venituri de până la 20.000 de euro. Ce face România",
+      "summary": "Grecia începe anul 2027 cu un pachet de reduceri de taxe pentru populație și companii, diminuează contribuțiile sociale ale salariaților și majorează din nou salariul minim. Măsurile sunt adoptate în condițiile în care s...",
+      "link": "https://www.profit.ro/povesti-cu-profit/vecini/grecia-reduce-taxele-in-2027-familiile-cu-trei-copii-nu-vor-mai-plati-impozit-pentru-venituri-de-pana-la-20-000-de-euro-ce-face-romania-23096603?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "published": "28.12.2026 19:14",
+      "published_ts": 1798485240,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)",
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune scădere preț ↓",
+      "tone": "bearish",
+      "severity": 63
+    },
+    {
+      "source": "Profit.ro",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Cuba, atacată de SUA: Condusă de comuniști de aproape 68 de ani, o țară cu aproximativ jumătate din populația României. Medicii, principala sursă de valută. Aproape trei sferturi dintre hoteluri au fost închise",
+      "summary": "Cuba are o economie care, până la sfârșitul acestui an, va fi pierdut aproximativ un sfert din dimensiunea pe care o avea înaintea pandemiei, o populație care s-a redus cu 14% în doar cinci ani și o producție internă de ...",
+      "link": "https://www.profit.ro/stiri/politic/cuba-atacata-sua-condusa-comunisti-aproape-68-ani-tara-aproximativ-jumatate-populatia-romaniei-medicii-principala-sursa-valuta-aproape-trei-sferturi-dintre-hoteluri-au-inchise-23096444?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "published": "28.12.2026 19:06",
+      "published_ts": 1798484760,
+      "pillar": "Climă & Recolte",
+      "pillars_all": [
+        "Climă & Recolte"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 68
+    },
+    {
+      "source": "G4Media Economie",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "Disney este primul studio care a depăşit pragul de 6 miliarde de dolari în box-office-ul global din 2026",
+      "summary": "Studioul hollywoodian Disney a atins o bornă importantă în box-office înainte de sfârşitul anului 2026, pe măsură ce filmul &#8222;Avengers: Doomsday îşi continuă dominaţia în America de Nord şi în alte părţi ale lumii, ...",
+      "link": "https://www.g4media.ro/disney-este-primul-studio-care-a-depasit-pragul-de-6-miliarde-de-dolari-in-box-office-ul-global-din-2026.html",
+      "published": "28.12.2026 19:01",
+      "published_ts": 1798484506,
+      "pillar": "Logistică & Port Constanța",
+      "pillars_all": [
+        "Logistică & Port Constanța",
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Profit.ro",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "DECIZII România contribuie la apărarea Ucrainei cu 450 milioane lei, din care două treimi pentru achiziții militare de la SUA",
+      "summary": "Guvernul a aprobat, prin 2 hotărâri, ca statul român să contribuie în total cu 450 milioane lei la apărarea Ucrainei, aflată în continuare sub agresiunea militară a Rusiei.",
+      "link": "https://www.profit.ro/stiri/politic/decizii-romania-contribuie-la-apararea-ucrainei-cu-450-milioane-lei-din-care-doua-treimi-pentru-achizitii-militare-de-la-sua-23096687?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "published": "28.12.2026 19:00",
+      "published_ts": 1798484400,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Economica.net",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Trump spune că Rubio va avea discuții cu liderii cubanezi și dacă aceștia nu dau „răspunsurile corecte, atunci nu ne vom opri aici”",
+      "summary": "Preşedintele american Donald Trump a susţinut luni că atacul din cursul dimineţii asupra unor instalaţii militare cubaneze a eliminat nucleul programului de drone al Cubei, dar nu a exclus posibilitatea \"de a merge până ...",
+      "link": "https://www.economica.net/trump-spune-ca-rubio-va-avea-discutii-cu-liderii-cubanezi-si-daca-acestia-nu-dau-raspunsurile-corecte-atunci-nu-ne-vom-opri-aici_1008876.html",
+      "published": "28.12.2026 18:55",
+      "published_ts": 1798484118,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 80
+    },
+    {
+      "source": "Profit.ro",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "DOCUMENT Veți primi acasă, trimestrial, un formular pentru cele mai bune oferte la energie dacă ați rămas clienți în serviciul universal",
+      "summary": "Clienții casnici rămași în regimul de serviciu universal la energie vor primi, începând cu primul trimestru 2027, un formular prin care furnizorii vor fi obligați să le prezinte cea mai avantajoasă ofertă concurențială d...",
+      "link": "https://www.profit.ro/insider/energie/document-veti-primi-acasa-trimestrial-un-formular-pentru-cele-mai-bune-oferte-la-energie-daca-ati-ramas-clienti-in-serviciul-universal-23096704?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "published": "28.12.2026 18:55",
+      "published_ts": 1798484100,
+      "pillar": "Energie & Inputuri",
+      "pillars_all": [
+        "Energie & Inputuri"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Economica.net",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Guvernul alocă 300 de milioane de lei pentru arme destinate Ucrainei",
+      "summary": "Guvernul a aprobat luni, în ședință extraordinară, o contribuție de 300 de milioane de lei la mecanismul NATO de achiziție de armament pentru Ucraina și alocări de peste 1,7 miliarde de lei din Fondul de rezervă pentru m...",
+      "link": "https://www.economica.net/guvernul-aloca-300-de-milioane-de-lei-pentru-arme-destinate-ucrainei_1008877.html",
+      "published": "28.12.2026 18:54",
+      "published_ts": 1798484086,
+      "pillar": "Geopolitică & Marea Neagră",
+      "pillars_all": [
+        "Geopolitică & Marea Neagră",
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
     {
       "source": "G4Media Economie",
       "scope": "Național",
@@ -2455,108 +2780,6 @@
       "signal": "Presiune creștere preț ↑",
       "tone": "bullish",
       "severity": 68
-    },
-    {
-      "source": "Profit.ro",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "ULTIMA ORĂ Guvernul sparge pușculița înainte de Anul Nou. Alte 1,72 miliarde lei transferate din Fondul de rezervă pe final de an. Plus 56 milioane euro pentru Ucraina și 3 milioane dolari pentru Muzeul Holocaustului din Washington",
-      "summary": "Guvernul a alocat, într-o ședință extraordinară, peste 1,72 miliarde lei din Fondul de rezervă bugetară, sume din care vor fi plătite salarii câștigate în instanță de către magistrați, proiecte din programul Anghel Salig...",
-      "link": "https://www.profit.ro/stiri/politic/ultima-ora-guvernul-sparge-pusculita-inainte-anul-1-72-miliarde-lei-transferate-fondul-rezerva-final-an-plus-56-milioane-euro-ucraina-3-milioane-dolari-muzeul-holocaustului-washington-23096466?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "published": "28.12.2026 18:38",
-      "published_ts": 1798483080,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)",
-        "Geopolitică & Marea Neagră"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Profit.ro",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Rechemare dintr-un motiv ridicol pentru Ford Courier. Portbagajul poate cădea în capul pasagerilor",
-      "summary": "Unul dintre modelele fabricate de Ford Otosan la Craiova va fi rechemat în service pentru remedierea unei probleme care ține de calitatea amortizoarelor hayonului. Mașina are două versiuni, de marfă și de pasageri, dar p...",
-      "link": "https://www.profit.ro/povesti-cu-profit/auto-transporturi/rechemare-dintr-un-motiv-ridicol-pentru-ford-courier-portbagajul-poate-cadea-in-capul-pasagerilor-23095304?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "published": "28.12.2026 18:32",
-      "published_ts": 1798482720,
-      "pillar": "Logistică & Port Constanța",
-      "pillars_all": [
-        "Logistică & Port Constanța"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Economica.net",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Bursa de la București a închis în creștere ședința de tranzacționare de luni. Rulajul a sărit de 85 de milioane de lei",
-      "summary": "Bursa de Valori Bucureşti (BVB) a închis în creştere pe majoritatea indicilor şedinţa de luni, iar valoarea totală a tranzacţiilor s-a cifrat la 85,64 de milioane de lei (16 milioane de euro), transmite Agerpres.",
-      "link": "https://www.economica.net/bursa-de-la-bucuresti-a-inchis-in-crestere-sedinta-de-tranzactionare-de-luni-rulajul-a-sarit-de-85-de-milioane-de-lei_1008874.html",
-      "published": "28.12.2026 18:29",
-      "published_ts": 1798482564,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 80
-    },
-    {
-      "source": "Profit.ro",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "MESAJ GRAFIC de la Casa Albă: Trump pretinde că atacul SUA asupra Cubei protejează și aprovizionarea cu gaze a Europei",
-      "summary": "Un procent de 94% din exporturile americane de gaze naturale lichefiate (LNG) provenite de la facilitățile de profil ale SUA de pe Coasta Golfului și transportate cu vase specializate trec pe lângă Cuba, arată Casa Albă,...",
-      "link": "https://www.profit.ro/stiri/politic/mesaj-grafic-de-la-casa-alba-trump-pretinde-ca-atacul-sua-asupra-cubei-protejeaza-si-aprovizionarea-cu-gaze-a-europei-23096503?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "published": "28.12.2026 18:28",
-      "published_ts": 1798482480,
-      "pillar": "Logistică & Port Constanța",
-      "pillars_all": [
-        "Logistică & Port Constanța",
-        "Energie & Inputuri"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 68
-    },
-    {
-      "source": "Profit.ro",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Digi a încheiat contracte de peste 164 milioane euro pentru proiecte energetice. Țintește independența",
-      "summary": "Conglomeratul telecom Digi Communications a anunțat că, în T4 2026, a încheiat contracte însumate de peste 164 milioane euro pentru proiecte energetice.",
-      "link": "https://www.profit.ro/povesti-cu-profit/energie/digi-a-incheiat-contracte-de-peste-164-milioane-euro-pentru-proiecte-energetice-tinteste-independenta-23096245?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "published": "28.12.2026 18:26",
-      "published_ts": 1798482360,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
     },
     {
       "source": "Economedia",
@@ -2590,47 +2813,6 @@
       "pillar": "Energie & Inputuri",
       "pillars_all": [
         "Energie & Inputuri"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Profit.ro",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Taxele și impozitele locale de anul viitor în marile orașe. Primarii evită majorarea, cresc în schimb alte taxe mai mici LISTA",
-      "summary": "Marile primării din țară nu au anunțat încă nicio majorare a impozitelor locale în 2027, cresc în schimb alte taxe.",
-      "link": "https://www.profit.ro/taxe-si-consultanta/taxele-si-impozitele-locale-de-anul-viitor-in-marile-orase-primarii-evita-majorarea-cresc-in-schimb-alte-taxe-mai-mici-lista-23095596?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "published": "28.12.2026 18:00",
-      "published_ts": 1798480800,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 68
-    },
-    {
-      "source": "G4Media Economie",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "Regele Spaniei a început consultările pentru formarea noului guvern",
-      "summary": "Regele spaniol Felipe al VI-lea a început luni consultări privind formarea unui nou guvern, la o lună după înfrângerea în alegeri a fostului premier socialist Pedro Sanchez, relatează Agerpres. La reşedinţa sa din Palatu...",
-      "link": "https://www.g4media.ro/regele-spaniei-a-inceput-consultarile-pentru-formarea-noului-guvern.html",
-      "published": "28.12.2026 17:56",
-      "published_ts": 1798480570,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)",
-        "Politici UE & Comerț"
       ],
       "crops": [
         "all"
@@ -2684,47 +2866,6 @@
       "severity": 40
     },
     {
-      "source": "Revista Ferma",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Plăţi subvenţii APIA pentru motorină şi irigaţii. Fermierii primesc bani înainte de Anul Nou!",
-      "summary": "Plăţi subvenţii APIA pentru motorină şi irigaţii. Fermierii primesc bani înainte de Anul Nou! Plăţi de peste 195 de milioane de lei pentru fermierii români la sfârşit de an: bani pentru motorină și energie [&#8230;] Plăţ...",
-      "link": "https://revista-ferma.ro/plati-subventii-apia-pentru-motorina-si-irigatii-fermierii-primesc-bani-inainte-de-anul-nou/",
-      "published": "28.12.2026 17:35",
-      "published_ts": 1798479326,
-      "pillar": "Energie & Inputuri",
-      "pillars_all": [
-        "Energie & Inputuri",
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 68
-    },
-    {
-      "source": "Economica.net",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Cuba dezminte că ar fi purtat discuții cu SUA înainte, în timpul sau după atacul asupra sa. Havana cere reunirea de urgență a Consiliului de Securitate al ONU",
-      "summary": "Ministrul cubanez al Afacerilor Externe Bruno Rodriguez a afirmat luni că guvernul său nu a avut niciun contact cu Washingtonul \"înainte, în timpul sau după\" loviturile lansate de armata americană asupra unor instalaţii ...",
-      "link": "https://www.economica.net/cuba-dezminte-ca-ar-fi-purtat-discutii-cu-sua-inainte-in-timpul-sau-dupa-atacul-asupra-sa-havana-cere-reunirea-de-urgenta-a-consiliului-de-securitate-al-onu_1008868.html",
-      "published": "28.12.2026 17:25",
-      "published_ts": 1798478759,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 80
-    },
-    {
       "source": "CursDeGuvernare",
       "scope": "Național",
       "category": "Economie Politică",
@@ -2735,27 +2876,6 @@
       "published_ts": 1798477388,
       "pillar": "Macro & Valutar (EUR/RON)",
       "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Economica.net",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Alexandru Nazare, după ce România a încasat 4,19 miliarde de euro din PNRR: Încasarea fondurilor europene permite acoperirea cheltuielilor statului şi reduce presiunea asupra finanţelor publice",
-      "summary": "Încasarea fondurilor europene permite acoperirea unor cheltuieli de investiţii în infrastructura de transport, spitale sau şcoli şi reduce presiunea asupra finanţelor publice, în condiţiile în care o parte dintre aceste ...",
-      "link": "https://www.economica.net/alexandru-nazare-dupa-ce-romania-a-incasat-419-miliarde-de-euro-din-pnrr-incasarea-fondurilor-europene-permite-acoperirea-cheltuielilor-statului-si-reduce-presiunea-asupra-finantelor-publice_1008853.html",
-      "published": "28.12.2026 17:01",
-      "published_ts": 1798477304,
-      "pillar": "Logistică & Port Constanța",
-      "pillars_all": [
-        "Logistică & Port Constanța",
         "Macro & Valutar (EUR/RON)"
       ],
       "crops": [
@@ -2777,26 +2897,6 @@
       "pillar": "Macro & Valutar (EUR/RON)",
       "pillars_all": [
         "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Știri Agricole",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Măceșul, aronia și goji în grădină: distanțe, tăiere, recoltare și cum folosești fructele",
-      "summary": "Aronia, goji și măceșul în grădină: distanțe de plantare, pH-ul solului, tăiere, recoltare și producție, din ghiduri de extensie universitară. Cum se folosesc fructele, cu cifre de conținut doar din surse științifice, fă...",
-      "link": "https://www.stiriagricole.ro/macese-aronia-goji-gradina-cultura-recoltare-folosirea-fructelor-67665.html",
-      "published": "28.12.2026 17:00",
-      "published_ts": 1798477200,
-      "pillar": "Climă & Recolte",
-      "pillars_all": [
-        "Climă & Recolte"
       ],
       "crops": [
         "all"
@@ -2867,26 +2967,6 @@
       "severity": 80
     },
     {
-      "source": "Economica.net",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Probleme pentru grupurile Renault și Ford: Recall pentru defecțiuni tehnice",
-      "summary": "Finalul de an a venit cu două vești proaste de la grupurile Renault și Ford. Grupul francez este nevoit să gestioneze o rechemare pentru marca sa sportivă Alpine, aflată deja în plin proces de restructurare, în timp ce g...",
-      "link": "https://www.economica.net/probleme-pentru-grupurile-renault-si-ford-recall-pentru-defectiuni-tehnice_1008851.html",
-      "published": "28.12.2026 16:49",
-      "published_ts": 1798476564,
-      "pillar": "Logistică & Port Constanța",
-      "pillars_all": [
-        "Logistică & Port Constanța"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
       "source": "Agrointeligența",
       "scope": "Național",
       "category": "Agricultură RO",
@@ -2905,26 +2985,6 @@
       "signal": "Neutru / Monitorizare →",
       "tone": "neutral",
       "severity": 40
-    },
-    {
-      "source": "G4Media Economie",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "Președinta Comisiei Europene, în contextul atacului SUA în Cuba: Îndemnăm toate părțile să evite o escaladare militară suplimentară și să apeleze la căile diplomatice",
-      "summary": "În contextul actualei situații din Republica Cuba, președinta Comisiei Europene, Ursula von der Leyen arată că urmărește cu atenție situația atacurilor militare ale SUA. „Solicităm maximă reținere, o dezescaladare rapidă...",
-      "link": "https://www.g4media.ro/presedinta-comisiei-europene-in-contextul-atacului-sua-in-cuba-indemnam-toate-partile-sa-evite-o-escaladare-militara-suplimentara-si-sa-apeleze-la-caile-diplomatice.html",
-      "published": "28.12.2026 16:43",
-      "published_ts": 1798476194,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 80
     },
     {
       "source": "Economedia",
@@ -2947,26 +3007,6 @@
       "severity": 68
     },
     {
-      "source": "G4Media Economie",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "Procurorii Teodor Niță și Gigi Ștefan din Constanța, trimiși în judecată pentru corupție, pot ancheta din nou oameni, cu brățările de monitorizare pe ei / Decizia, luată de CSM după ce Înalta Curte nu le-a impus restricții / Ceruseră pensionarea",
-      "summary": "Teodor Niță și Gigi Ștefan, procurorii din Constanța trimiși în judecată pentru corupție, nu mai au interzis să meargă la muncă și pot ancheta din nou oameni, dar cu brățările electronice de monitorizare montate pe ei, d...",
-      "link": "https://www.g4media.ro/procurorii-teodor-nita-si-gigi-stefan-din-constanta-trimisi-in-judecata-pentru-coruptie-pot-ancheta-din-nou-oameni-cu-bratarile-de-monitorizare-pe-ei-decizia-luata-de-csm-dupa-ce-inalta-curte-nu.html",
-      "published": "28.12.2026 16:32",
-      "published_ts": 1798475560,
-      "pillar": "Logistică & Port Constanța",
-      "pillars_all": [
-        "Logistică & Port Constanța"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
       "source": "Economedia",
       "scope": "Național",
       "category": "Economie Agrară",
@@ -2987,87 +3027,6 @@
       "severity": 40
     },
     {
-      "source": "AgroTV România",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Producătorii revoltați de vânzările online: „Nu au taxe, nu au TVA, nu au nimic”",
-      "summary": "Produsele alimentare preparate în gospodării și vândute direct pe Facebook sau pe diferite site-uri au devenit un motiv de nemulțumire pentru producătorii autorizați. Aceștia atrag atenția că persoanele care comercialize...",
-      "link": "https://agro-tv.ro/producatorii-revoltati-de-vanzarile-online-nu-au-taxe-nu-au-tva-nu-au-nimic/",
-      "published": "28.12.2026 16:00",
-      "published_ts": 1798473618,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Profit.ro",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Comisia Europeană a suspendat României peste 2 miliarde de euro din ultimele cereri din PNRR. Guvernul poate argumenta până pe 11 februarie",
-      "summary": "Sumele suspendate de către Comisia Europeană (CE) în cadrul cererilor de plată 5 și 6 din PNRR se ridică la 2,17 miliarde de euro (1,71 miliarde de euro sprijin nerambursabil și 0,46 miliarde de euro împrumut), iar Guver...",
-      "link": "https://www.profit.ro/taxe-si-consultanta/comisia-europeana-a-suspendat-romaniei-peste-2-miliarde-de-euro-din-ultimele-cereri-din-pnrr-guvernul-poate-argumenta-pana-pe-11-februarie-23096027?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "published": "28.12.2026 16:00",
-      "published_ts": 1798473600,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)",
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Știri Agricole",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Drumul de exploatare și dreptul de trecere: cum ajungi legal la teren când vecinul închide drumul",
-      "summary": "Terenul fără ieșire la drum are drept de trecere pe la vecin (Codul civil, art. 617), imprescriptibil. Modul trecerii: înțelegere, instanță sau folosință de 10 ani. Drumul vicinal e al comunei (OG 43/1997). Tulburarea se...",
-      "link": "https://www.stiriagricole.ro/drept-de-trecere-teren-fara-acces-drum-exploatare-vicinal-cod-civil-67664.html",
-      "published": "28.12.2026 15:50",
-      "published_ts": 1798473000,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Economica.net",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Mihai Ghigiu (MIPE): România poate transmite până pe 11 februarie 2027 Comsiei Europene observații și documente privitor la 29 de jaloane și ținte neîndeplinite din PNRR",
-      "summary": "România poate transmite Comisiei Europene, până la 11 februarie 2027, observaţii şi documente justificative pentru a clarifica aspectele care au generat suspendarea plăţii a 2,17 miliarde de euro pentru 29 de jaloane şi ...",
-      "link": "https://www.economica.net/mihai-ghigiu-mipe-romania-poate-transmite-pana-pe-11-februarie-2027-comsiei-europene-observatii-si-documente-privitor-la-29-de-jaloane-si-tinte-neindeplinite-din-pnrr_1008817.html",
-      "published": "28.12.2026 15:47",
-      "published_ts": 1798472836,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
       "source": "CursDeGuvernare",
       "scope": "Național",
       "category": "Economie Politică",
@@ -3079,47 +3038,6 @@
       "pillar": "Macro & Valutar (EUR/RON)",
       "pillars_all": [
         "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "G4Media Economie",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "Medic sancționat după ce ar fi permis echipajului ambulanței Beiuș să zboare cu elicopterul privat al lui Victoraș Micula, la o urgență / Turistul, cetățean ungar, nu a mai putut fi salvat / Coordonatorul UPU-SMURD Bihor: Este inacceptabil. Buletinul meteo arătă că nu se putea zbura",
-      "summary": "O drumeție pe munte, pe un traseu de creastă din Stâna de Vale, care duce spre Barajul Leșu, s-a terminat tragic, duminică după-amiază, pentru un grup de turiști din Ungaria. Unul dintre bărbații din grup, în vârstă de 5...",
-      "link": "https://www.g4media.ro/medic-sanctionat-dupa-ce-ar-fi-permis-echipajului-ambulantei-beius-sa-zboare-cu-elicopterul-privat-al-lui-victoras-micula-la-o-urgenta-turistul-cetatean-ungar-nu-a-mai-putut-fi-salvat-coordonat.html",
-      "published": "28.12.2026 15:38",
-      "published_ts": 1798472312,
-      "pillar": "Geopolitică & Marea Neagră",
-      "pillars_all": [
-        "Geopolitică & Marea Neagră"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Economica.net",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Prețul biletelor de călătorie către Delta Dunării va crește în 2027, după ce MTI a decis să scadă subvenția acordată pentru acest serviciu",
-      "summary": "Ministerul Transporturilor şi Infrastructurii (MTI) a decis să micşoreze anul viitor subvenţia alocată susţinerii mobilităţii persoanelor care locuiesc în Delta Dunării şi vor să ajungă în municipiul Tulcea, ceea ce înse...",
-      "link": "https://www.economica.net/pretul-biletelor-de-calatorie-catre-delta-dunarii-va-creste-in-2027-dupa-ce-mti-a-decis-sa-scada-subventia-acordata-pentru-acest-serviciu_1008815.html",
-      "published": "28.12.2026 15:33",
-      "published_ts": 1798472014,
-      "pillar": "Logistică & Port Constanța",
-      "pillars_all": [
-        "Logistică & Port Constanța",
-        "Politici UE & Comerț"
       ],
       "crops": [
         "all"
@@ -3150,26 +3068,6 @@
       "severity": 80
     },
     {
-      "source": "G4Media Economie",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "Elena Mateescu pierde șefia Administrației Naționale de Meteorologie, după zece ani / Conducerea interimară, preluată de președintele Consiliului de Administrație, Teodor Dulceață",
-      "summary": "Consiliul de Administrație al Administrației Naționale de Meteorologie (ANM) a luat act de încetarea de drept a mandatului interimar al Elenei Mateescu în funcția de director general, ca urmare a împlinirii duratei maxim...",
-      "link": "https://www.g4media.ro/elena-mateescu-pierde-sefia-administratiei-nationale-de-meteorologie-dupa-zece-ani-conducerea-interimara-preluata-de-presedintele-consiliului-de-administratie-teodor-dulceata.html",
-      "published": "28.12.2026 15:18",
-      "published_ts": 1798471118,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 68
-    },
-    {
       "source": "BBC World Geopolitics",
       "scope": "Internațional",
       "category": "Internațional",
@@ -3188,46 +3086,6 @@
       "signal": "Presiune creștere preț ↑",
       "tone": "bullish",
       "severity": 68
-    },
-    {
-      "source": "Știri Agricole",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Coacăzul și agrișul: tăierea de iarnă și butașii puși direct în pământ",
-      "summary": "Cum tai coacăzul negru și agrișul în repaus (până la o treime din tulpinile vechi, 1-3 ramuri bătrâne), cum iei butași lemnificați de circa 20 cm și cum îi înfigi direct în pământ, plus bolile de urmărit.",
-      "link": "https://www.stiriagricole.ro/taierea-coacazului-si-agrisului-iarna-butasi-in-pamant-67663.html",
-      "published": "28.12.2026 14:40",
-      "published_ts": 1798468800,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "AgroTV România",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Cultura asigurărilor în România: Muncim o viață și riscăm să pierdem totul într-o zi",
-      "summary": "La fiecare sfârșit de an ne facem bilanțul realizărilor și ne stabilim obiectivele pentru anul următor. Mult prea rar ne întrebăm însă ce am făcut pentru a proteja ceea ce am agonisit. Cultura asigurărilor în România răm...",
-      "link": "https://agro-tv.ro/cultura-asigurarilor-in-romania-riscam-sa-pierdem-totul/",
-      "published": "28.12.2026 14:30",
-      "published_ts": 1798468251,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
     },
     {
       "source": "CursDeGuvernare",
@@ -3372,26 +3230,6 @@
       "severity": 40
     },
     {
-      "source": "Știri Agricole",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Solar de legume: dimensiuni, arcade, folie și cum calculezi costul pe mp, cu exemplu pe 180 mp",
-      "summary": "Dimensiuni, arcade la 1,2-1,8 m, folie de 0,15 mm tratată UV, orientare și aerisire, după ghidul Universității din Nebraska. Calcul pe un solar de 6 x 30 m: 21 de arcade, circa 311 mp de folie. Autorizația după Legea 18/...",
-      "link": "https://www.stiriagricole.ro/solar-legume-dimensiuni-arcade-folie-calcul-cost-mp-autorizatie-67662.html",
-      "published": "28.12.2026 13:30",
-      "published_ts": 1798464600,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "cartof"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
       "source": "Agrobiznes RO",
       "scope": "Național",
       "category": "Agricultură RO",
@@ -3403,27 +3241,6 @@
       "pillar": "Politici UE & Comerț",
       "pillars_all": [
         "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "AgroTV România",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Peste 195 de milioane de lei ajung în conturile fermierilor pentru motorină și irigații",
-      "summary": "Peste 195 de milioane de lei vor ajunge în conturile fermierilor români, pentru decontarea motorinei utilizate în agricultură și a energiei electrice necesare funcționării sistemelor de irigații. Plățile sunt realizate p...",
-      "link": "https://agro-tv.ro/peste-195-de-milioane-de-lei-ajung-in-conturile-fermierilor-pentru-motorina-si-irigatii/",
-      "published": "28.12.2026 13:02",
-      "published_ts": 1798462956,
-      "pillar": "Energie & Inputuri",
-      "pillars_all": [
-        "Energie & Inputuri",
-        "Climă & Recolte"
       ],
       "crops": [
         "all"
@@ -3453,68 +3270,6 @@
       "severity": 92
     },
     {
-      "source": "Revista Ferma",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Noi standarde europene pentru utilaje vor simplifica şi reduce costurile de conformare începând din 2027",
-      "summary": "Noi standarde europene pentru utilaje vor simplifica şi reduce costurile de conformare începând din 2027 Comisia Europeană a adoptat aproximativ 800 de standarde armonizate menite să simplifice procesul prin care producă...",
-      "link": "https://revista-ferma.ro/noi-standarde-europene-pentru-utilaje-vor-simplifica-si-reduce-costurile-de-conformare-incepand-din-2027/",
-      "published": "28.12.2026 12:49",
-      "published_ts": 1798462141,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)",
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "AgroTV România",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Floarea-soarelui, o nouă sursă de materie primă pentru combustibili",
-      "summary": "Europa are nevoie de tot mai multe materii prime pentru producția de combustibili, iar agricultura poate oferi o parte din soluție. România are șansa de a contribui la acest proces prin cultivarea florii-soarelui după re...",
-      "link": "https://agro-tv.ro/floarea-soarelui-o-noua-sursa-de-materie-prima-pentru-combustibili/",
-      "published": "28.12.2026 12:45",
-      "published_ts": 1798461947,
-      "pillar": "Climă & Recolte",
-      "pillars_all": [
-        "Climă & Recolte",
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "floare"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Știri Agricole",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Porumb boabe, uruială sau fulgi: cum macini pentru porci, păsări, oi și vaci",
-      "summary": "Cât de fin macini porumbul pentru porci, păsări, oi și vaci: dimensiuni în microni, sitele morii cu ciocane, riscul de ulcer și acidoză și cât timp se păstrează furajul măcinat.",
-      "link": "https://www.stiriagricole.ro/porumb-boabe-uruiala-fulgi-cum-macini-porci-pasari-oi-vaci-67661.html",
-      "published": "28.12.2026 12:20",
-      "published_ts": 1798460400,
-      "pillar": "Climă & Recolte",
-      "pillars_all": [
-        "Climă & Recolte"
-      ],
-      "crops": [
-        "porumb"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
       "source": "BBC World Geopolitics",
       "scope": "Internațional",
       "category": "Internațional",
@@ -3529,88 +3284,6 @@
       ],
       "crops": [
         "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Știri Agricole",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Calendarul lunar pentru grădină în 2027: ce spune tradiția despre semănatul după lună și ce arată studiile",
-      "summary": "Toate lunile noi și lunile pline din 2027, cu ora României, ce spune tradiția despre semănatul după lună, ce a găsit un review din 2020 și ce contează dovedit: temperatura solului.",
-      "link": "https://www.stiriagricole.ro/calendar-lunar-gradina-2027-semanat-dupa-luna-faze-ce-arata-studiile-67660.html",
-      "published": "28.12.2026 11:10",
-      "published_ts": 1798456200,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "AgroTV România",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Plafar în pragul falimentului cu datorii de peste 5 milioane de lei",
-      "summary": "Unul dintre cele mai cunoscute branduri românești din industria ceaiurilor și a plantelor medicinale se confruntă cu probleme financiare grave. Societatea Națională Plafar a solicitat deschiderea procedurii de insolvență...",
-      "link": "https://agro-tv.ro/plafar-in-pragul-falimentului-cu-datorii-de-peste-5-milioane-de-lei/",
-      "published": "28.12.2026 11:00",
-      "published_ts": 1798455659,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Revista Ferma",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Prețul laptelui ar putea urca la 48 de cenți/kg în UE în 2027. România pornește însă de la un nivel mult mai scăzut!",
-      "summary": "Prețul laptelui ar putea urca la 48 de cenți/kg în UE în 2027. România pornește însă de la un nivel mult mai scăzut! Prețul laptelui plătit fermierilor din Uniunea Europeană ar putea ajunge la 48 de eurocenți/kg în 2027,...",
-      "link": "https://revista-ferma.ro/pretul-laptelui-ar-putea-urca-la-48-de-centi-kg-in-ue-in-2027-romania-porneste-insa-de-la-un-nivel-mult-mai-scazut/",
-      "published": "28.12.2026 11:00",
-      "published_ts": 1798455601,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)",
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Revista Ferma",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Florin Ciurdariu: E cel mai prost an din toată agricultura pe care o fac de 30 de ani! Din 2027, porumb doar la irigat",
-      "summary": "Florin Ciurdariu: E cel mai prost an din toată agricultura pe care o fac de 30 de ani! Din 2027, porumb doar la irigat Florin Ciurdariu, fermierul din Bihor a închis 2026 cu 454 kg de porumb la hectar și peste 120 ha cal...",
-      "link": "https://revista-ferma.ro/florin-ciurdariu-e-cel-mai-prost-an-din-toata-agricultura-pe-care-o-fac-de-30-de-ani-din-2027-porumb-doar-la-irigat/",
-      "published": "28.12.2026 10:49",
-      "published_ts": 1798454961,
-      "pillar": "Climă & Recolte",
-      "pillars_all": [
-        "Climă & Recolte",
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "porumb"
       ],
       "signal": "Neutru / Monitorizare →",
       "tone": "neutral",
@@ -3650,6 +3323,335 @@
       "pillars_all": [
         "Politici UE & Comerț",
         "Energie & Inputuri"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Agrobiznes RO",
+      "scope": "Național",
+      "category": "Agricultură RO",
+      "title": "Exporturile americane mai slabe pun presiune pe cotațiile grâului și porumbului",
+      "summary": "Cotațiile grâului, porumbului și soiei au încheiat în scădere ședința de tranzacționare din 24 decembrie 2026 la bursele americane. Tranzacțiile s-au desfășurat într-un program redus, înaintea sărbătorilor de Crăciun. Pr...",
+      "link": "https://agrobiznes.ro/66378-exporturile-americane-mai-slabe-pun-presiune-pe-cotatiile-graului-si-porumbului/",
+      "published": "28.12.2026 10:09",
+      "published_ts": 1798452589,
+      "pillar": "Climă & Recolte",
+      "pillars_all": [
+        "Climă & Recolte",
+        "Logistică & Port Constanța"
+      ],
+      "crops": [
+        "grau",
+        "porumb"
+      ],
+      "signal": "Presiune scădere preț ↓",
+      "tone": "bearish",
+      "severity": 63
+    },
+    {
+      "source": "Agrobiznes RO",
+      "scope": "Național",
+      "category": "Agricultură RO",
+      "title": "Finanțări de până la 75.000 de euro pentru fermierii asociați din Prahova, Dâmbovița, Botoșani și Iași",
+      "summary": "Fermierii din județele Prahova, Dâmbovița, Botoșani și Iași vor putea accesa noi finanțări pentru realizarea de investiții comune și dezvoltarea lanțurilor valorice, prin intermediul Grupurilor de Acțiune Locală (GAL). M...",
+      "link": "https://agrobiznes.ro/66375-finantari-de-pana-la-75-000-de-euro-pentru-fermierii-asociati-din-prahova-dambovita-botosani-si-iasi/",
+      "published": "28.12.2026 09:10",
+      "published_ts": 1798449042,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)",
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "BBC Business",
+      "scope": "Internațional",
+      "category": "Internațional",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "published": "28.12.2026 08:29",
+      "published_ts": 1798446563,
+      "pillar": "Geopolitică & Marea Neagră",
+      "pillars_all": [
+        "Geopolitică & Marea Neagră",
+        "Logistică & Port Constanța"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 68
+    },
+    {
+      "source": "BBC Business",
+      "scope": "Internațional",
+      "category": "Internațional",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "published": "28.12.2026 03:37",
+      "published_ts": 1798429078,
+      "pillar": "Energie & Inputuri",
+      "pillars_all": [
+        "Energie & Inputuri",
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "BBC World Geopolitics",
+      "scope": "Internațional",
+      "category": "Internațional",
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+      "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+      "published": "28.12.2026 01:13",
+      "published_ts": 1798420422,
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "BBC World Geopolitics",
+      "scope": "Internațional",
+      "category": "Internațional",
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+      "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "published": "27.12.2026 23:05",
+      "published_ts": 1798412752,
+      "pillar": "Geopolitică & Marea Neagră",
+      "pillars_all": [
+        "Geopolitică & Marea Neagră"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Google News: Agricultură RO",
+      "scope": "Național",
+      "category": "Agricultură RO",
+      "title": "Anul în care agricultura românească a fost pusă la încercare pe toate fronturile. Ce au pierdut și ce au câștigat fermierii în 2026? - Revista Ferma",
+      "summary": "Anul în care agricultura românească a fost pusă la încercare pe toate fronturile. Ce au pierdut și ce au câștigat fermierii în 2026? Revista Ferma",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeFIwN2hFa0U0NnFpaFNnWUVWWnN6VW4yT0djbW0tWkctTFBRYnRuYnpQcm94ekE0dzRHLV9UNGtPQjRSTHlkSzEzU2lLdFJpNlUyVFhKMnlmcTlvbF9hakM5WVFuTnRvUllPa0tNMi1CVTEta0s2V29wVm1wQzI2WHVtOGpyVU9ZLTdEOGtZLUhWRktMWjVSTkpqWERCeTJWQjlSQjVPd3pBVDNvTENHWW5NSzhWa0FVY1l5TWgzNGFIckRZU2xXQ3o5UTIwcnQ0SldLWHYyNTI5RVVYbGIzdWJKRnU2SUlJcU1Ybw?oc=5",
+      "published": "27.12.2026 22:32",
+      "published_ts": 1798410760,
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "BBC Business",
+      "scope": "Internațional",
+      "category": "Internațional",
+      "title": "China warns of global economic chaos over US chip law",
+      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "published": "25.12.2026 14:01",
+      "published_ts": 1798207280,
+      "pillar": "Geopolitică & Marea Neagră",
+      "pillars_all": [
+        "Geopolitică & Marea Neagră"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 68
+    },
+    {
+      "source": "BBC Business",
+      "scope": "Internațional",
+      "category": "Internațional",
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+      "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "published": "24.12.2026 19:16",
+      "published_ts": 1798139787,
+      "pillar": "Geopolitică & Marea Neagră",
+      "pillars_all": [
+        "Geopolitică & Marea Neagră",
+        "Logistică & Port Constanța"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 80
+    },
+    {
+      "source": "Google News: Agricultură RO",
+      "scope": "Național",
+      "category": "Agricultură RO",
+      "title": "Agricultura României după 20 de ani în UE. Analiză BT: fonduri europene de 47 de miliarde de euro - Economedia",
+      "summary": "Agricultura României după 20 de ani în UE. Analiză BT: fonduri europene de 47 de miliarde de euro Economedia",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbmJtNElqWG8tWkxQUFVKWUdHVGR0VnBRT2Zmb3BuOTQzLWFWUENVZWlfZ0w1eWl2OUtieS1wX2tFczk5OGNSYVk1Sml4c1lFMnZucmNSZlEtY284aXN5LTh3X3c0RVBOUzFLcEh3V3ZaSnh6UEdxZFpfX3RTd1BYLUlMd3BKSEtzUmc3V1JxRHpFQUpNa01KTVE0Rlk5b0p4Nms3THQ4cmZLZ0k4bVZvYktkR1hFcWc0cnNDekVDZw?oc=5",
+      "published": "24.12.2026 16:37",
+      "published_ts": 1798130258,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)",
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "BBC Business",
+      "scope": "Internațional",
+      "category": "Internațional",
+      "title": "US and China agree to extend trade truce by six months",
+      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "published": "24.12.2026 14:25",
+      "published_ts": 1798122311,
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Google News: Agricultură RO",
+      "scope": "Național",
+      "category": "Agricultură RO",
+      "title": "ANALIZĂ BT: Agricultura și economia rurală, 20 de ani rodnici - StartupCafe",
+      "summary": "ANALIZĂ BT: Agricultura și economia rurală, 20 de ani rodnici StartupCafe",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ2lrQUVGVWdOMEFvMnpGc2RQSXl6OFdQUVF5SERfcXVud1hVNHNDaVVobGN4b2hfM1k2eURLSU5UVFpOZFpYQ191LVJDbENfMEtBbHFOdDJaeHI0bmJnVlk3OEw3V3E4TFlsOXZQTzVONmpkWGFCWjRaZVByeDlUR1JhWE95QkxXQzJtc1R0RlFVb00?oc=5",
+      "published": "24.12.2026 10:16",
+      "published_ts": 1798107406,
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Google News: Agricultură RO",
+      "scope": "Național",
+      "category": "Agricultură RO",
+      "title": "Metodologie nouă pentru controalele fiscale în agricultură: ANAF și IMM România stabilesc reguli clare pentru fermieri - CECCAR Business Magazine",
+      "summary": "Metodologie nouă pentru controalele fiscale în agricultură: ANAF și IMM România stabilesc reguli clare pentru fermieri CECCAR Business Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNbzdMWFJCdVNPYkZTcVNkSFE4TjhNUmFBcm9DMWFhMnJTNTRSVm5Nc1p0UGc1MWRaZ0Y1TU5uSUVFRGhUZ25LNUMxZ2p5am82Q0Q3MXVucFUwSjB0N1FuaDlweHg1bC1IeTlYOFU3cUJfMHZNQk5RQ1pzbmZrZzBaVDFWNklhYkRqWDNId3VRZFFDdnp5bFdESEdtTDJpNlk0bGg2OURZUGdXUUYydnp6SVNsS3NRZFpPMjRQbEdscXk5amFQbV9remZvc2x0THRBcHVIb3NuTmJwdmVUTnBEaTlORzRJUjYzRkVSUEdtdEtGLVhYeExwekpIVGxuR1Bpb2hFZTBwZDN2dw?oc=5",
+      "published": "24.12.2026 08:00",
+      "published_ts": 1798099200,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)",
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Google News: Agricultură RO",
+      "scope": "Național",
+      "category": "Agricultură RO",
+      "title": "Ordin MADR ACUM! Bani APIA aprobați pentru fermieri! - AgroInfo",
+      "summary": "Ordin MADR ACUM! Bani APIA aprobați pentru fermieri! AgroInfo",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mZm5jbDVpRTR2bUkwczBPY2ZnUTNIbVJ3ZXYyVjFmX1RfUnd0RFRuRU1GYWlIY2NiVFJQRURkTEZ0TFN5X3YwdWFQMUU0cHdYMWlvSWxydERsNFZ0UTdLSEhERmdBWkJCSklkZWNURWRqZmdQOFluQ2lTTQ?oc=5",
+      "published": "23.12.2026 04:26",
+      "published_ts": 1798000017,
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 68
+    },
+    {
+      "source": "Google News: Global Grain & Black Sea",
+      "scope": "Internațional",
+      "category": "Internațional",
+      "title": "Barley Prices Steady in Black Sea and EU, 22 Dec 2026: EUR 0.128/kg FOB - CMB News",
+      "summary": "Barley Prices Steady in Black Sea and EU, 22 Dec 2026: EUR 0.128/kg FOB CMB News",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNUNXaHdHZmYtU2FfSlV3T0lTdFhNUjB3XzFVTVNpSHM2ZjRRbGxZbHRxczNKX2l2MTNyZUtxWTA3aUk0YkRNMTU4ZDVzT1hmczdRUjAxQ29hRXBDdDdCUF92ZVFCeGFUZGw2eVA5cjBSWU5GamZSWXVpa255azFlSUNHZWppUjZYMW5FVmRLVU9VcENyNXczSDNUR09yaGdnYkE?oc=5",
+      "published": "22.12.2026 08:56",
+      "published_ts": 1797929762,
+      "pillar": "Geopolitică & Marea Neagră",
+      "pillars_all": [
+        "Geopolitică & Marea Neagră",
+        "Logistică & Port Constanța"
+      ],
+      "crops": [
+        "orz"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Google News: Agricultură RO",
+      "scope": "Național",
+      "category": "Agricultură RO",
+      "title": "Mai aproape de fermieri, acolo unde contează - revista fermierului",
+      "summary": "Mai aproape de fermieri, acolo unde contează revista fermierului",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdFd6ekJncDhJRHJ5bmxYbWJwc0c2NVdmQm9zWVgzTEpoUFBzZ0N2djRZQjdjd3hGY2pfMkFERFViNFhDZWFLMWl3TXBiMDhZeWRxN1dVYTlIdS1LeGhYbU9vcU9Bb1J0Tkxxa1ZVRlN2RDhxWjJwVUpQNVVaeW4xOG00UHh4NEhzeDBZeThKcnVTVTRWa1BSMjh1UFRHU3VQOVlRaFNkcEpkMXVsclJmZVVzU3g?oc=5",
+      "published": "21.12.2026 20:19",
+      "published_ts": 1797884392,
+      "pillar": "Politici UE & Comerț",
+      "pillars_all": [
+        "Politici UE & Comerț"
       ],
       "crops": [
         "all"
