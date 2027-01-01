@@ -1,5 +1,5 @@
 {
-  "updated_at": "01.01.2027 18:38 UTC",
+  "updated_at": "01.01.2027 21:29 UTC",
   "fx": {
     "eur_ron": 5.349,
     "eur_delta_pct": -0.01,
@@ -1910,23 +1910,23 @@
       "Energie & Inputuri": 72.6,
       "Macro & Valutar (EUR/RON)": 56.4,
       "Climă & Recolte": 58.3,
-      "Logistică & Port Constanța": 55.6,
-      "Politici UE & Comerț": 59.7
+      "Logistică & Port Constanța": 57.0,
+      "Politici UE & Comerț": 60.7
     },
-    "composite": 76.6,
+    "composite": 76.9,
     "elevated_count": 6,
     "regime": "Critic / Contagiune Activă"
   },
   "forecasts": {
-    "generated_at": "01.01.2027 18:38 UTC",
+    "generated_at": "01.01.2027 21:29 UTC",
     "methodology": "Model hibrid transparent: sentiment știri (agricultură, economie agrară, economie politică RO/UE) ponderat pe sensibilitatea fiecărei culturi + momentum bursier (MA20/MA60) + benzi de volatilitate istorică (±1σ).",
     "pillar_bias": {
       "Geopolitică & Marea Neagră": 0.378,
       "Energie & Inputuri": 0.283,
       "Macro & Valutar (EUR/RON)": 0.113,
       "Climă & Recolte": 0.185,
-      "Logistică & Port Constanța": 0.045,
-      "Politici UE & Comerț": 0.218
+      "Logistică & Port Constanța": 0.091,
+      "Politici UE & Comerț": 0.254
     },
     "crops": {
       "grau": {
@@ -1935,33 +1935,33 @@
         "spot_est": 950.0,
         "spot_fob": 950.0,
         "news_count": 2,
-        "news_bias": 0.092,
+        "news_bias": 0.099,
         "momentum_pct": -6.6,
         "volatility_pct": 26.8,
         "sentiment": "Bearish (Scădere ↓)",
         "horizons": {
           "30d": {
-            "base_pct": -0.82,
-            "bull_pct": 6.68,
-            "bear_pct": -8.32,
+            "base_pct": -0.79,
+            "bull_pct": 6.71,
+            "bear_pct": -8.29,
             "base_price": 942.0,
-            "bull_price": 1013.0,
+            "bull_price": 1014.0,
             "bear_price": 871.0,
             "fob_base": 942.0
           },
           "90d": {
-            "base_pct": -1.53,
-            "bull_pct": 11.85,
-            "bear_pct": -14.91,
-            "base_price": 935.0,
+            "base_pct": -1.47,
+            "bull_pct": 11.91,
+            "bear_pct": -14.85,
+            "base_price": 936.0,
             "bull_price": 1063.0,
-            "bear_price": 808.0,
-            "fob_base": 935.0
+            "bear_price": 809.0,
+            "fob_base": 936.0
           },
           "180d": {
-            "base_pct": -2.25,
-            "bull_pct": 17.02,
-            "bear_pct": -21.52,
+            "base_pct": -2.17,
+            "bull_pct": 17.1,
+            "bear_pct": -21.44,
             "base_price": 929.0,
             "bull_price": 1112.0,
             "bear_price": 746.0,
@@ -1984,11 +1984,11 @@
             "pillar": "Climă & Recolte"
           },
           {
-            "title": "Leguma de bază la care prețurile ar putea bubui în 2027. Scumpiri de 19% într-o singură săptămână",
-            "source": "Agrointeligența",
-            "category": "Agricultură RO",
+            "title": "Marii dezvoltatori de modele AI sunt obligați începând de astăzi să raporteze, în New York, incidentele critice de securitate rapid, în termen de maximum 72 de ore. Unele dintre cele mai stricte norme de siguranță din SUA",
+            "source": "Profit.ro",
+            "category": "Economie Agrară",
             "tone": "bullish",
-            "pillar": "Geopolitică & Marea Neagră"
+            "pillar": "Logistică & Port Constanța"
           }
         ]
       },
@@ -1998,40 +1998,47 @@
         "spot_est": 850.0,
         "spot_fob": 850.0,
         "news_count": 0,
-        "news_bias": 0.199,
+        "news_bias": 0.214,
         "momentum_pct": -6.6,
         "volatility_pct": 26.8,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": -0.33,
-            "bull_pct": 7.17,
-            "bear_pct": -7.83,
-            "base_price": 847.0,
-            "bull_price": 911.0,
-            "bear_price": 783.0,
-            "fob_base": 847.0
+            "base_pct": -0.26,
+            "bull_pct": 7.24,
+            "bear_pct": -7.76,
+            "base_price": 848.0,
+            "bull_price": 912.0,
+            "bear_price": 784.0,
+            "fob_base": 848.0
           },
           "90d": {
-            "base_pct": -0.61,
-            "bull_pct": 12.77,
-            "bear_pct": -13.99,
-            "base_price": 845.0,
-            "bull_price": 959.0,
-            "bear_price": 731.0,
-            "fob_base": 845.0
+            "base_pct": -0.48,
+            "bull_pct": 12.9,
+            "bear_pct": -13.86,
+            "base_price": 846.0,
+            "bull_price": 960.0,
+            "bear_price": 732.0,
+            "fob_base": 846.0
           },
           "180d": {
-            "base_pct": -0.9,
-            "bull_pct": 18.37,
-            "bear_pct": -20.17,
-            "base_price": 842.0,
-            "bull_price": 1006.0,
-            "bear_price": 679.0,
-            "fob_base": 842.0
+            "base_pct": -0.7,
+            "bull_pct": 18.57,
+            "bear_pct": -19.97,
+            "base_price": 844.0,
+            "bull_price": 1008.0,
+            "bear_price": 680.0,
+            "fob_base": 844.0
           }
         },
         "drivers": [
+          {
+            "title": "Marii dezvoltatori de modele AI sunt obligați începând de astăzi să raporteze, în New York, incidentele critice de securitate rapid, în termen de maximum 72 de ore. Unele dintre cele mai stricte norme de siguranță din SUA",
+            "source": "Profit.ro",
+            "category": "Economie Agrară",
+            "tone": "bullish",
+            "pillar": "Logistică & Port Constanța"
+          },
           {
             "title": "Leguma de bază la care prețurile ar putea bubui în 2027. Scumpiri de 19% într-o singură săptămână",
             "source": "Agrointeligența",
@@ -2045,13 +2052,6 @@
             "category": "Internațional",
             "tone": "bullish",
             "pillar": "Geopolitică & Marea Neagră"
-          },
-          {
-            "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-            "source": "BBC World Geopolitics",
-            "category": "Internațional",
-            "tone": "bullish",
-            "pillar": "Geopolitică & Marea Neagră"
           }
         ]
       },
@@ -2061,35 +2061,35 @@
         "spot_est": 950.0,
         "spot_fob": 950.0,
         "news_count": 2,
-        "news_bias": 0.274,
+        "news_bias": 0.279,
         "momentum_pct": -1.71,
         "volatility_pct": 21.7,
         "sentiment": "Bullish (Creștere ↑)",
         "horizons": {
           "30d": {
-            "base_pct": 0.94,
-            "bull_pct": 7.03,
-            "bear_pct": -5.15,
+            "base_pct": 0.97,
+            "bull_pct": 7.06,
+            "bear_pct": -5.12,
             "base_price": 959.0,
             "bull_price": 1017.0,
             "bear_price": 901.0,
             "fob_base": 959.0
           },
           "90d": {
-            "base_pct": 1.75,
-            "bull_pct": 12.62,
-            "bear_pct": -9.12,
+            "base_pct": 1.8,
+            "bull_pct": 12.67,
+            "bear_pct": -9.07,
             "base_price": 967.0,
             "bull_price": 1070.0,
-            "bear_price": 863.0,
+            "bear_price": 864.0,
             "fob_base": 967.0
           },
           "180d": {
-            "base_pct": 2.58,
-            "bull_pct": 18.23,
-            "bear_pct": -13.07,
+            "base_pct": 2.65,
+            "bull_pct": 18.3,
+            "bear_pct": -13.0,
             "base_price": 975.0,
-            "bull_price": 1123.0,
+            "bull_price": 1124.0,
             "bear_price": 826.0,
             "fob_base": 975.0
           }
@@ -2110,11 +2110,11 @@
             "pillar": "Energie & Inputuri"
           },
           {
-            "title": "Vasile Vlasie: „Păcat ar fi să zic că n-a fost bine”. După trei ani de secetă, fermierul din Matca trage linie și se declară mulțumit!",
-            "source": "Revista Ferma",
-            "category": "Agricultură RO",
+            "title": "Marii dezvoltatori de modele AI sunt obligați începând de astăzi să raporteze, în New York, incidentele critice de securitate rapid, în termen de maximum 72 de ore. Unele dintre cele mai stricte norme de siguranță din SUA",
+            "source": "Profit.ro",
+            "category": "Economie Agrară",
             "tone": "bullish",
-            "pillar": "Climă & Recolte"
+            "pillar": "Logistică & Port Constanța"
           }
         ]
       },
@@ -2124,37 +2124,37 @@
         "spot_est": 2400.0,
         "spot_fob": 2400.0,
         "news_count": 0,
-        "news_bias": 0.221,
+        "news_bias": 0.23,
         "momentum_pct": 1.46,
         "volatility_pct": 17.0,
         "sentiment": "Bullish (Creștere ↑)",
         "horizons": {
           "30d": {
-            "base_pct": 1.3,
-            "bull_pct": 6.06,
-            "bear_pct": -3.46,
-            "base_price": 2431.0,
-            "bull_price": 2545.0,
-            "bear_price": 2317.0,
-            "fob_base": 2431.0
+            "base_pct": 1.34,
+            "bull_pct": 6.1,
+            "bear_pct": -3.42,
+            "base_price": 2432.0,
+            "bull_price": 2546.0,
+            "bear_price": 2318.0,
+            "fob_base": 2432.0
           },
           "90d": {
-            "base_pct": 2.41,
-            "bull_pct": 10.91,
-            "bear_pct": -6.09,
-            "base_price": 2458.0,
-            "bull_price": 2662.0,
-            "bear_price": 2254.0,
-            "fob_base": 2458.0
+            "base_pct": 2.49,
+            "bull_pct": 10.99,
+            "bear_pct": -6.01,
+            "base_price": 2460.0,
+            "bull_price": 2664.0,
+            "bear_price": 2256.0,
+            "fob_base": 2460.0
           },
           "180d": {
-            "base_pct": 3.55,
-            "bull_pct": 15.79,
-            "bear_pct": -8.69,
-            "base_price": 2485.0,
-            "bull_price": 2779.0,
-            "bear_price": 2191.0,
-            "fob_base": 2485.0
+            "base_pct": 3.67,
+            "bull_pct": 15.91,
+            "bear_pct": -8.57,
+            "base_price": 2488.0,
+            "bull_price": 2782.0,
+            "bear_price": 2194.0,
+            "fob_base": 2488.0
           }
         },
         "drivers": [
@@ -2187,37 +2187,37 @@
         "spot_est": 2300.0,
         "spot_fob": 2300.0,
         "news_count": 1,
-        "news_bias": 0.106,
+        "news_bias": 0.11,
         "momentum_pct": 1.46,
         "volatility_pct": 18.0,
         "sentiment": "Bullish (Creștere ↑)",
         "horizons": {
           "30d": {
-            "base_pct": 0.77,
-            "bull_pct": 5.81,
-            "bear_pct": -4.27,
+            "base_pct": 0.78,
+            "bull_pct": 5.82,
+            "bear_pct": -4.26,
             "base_price": 2318.0,
             "bull_price": 2434.0,
             "bear_price": 2202.0,
             "fob_base": 2318.0
           },
           "90d": {
-            "base_pct": 1.43,
-            "bull_pct": 10.43,
-            "bear_pct": -7.57,
-            "base_price": 2333.0,
-            "bull_price": 2540.0,
-            "bear_price": 2126.0,
-            "fob_base": 2333.0
+            "base_pct": 1.46,
+            "bull_pct": 10.46,
+            "bear_pct": -7.54,
+            "base_price": 2334.0,
+            "bull_price": 2541.0,
+            "bear_price": 2127.0,
+            "fob_base": 2334.0
           },
           "180d": {
-            "base_pct": 2.1,
-            "bull_pct": 15.06,
-            "bear_pct": -10.86,
-            "base_price": 2348.0,
-            "bull_price": 2646.0,
-            "bear_price": 2050.0,
-            "fob_base": 2348.0
+            "base_pct": 2.15,
+            "bull_pct": 15.11,
+            "bear_pct": -10.81,
+            "base_price": 2349.0,
+            "bull_price": 2648.0,
+            "bear_price": 2051.0,
+            "fob_base": 2349.0
           }
         },
         "drivers": [
@@ -2250,37 +2250,37 @@
         "spot_est": 200.0,
         "spot_fob": 200.0,
         "news_count": 0,
-        "news_bias": 0.213,
+        "news_bias": 0.225,
         "momentum_pct": 0.0,
         "volatility_pct": 10.0,
         "sentiment": "Bullish (Creștere ↑)",
         "horizons": {
           "30d": {
-            "base_pct": 0.99,
-            "bull_pct": 3.79,
-            "bear_pct": -1.81,
+            "base_pct": 1.04,
+            "bull_pct": 3.84,
+            "bear_pct": -1.76,
             "base_price": 202.0,
             "bull_price": 208.0,
             "bear_price": 196.0,
             "fob_base": 202.0
           },
           "90d": {
-            "base_pct": 1.83,
-            "bull_pct": 6.83,
-            "bear_pct": -3.17,
+            "base_pct": 1.93,
+            "bull_pct": 6.93,
+            "bear_pct": -3.07,
             "base_price": 204.0,
             "bull_price": 214.0,
             "bear_price": 194.0,
             "fob_base": 204.0
           },
           "180d": {
-            "base_pct": 2.7,
-            "bull_pct": 9.9,
-            "bear_pct": -4.5,
-            "base_price": 205.0,
+            "base_pct": 2.84,
+            "bull_pct": 10.04,
+            "bear_pct": -4.36,
+            "base_price": 206.0,
             "bull_price": 220.0,
             "bear_price": 191.0,
-            "fob_base": 205.0
+            "fob_base": 206.0
           }
         },
         "drivers": [
@@ -2313,37 +2313,37 @@
         "spot_est": 1300.0,
         "spot_fob": 1300.0,
         "news_count": 0,
-        "news_bias": 0.183,
+        "news_bias": 0.199,
         "momentum_pct": 0.0,
         "volatility_pct": 12.0,
         "sentiment": "Bullish (Creștere ↑)",
         "horizons": {
           "30d": {
-            "base_pct": 0.85,
-            "bull_pct": 4.21,
-            "bear_pct": -2.51,
-            "base_price": 1311.0,
-            "bull_price": 1355.0,
-            "bear_price": 1267.0,
-            "fob_base": 1311.0
+            "base_pct": 0.92,
+            "bull_pct": 4.28,
+            "bear_pct": -2.44,
+            "base_price": 1312.0,
+            "bull_price": 1356.0,
+            "bear_price": 1268.0,
+            "fob_base": 1312.0
           },
           "90d": {
-            "base_pct": 1.57,
-            "bull_pct": 7.57,
-            "bear_pct": -4.43,
-            "base_price": 1320.0,
-            "bull_price": 1398.0,
-            "bear_price": 1242.0,
-            "fob_base": 1320.0
+            "base_pct": 1.71,
+            "bull_pct": 7.71,
+            "bear_pct": -4.29,
+            "base_price": 1322.0,
+            "bull_price": 1400.0,
+            "bear_price": 1244.0,
+            "fob_base": 1322.0
           },
           "180d": {
-            "base_pct": 2.31,
-            "bull_pct": 10.95,
-            "bear_pct": -6.33,
-            "base_price": 1330.0,
-            "bull_price": 1442.0,
-            "bear_price": 1218.0,
-            "fob_base": 1330.0
+            "base_pct": 2.52,
+            "bull_pct": 11.16,
+            "bear_pct": -6.12,
+            "base_price": 1333.0,
+            "bull_price": 1445.0,
+            "bear_price": 1220.0,
+            "fob_base": 1333.0
           }
         },
         "drivers": [
@@ -2376,33 +2376,33 @@
         "spot_est": 900.0,
         "spot_fob": 900.0,
         "news_count": 2,
-        "news_bias": 0.465,
+        "news_bias": 0.468,
         "momentum_pct": 0.0,
         "volatility_pct": 19.0,
         "sentiment": "Bullish (Creștere ↑)",
         "horizons": {
           "30d": {
-            "base_pct": 2.15,
-            "bull_pct": 7.47,
-            "bear_pct": -3.17,
+            "base_pct": 2.16,
+            "bull_pct": 7.48,
+            "bear_pct": -3.16,
             "base_price": 919.0,
             "bull_price": 967.0,
-            "bear_price": 871.0,
+            "bear_price": 872.0,
             "fob_base": 919.0
           },
           "90d": {
-            "base_pct": 3.99,
-            "bull_pct": 13.49,
-            "bear_pct": -5.51,
+            "base_pct": 4.02,
+            "bull_pct": 13.52,
+            "bear_pct": -5.48,
             "base_price": 936.0,
-            "bull_price": 1021.0,
-            "bear_price": 850.0,
+            "bull_price": 1022.0,
+            "bear_price": 851.0,
             "fob_base": 936.0
           },
           "180d": {
-            "base_pct": 5.88,
-            "bull_pct": 19.56,
-            "bear_pct": -7.8,
+            "base_pct": 5.92,
+            "bull_pct": 19.6,
+            "bear_pct": -7.76,
             "base_price": 953.0,
             "bull_price": 1076.0,
             "bear_price": 830.0,
@@ -2436,6 +2436,128 @@
     }
   },
   "news": [
+    {
+      "source": "Profit.ro",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Incident de securitate cibernetică la Michelin",
+      "summary": "Producătorul de anvelope Michelin, care a depășit în România afaceri de un miliard euro, anunță că o parte a sistemelor sale informatice este afectată de un incident de securitate cibernetică.",
+      "link": "https://www.profit.ro/povesti-cu-profit/auto-transporturi/incident-de-securitate-cibernetica-la-michelin-23110745?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "published": "01.01.2027 21:10",
+      "published_ts": 1798837800,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "BBC World Geopolitics",
+      "scope": "Internațional",
+      "category": "Internațional",
+      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+      "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "published": "01.01.2027 20:52",
+      "published_ts": 1798836728,
+      "pillar": "Geopolitică & Marea Neagră",
+      "pillars_all": [
+        "Geopolitică & Marea Neagră",
+        "Logistică & Port Constanța"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Economica.net",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Unde mai are loc KFC să se extindă în România. Strategia unui lanț cu peste 110 restaurante",
+      "summary": "La aproape 30 de ani de la intrarea pe piața românească și cu o rețea de 113 restaurante, managementul lanțului de restaurante KFC vede în continuare oportunități de dezvoltare în marile orașe ale țării, concomitent cu o...",
+      "link": "https://www.economica.net/unde-mai-are-loc-kfc-sa-se-extinda-in-romania-strategia-unui-lant-cu-peste-110-restaurante_1008007.html",
+      "published": "01.01.2027 19:59",
+      "published_ts": 1798833581,
+      "pillar": "Logistică & Port Constanța",
+      "pillars_all": [
+        "Logistică & Port Constanța"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "G4Media Economie",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "România și Bulgaria, declarație comună la 20 de ani de la aderarea la UE: de la dezvoltare economică la securitatea Mării Negre",
+      "summary": "România și Bulgaria își reafirmă angajamentul față de aprofundarea integrării europene și consolidarea cooperării bilaterale, la împlinirea a 20 de ani de la aderarea la Uniunea Europeană, relatează Mediafax. Cele două s...",
+      "link": "https://www.g4media.ro/romania-si-bulgaria-declaratie-comuna-la-20-de-ani-de-la-aderarea-la-ue-de-la-dezvoltare-economica-la-securitatea-marii-negre.html",
+      "published": "01.01.2027 19:07",
+      "published_ts": 1798830438,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Profit.ro",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Marii dezvoltatori de modele AI sunt obligați începând de astăzi să raporteze, în New York, incidentele critice de securitate rapid, în termen de maximum 72 de ore. Unele dintre cele mai stricte norme de siguranță din SUA",
+      "summary": "Marii dezvoltatori de modele AI sunt obligați începând de astăzi să raporteze, în New York, incidentele critice de securitate rapid, în termen de maximum 72 de ore de la descoperirea acestora. Este o lege care impune une...",
+      "link": "https://www.profit.ro/povesti-cu-profit/it-c/marii-dezvoltatori-modele-obligati-incepand-astazi-raporteze-new-york-incidentele-critice-securitate-rapid-termen-maximum-72-ore-unele-dintre-cele-stricte-norme-siguranta-sua-23110404?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "published": "01.01.2027 19:00",
+      "published_ts": 1798830000,
+      "pillar": "Logistică & Port Constanța",
+      "pillars_all": [
+        "Logistică & Port Constanța",
+        "Politici UE & Comerț"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 68
+    },
+    {
+      "source": "Profit.ro",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "VIDEO Dominic Fritz: Mi s-a cerut șpagă chiar când am intrat prima dată în România, pe la Nădlac, în 2003. Au vrut 20 euro, am dat 10",
+      "summary": "Liderul USR, Dominic Fritz, afirmă într-un mesaj video filmat la Nădlac, în contextul împlinirii a 20 de ani de la aderarea României în UE, că prin acest punct de frontieră a intrat pentru prima dată în România, în 2003,...",
+      "link": "https://www.profit.ro/stiri/politic/video-dominic-fritz-mi-s-a-cerut-spaga-chiar-cand-am-intrat-prima-data-in-romania-pe-la-nadlac-in-2003-au-vrut-20-euro-am-dat-10-23110346?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "published": "01.01.2027 18:42",
+      "published_ts": 1798828920,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
     {
       "source": "Economica.net",
       "scope": "Național",
@@ -2847,27 +2969,6 @@
       "severity": 68
     },
     {
-      "source": "G4Media Economie",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "Alegerile locale din Japonia, programate în aprilie, test decisiv pentru politicile premierului Takaichi / Printre temele fierbinți ale campaniei, problemele privind supraturismul",
-      "summary": "În Japonia vor avea loc alegeri locale la nivel național, în aprilie 2027, acestea fiind considerate un test decisiv pentru politicile prim-ministrului Sanae Takaichi și ale coaliției de guvernare, candidații urmând să s...",
-      "link": "https://www.g4media.ro/alegerile-locale-din-japonia-programate-in-aprilie-test-decisiv-pentru-politicile-guvernului-printre-temele-fierbinti-ale-campaniei-problemele-privind-supraturismul.html",
-      "published": "01.01.2027 13:26",
-      "published_ts": 1798810012,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)",
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
       "source": "Google News: Agricultură RO",
       "scope": "Național",
       "category": "Agricultură RO",
@@ -2899,26 +3000,6 @@
       "pillar": "Energie & Inputuri",
       "pillars_all": [
         "Energie & Inputuri",
-        "Logistică & Port Constanța"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Profit.ro",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Hit.ro - Un ecran spart, o baterie care se descarcă până la prânz sau un port USB care funcționează numai într-o anumită poziție nu înseamnă automat că ai nevoie de un telefon nou. Regula simplă care îți arată când nu mai merită să repari telefonul",
-      "summary": "Un ecran spart, o baterie care se descarcă până la prânz sau un port USB care funcționează numai într-o anumită poziție nu înseamnă automat că ai nevoie de un telefon nou. În multe situații, înlocuirea unei singure compo...",
-      "link": "https://www.profit.ro/povesti-cu-profit/it-c/hit-ecran-spart-baterie-descarca-pana-pranz-port-usb-functioneaza-numai-intr-anumita-pozitie-inseamna-automat-nevoie-telefon-regula-simpla-iti-arata-merita-repari-telefonul-23089728?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "published": "01.01.2027 12:59",
-      "published_ts": 1798808340,
-      "pillar": "Logistică & Port Constanța",
-      "pillars_all": [
         "Logistică & Port Constanța"
       ],
       "crops": [
@@ -3207,27 +3288,6 @@
       "pillar": "Energie & Inputuri",
       "pillars_all": [
         "Energie & Inputuri"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "BBC World Geopolitics",
-      "scope": "Internațional",
-      "category": "Internațional",
-      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-      "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-      "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-      "published": "01.01.2027 06:13",
-      "published_ts": 1798784023,
-      "pillar": "Geopolitică & Marea Neagră",
-      "pillars_all": [
-        "Geopolitică & Marea Neagră",
-        "Logistică & Port Constanța"
       ],
       "crops": [
         "all"
@@ -3601,67 +3661,6 @@
       ],
       "crops": [
         "porumb"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Agrointeligența",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Dumitru Jeacă revine în Ministerul Agriculturii pe un post cheie",
-      "summary": "Dumitru Jeacă, fost ofițer SRI și prefect al județului Constanța, revine pe funcția de secretar general adjunct în Ministerul Agriculturii și Dezvoltării Rurale. Jeacă a mai ocupat această funcție și în trecut, iar acum ...",
-      "link": "https://agrointel.ro/367329/dumitru-jeaca-revine-la-ministerul-agriculturii-pe-un-post-cheie",
-      "published": "31.12.2026 09:01",
-      "published_ts": 1798707689,
-      "pillar": "Logistică & Port Constanța",
-      "pillars_all": [
-        "Logistică & Port Constanța",
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Agrointeligența",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Ana Maria Cătăuță – noul președinte al Agenției Române pentru Investiții și Comerț Exterior",
-      "summary": "Finalul de an aduce și o numire nouă la conducerea Agenției Române pentru Investiții și Comerț Exterior. Șefia acestei instituții aflate în subordinea Guvernului și în coordonarea prim-ministrului este asigurată de acum ...",
-      "link": "https://agrointel.ro/367326/ana-maria-catauta-noul-presedinte-arice",
-      "published": "31.12.2026 08:40",
-      "published_ts": 1798706422,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "CursDeGuvernare",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "Fondurile europene din 2028-2034 vor funcționa după modelul PNRR. România trebuie să pregătească planul de reforme până în T3 2027/ Calendarul",
-      "summary": "România trebuie să transmită Comisiei Europene, până la finalul trimestrului al treilea din 2027, o primă versiune a Planului de Parteneriat Național și Regional (PPNR) pentru perioada 2028-2034, în vederea dialogului in...",
-      "link": "https://cursdeguvernare.ro/fondurile-europene-din-2028-2034-vor-functiona-dupa-modelul-pnrr-romania-trebuie-sa-pregateasca-planul-de-reforme-pana-in-t3-2027-calendarul.html",
-      "published": "31.12.2026 08:30",
-      "published_ts": 1798705806,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
       ],
       "signal": "Neutru / Monitorizare →",
       "tone": "neutral",
