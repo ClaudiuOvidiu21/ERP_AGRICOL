@@ -1,5 +1,5 @@
 {
-  "updated_at": "31.12.2026 21:30 UTC",
+  "updated_at": "01.01.2027 00:47 UTC",
   "fx": {
     "eur_ron": 5.349,
     "eur_delta_pct": -0.01,
@@ -121,8 +121,8 @@
     "corn_chg": -0.5,
     "oilseeds_eur": 502.08,
     "oilseeds_chg": 0.2,
-    "brent_usd": 90.16,
-    "brent_chg": 3.6,
+    "brent_usd": 90.26,
+    "brent_chg": 3.71,
     "natgas_usd": 2.7,
     "natgas_chg": -1.82
   },
@@ -140,7 +140,7 @@
       "est_barley": 1233.6,
       "oil_exch_ron": 2476.4,
       "est_sunflower": 2430.1,
-      "est_rapeseed": 2752.6,
+      "est_rapeseed": 2752.1,
       "brent_usd": 102.58,
       "natgas_usd": 3.02,
       "eur_ron": 5.24
@@ -158,7 +158,7 @@
       "est_barley": 1232.8,
       "oil_exch_ron": 2481.1,
       "est_sunflower": 2434.7,
-      "est_rapeseed": 2761.5,
+      "est_rapeseed": 2760.9,
       "brent_usd": 103.54,
       "natgas_usd": 2.91,
       "eur_ron": 5.24
@@ -176,7 +176,7 @@
       "est_barley": 1211.7,
       "oil_exch_ron": 2454.6,
       "est_sunflower": 2408.8,
-      "est_rapeseed": 2718.4,
+      "est_rapeseed": 2717.8,
       "brent_usd": 99.58,
       "natgas_usd": 2.89,
       "eur_ron": 5.23
@@ -194,7 +194,7 @@
       "est_barley": 1197.7,
       "oil_exch_ron": 2476.9,
       "est_sunflower": 2430.7,
-      "est_rapeseed": 2710.6,
+      "est_rapeseed": 2710.1,
       "brent_usd": 93.71,
       "natgas_usd": 3.29,
       "eur_ron": 5.24
@@ -212,7 +212,7 @@
       "est_barley": 1174.7,
       "oil_exch_ron": 2465.6,
       "est_sunflower": 2419.5,
-      "est_rapeseed": 2692.2,
+      "est_rapeseed": 2691.8,
       "brent_usd": 92.05,
       "natgas_usd": 3.29,
       "eur_ron": 5.25
@@ -230,7 +230,7 @@
       "est_barley": 1159.7,
       "oil_exch_ron": 2420.9,
       "est_sunflower": 2375.6,
-      "est_rapeseed": 2670.4,
+      "est_rapeseed": 2669.9,
       "brent_usd": 96.0,
       "natgas_usd": 3.17,
       "eur_ron": 5.25
@@ -248,7 +248,7 @@
       "est_barley": 1118.4,
       "oil_exch_ron": 2346.6,
       "est_sunflower": 2302.8,
-      "est_rapeseed": 2598.0,
+      "est_rapeseed": 2597.4,
       "brent_usd": 95.03,
       "natgas_usd": 3.34,
       "eur_ron": 5.25
@@ -266,7 +266,7 @@
       "est_barley": 1108.0,
       "oil_exch_ron": 2325.6,
       "est_sunflower": 2282.1,
-      "est_rapeseed": 2569.4,
+      "est_rapeseed": 2568.9,
       "brent_usd": 93.09,
       "natgas_usd": 3.23,
       "eur_ron": 5.24
@@ -284,7 +284,7 @@
       "est_barley": 1114.3,
       "oil_exch_ron": 2305.1,
       "est_sunflower": 2262.0,
-      "est_rapeseed": 2542.8,
+      "est_rapeseed": 2542.4,
       "brent_usd": 91.45,
       "natgas_usd": 3.14,
       "eur_ron": 5.23
@@ -302,7 +302,7 @@
       "est_barley": 1109.6,
       "oil_exch_ron": 2307.7,
       "est_sunflower": 2264.6,
-      "est_rapeseed": 2540.1,
+      "est_rapeseed": 2539.6,
       "brent_usd": 90.38,
       "natgas_usd": 3.09,
       "eur_ron": 5.23
@@ -320,7 +320,7 @@
       "est_barley": 1109.7,
       "oil_exch_ron": 2309.0,
       "est_sunflower": 2265.9,
-      "est_rapeseed": 2526.7,
+      "est_rapeseed": 2526.2,
       "brent_usd": 87.33,
       "natgas_usd": 3.12,
       "eur_ron": 5.24
@@ -338,7 +338,7 @@
       "est_barley": 1121.1,
       "oil_exch_ron": 2334.2,
       "est_sunflower": 2290.6,
-      "est_rapeseed": 2509.6,
+      "est_rapeseed": 2509.2,
       "brent_usd": 78.96,
       "natgas_usd": 3.24,
       "eur_ron": 5.22
@@ -356,7 +356,7 @@
       "est_barley": 1139.0,
       "oil_exch_ron": 2323.7,
       "est_sunflower": 2280.3,
-      "est_rapeseed": 2504.3,
+      "est_rapeseed": 2503.9,
       "brent_usd": 79.85,
       "natgas_usd": 3.23,
       "eur_ron": 5.23
@@ -374,7 +374,7 @@
       "est_barley": 1123.2,
       "oil_exch_ron": 2309.3,
       "est_sunflower": 2266.1,
-      "est_rapeseed": 2481.7,
+      "est_rapeseed": 2481.3,
       "brent_usd": 77.9,
       "natgas_usd": 3.25,
       "eur_ron": 5.23
@@ -392,7 +392,7 @@
       "est_barley": 1095.8,
       "oil_exch_ron": 2277.2,
       "est_sunflower": 2234.7,
-      "est_rapeseed": 2432.5,
+      "est_rapeseed": 2432.2,
       "brent_usd": 73.74,
       "natgas_usd": 3.22,
       "eur_ron": 5.19
@@ -410,7 +410,7 @@
       "est_barley": 1099.5,
       "oil_exch_ron": 2331.0,
       "est_sunflower": 2287.4,
-      "est_rapeseed": 2473.2,
+      "est_rapeseed": 2472.9,
       "brent_usd": 71.99,
       "natgas_usd": 3.23,
       "eur_ron": 5.23
@@ -428,7 +428,7 @@
       "est_barley": 1081.1,
       "oil_exch_ron": 2299.2,
       "est_sunflower": 2256.2,
-      "est_rapeseed": 2449.8,
+      "est_rapeseed": 2449.4,
       "brent_usd": 73.15,
       "natgas_usd": 3.18,
       "eur_ron": 5.24
@@ -446,7 +446,7 @@
       "est_barley": 1122.2,
       "oil_exch_ron": 2326.5,
       "est_sunflower": 2283.0,
-      "est_rapeseed": 2467.2,
+      "est_rapeseed": 2466.8,
       "brent_usd": 71.57,
       "natgas_usd": 3.22,
       "eur_ron": 5.22
@@ -464,7 +464,7 @@
       "est_barley": 1123.7,
       "oil_exch_ron": 2337.9,
       "est_sunflower": 2294.2,
-      "est_rapeseed": 2478.6,
+      "est_rapeseed": 2478.3,
       "brent_usd": 71.8,
       "natgas_usd": 3.2,
       "eur_ron": 5.22
@@ -482,7 +482,7 @@
       "est_barley": 1165.0,
       "oil_exch_ron": 2476.9,
       "est_sunflower": 2430.6,
-      "est_rapeseed": 2616.9,
+      "est_rapeseed": 2616.5,
       "brent_usd": 74.16,
       "natgas_usd": 3.27,
       "eur_ron": 5.23
@@ -500,7 +500,7 @@
       "est_barley": 1154.9,
       "oil_exch_ron": 2441.7,
       "est_sunflower": 2396.0,
-      "est_rapeseed": 2595.0,
+      "est_rapeseed": 2594.6,
       "brent_usd": 76.3,
       "natgas_usd": 3.01,
       "eur_ron": 5.23
@@ -518,7 +518,7 @@
       "est_barley": 1190.4,
       "oil_exch_ron": 2476.4,
       "est_sunflower": 2430.1,
-      "est_rapeseed": 2625.2,
+      "est_rapeseed": 2624.8,
       "brent_usd": 76.01,
       "natgas_usd": 2.94,
       "eur_ron": 5.23
@@ -536,7 +536,7 @@
       "est_barley": 1188.1,
       "oil_exch_ron": 2503.4,
       "est_sunflower": 2456.6,
-      "est_rapeseed": 2691.7,
+      "est_rapeseed": 2691.2,
       "brent_usd": 84.73,
       "natgas_usd": 2.9,
       "eur_ron": 5.24
@@ -554,7 +554,7 @@
       "est_barley": 1248.5,
       "oil_exch_ron": 2473.3,
       "est_sunflower": 2427.0,
-      "est_rapeseed": 2661.8,
+      "est_rapeseed": 2661.4,
       "brent_usd": 84.23,
       "natgas_usd": 2.86,
       "eur_ron": 5.23
@@ -572,7 +572,7 @@
       "est_barley": 1264.0,
       "oil_exch_ron": 2497.7,
       "est_sunflower": 2451.0,
-      "est_rapeseed": 2702.7,
+      "est_rapeseed": 2702.2,
       "brent_usd": 88.1,
       "natgas_usd": 2.91,
       "eur_ron": 5.24
@@ -590,7 +590,7 @@
       "est_barley": 1262.4,
       "oil_exch_ron": 2523.9,
       "est_sunflower": 2476.8,
-      "est_rapeseed": 2740.6,
+      "est_rapeseed": 2740.1,
       "brent_usd": 91.01,
       "natgas_usd": 2.87,
       "eur_ron": 5.23
@@ -608,7 +608,7 @@
       "est_barley": 1295.5,
       "oil_exch_ron": 2561.2,
       "est_sunflower": 2513.4,
-      "est_rapeseed": 2821.0,
+      "est_rapeseed": 2820.5,
       "brent_usd": 100.69,
       "natgas_usd": 2.92,
       "eur_ron": 5.23
@@ -626,7 +626,7 @@
       "est_barley": 1269.8,
       "oil_exch_ron": 2578.0,
       "est_sunflower": 2529.8,
-      "est_rapeseed": 2817.6,
+      "est_rapeseed": 2817.1,
       "brent_usd": 96.78,
       "natgas_usd": 2.87,
       "eur_ron": 5.22
@@ -644,7 +644,7 @@
       "est_barley": 1245.0,
       "oil_exch_ron": 2503.6,
       "est_sunflower": 2456.8,
-      "est_rapeseed": 2688.9,
+      "est_rapeseed": 2688.4,
       "brent_usd": 84.09,
       "natgas_usd": 2.66,
       "eur_ron": 5.22
@@ -662,7 +662,7 @@
       "est_barley": 1240.0,
       "oil_exch_ron": 2441.2,
       "est_sunflower": 2395.5,
-      "est_rapeseed": 2655.5,
+      "est_rapeseed": 2655.0,
       "brent_usd": 89.03,
       "natgas_usd": 2.76,
       "eur_ron": 5.24
@@ -680,7 +680,7 @@
       "est_barley": 1204.4,
       "oil_exch_ron": 2430.3,
       "est_sunflower": 2384.9,
-      "est_rapeseed": 2650.8,
+      "est_rapeseed": 2650.3,
       "brent_usd": 90.12,
       "natgas_usd": 2.75,
       "eur_ron": 5.24
@@ -698,7 +698,7 @@
       "est_barley": 1207.0,
       "oil_exch_ron": 2399.6,
       "est_sunflower": 2354.8,
-      "est_rapeseed": 2571.2,
+      "est_rapeseed": 2570.8,
       "brent_usd": 79.36,
       "natgas_usd": 2.68,
       "eur_ron": 5.25
@@ -716,7 +716,7 @@
       "est_barley": 1194.9,
       "oil_exch_ron": 2404.3,
       "est_sunflower": 2359.4,
-      "est_rapeseed": 2590.5,
+      "est_rapeseed": 2590.1,
       "brent_usd": 82.49,
       "natgas_usd": 2.64,
       "eur_ron": 5.25
@@ -734,7 +734,7 @@
       "est_barley": 1203.6,
       "oil_exch_ron": 2398.1,
       "est_sunflower": 2353.3,
-      "est_rapeseed": 2590.0,
+      "est_rapeseed": 2589.5,
       "brent_usd": 83.55,
       "natgas_usd": 2.66,
       "eur_ron": 5.24
@@ -752,7 +752,7 @@
       "est_barley": 1187.1,
       "oil_exch_ron": 2374.9,
       "est_sunflower": 2330.6,
-      "est_rapeseed": 2594.5,
+      "est_rapeseed": 2594.0,
       "brent_usd": 88.91,
       "natgas_usd": 2.77,
       "eur_ron": 5.23
@@ -770,7 +770,7 @@
       "est_barley": 1225.8,
       "oil_exch_ron": 2417.9,
       "est_sunflower": 2372.7,
-      "est_rapeseed": 2624.9,
+      "est_rapeseed": 2624.4,
       "brent_usd": 87.07,
       "natgas_usd": 2.73,
       "eur_ron": 5.23
@@ -788,7 +788,7 @@
       "est_barley": 1266.0,
       "oil_exch_ron": 2433.9,
       "est_sunflower": 2388.4,
-      "est_rapeseed": 2646.5,
+      "est_rapeseed": 2646.0,
       "brent_usd": 88.52,
       "natgas_usd": 2.73,
       "eur_ron": 5.24
@@ -806,7 +806,7 @@
       "est_barley": 1256.4,
       "oil_exch_ron": 2489.9,
       "est_sunflower": 2443.4,
-      "est_rapeseed": 2709.5,
+      "est_rapeseed": 2709.0,
       "brent_usd": 91.02,
       "natgas_usd": 2.78,
       "eur_ron": 5.24
@@ -824,7 +824,7 @@
       "est_barley": 1295.8,
       "oil_exch_ron": 2536.2,
       "est_sunflower": 2488.8,
-      "est_rapeseed": 2765.1,
+      "est_rapeseed": 2764.6,
       "brent_usd": 93.78,
       "natgas_usd": 2.73,
       "eur_ron": 5.25
@@ -842,7 +842,7 @@
       "est_barley": 1298.5,
       "oil_exch_ron": 2545.0,
       "est_sunflower": 2497.5,
-      "est_rapeseed": 2776.0,
+      "est_rapeseed": 2775.5,
       "brent_usd": 94.39,
       "natgas_usd": 2.77,
       "eur_ron": 5.25
@@ -860,7 +860,7 @@
       "est_barley": 1318.1,
       "oil_exch_ron": 2551.3,
       "est_sunflower": 2503.6,
-      "est_rapeseed": 2753.9,
+      "est_rapeseed": 2753.4,
       "brent_usd": 88.58,
       "natgas_usd": 2.77,
       "eur_ron": 5.25
@@ -878,7 +878,7 @@
       "est_barley": 1400.5,
       "oil_exch_ron": 2610.5,
       "est_sunflower": 2561.7,
-      "est_rapeseed": 2813.3,
+      "est_rapeseed": 2812.8,
       "brent_usd": 89.7,
       "natgas_usd": 2.91,
       "eur_ron": 5.25
@@ -896,7 +896,7 @@
       "est_barley": 1433.4,
       "oil_exch_ron": 2651.5,
       "est_sunflower": 2602.0,
-      "est_rapeseed": 2848.9,
+      "est_rapeseed": 2848.4,
       "brent_usd": 89.31,
       "natgas_usd": 2.89,
       "eur_ron": 5.25
@@ -914,7 +914,7 @@
       "est_barley": 1437.7,
       "oil_exch_ron": 2714.9,
       "est_sunflower": 2664.1,
-      "est_rapeseed": 2932.4,
+      "est_rapeseed": 2931.8,
       "brent_usd": 94.65,
       "natgas_usd": 2.9,
       "eur_ron": 5.25
@@ -932,7 +932,7 @@
       "est_barley": 1393.4,
       "oil_exch_ron": 2708.7,
       "est_sunflower": 2658.0,
-      "est_rapeseed": 2930.8,
+      "est_rapeseed": 2930.3,
       "brent_usd": 95.52,
       "natgas_usd": 2.91,
       "eur_ron": 5.24
@@ -950,7 +950,7 @@
       "est_barley": 1367.5,
       "oil_exch_ron": 2687.9,
       "est_sunflower": 2637.7,
-      "est_rapeseed": 2915.5,
+      "est_rapeseed": 2915.0,
       "brent_usd": 96.28,
       "natgas_usd": 2.97,
       "eur_ron": 5.25
@@ -968,7 +968,7 @@
       "est_barley": 1385.0,
       "oil_exch_ron": 2706.1,
       "est_sunflower": 2655.5,
-      "est_rapeseed": 2940.0,
+      "est_rapeseed": 2939.4,
       "brent_usd": 97.92,
       "natgas_usd": 2.92,
       "eur_ron": 5.25
@@ -986,7 +986,7 @@
       "est_barley": 1378.5,
       "oil_exch_ron": 2734.1,
       "est_sunflower": 2683.0,
-      "est_rapeseed": 3012.1,
+      "est_rapeseed": 3011.5,
       "brent_usd": 107.63,
       "natgas_usd": 2.83,
       "eur_ron": 5.25
@@ -1004,7 +1004,7 @@
       "est_barley": 1354.3,
       "oil_exch_ron": 2659.8,
       "est_sunflower": 2610.1,
-      "est_rapeseed": 2929.8,
+      "est_rapeseed": 2929.2,
       "brent_usd": 104.61,
       "natgas_usd": 2.83,
       "eur_ron": 5.25
@@ -1022,7 +1022,7 @@
       "est_barley": 1404.1,
       "oil_exch_ron": 2739.8,
       "est_sunflower": 2688.6,
-      "est_rapeseed": 3022.7,
+      "est_rapeseed": 3022.1,
       "brent_usd": 108.75,
       "natgas_usd": 2.92,
       "eur_ron": 5.25
@@ -1040,7 +1040,7 @@
       "est_barley": 1400.3,
       "oil_exch_ron": 2747.1,
       "est_sunflower": 2695.7,
-      "est_rapeseed": 3010.5,
+      "est_rapeseed": 3009.9,
       "brent_usd": 104.82,
       "natgas_usd": 2.9,
       "eur_ron": 5.26
@@ -1058,7 +1058,7 @@
       "est_barley": 1381.2,
       "oil_exch_ron": 2713.3,
       "est_sunflower": 2662.6,
-      "est_rapeseed": 2975.1,
+      "est_rapeseed": 2974.5,
       "brent_usd": 103.87,
       "natgas_usd": 2.91,
       "eur_ron": 5.26
@@ -1076,7 +1076,7 @@
       "est_barley": 1395.7,
       "oil_exch_ron": 2764.3,
       "est_sunflower": 2712.7,
-      "est_rapeseed": 2999.5,
+      "est_rapeseed": 2999.0,
       "brent_usd": 99.25,
       "natgas_usd": 2.96,
       "eur_ron": 5.27
@@ -1094,7 +1094,7 @@
       "est_barley": 1374.4,
       "oil_exch_ron": 2747.6,
       "est_sunflower": 2696.3,
-      "est_rapeseed": 3019.5,
+      "est_rapeseed": 3018.9,
       "brent_usd": 106.6,
       "natgas_usd": 3.3,
       "eur_ron": 5.27
@@ -1112,7 +1112,7 @@
       "est_barley": 1370.2,
       "oil_exch_ron": 2750.8,
       "est_sunflower": 2699.4,
-      "est_rapeseed": 3011.5,
+      "est_rapeseed": 3010.9,
       "brent_usd": 104.32,
       "natgas_usd": 3.2,
       "eur_ron": 5.27
@@ -1130,7 +1130,7 @@
       "est_barley": 1351.2,
       "oil_exch_ron": 2706.5,
       "est_sunflower": 2655.9,
-      "est_rapeseed": 2962.7,
+      "est_rapeseed": 2962.2,
       "brent_usd": 102.59,
       "natgas_usd": 3.01,
       "eur_ron": 5.27
@@ -1148,7 +1148,7 @@
       "est_barley": 1338.6,
       "oil_exch_ron": 2713.4,
       "est_sunflower": 2662.7,
-      "est_rapeseed": 2967.7,
+      "est_rapeseed": 2967.1,
       "brent_usd": 102.31,
       "natgas_usd": 2.97,
       "eur_ron": 5.34
@@ -1166,7 +1166,7 @@
       "est_barley": 1332.5,
       "oil_exch_ron": 2696.1,
       "est_sunflower": 2645.7,
-      "est_rapeseed": 2951.6,
+      "est_rapeseed": 2951.1,
       "brent_usd": 102.25,
       "natgas_usd": 3.04,
       "eur_ron": 5.33
@@ -1184,7 +1184,7 @@
       "est_barley": 1371.9,
       "oil_exch_ron": 2753.5,
       "est_sunflower": 2702.1,
-      "est_rapeseed": 2996.0,
+      "est_rapeseed": 2995.5,
       "brent_usd": 100.58,
       "natgas_usd": 3.11,
       "eur_ron": 5.34
@@ -1202,7 +1202,7 @@
       "est_barley": 1337.5,
       "oil_exch_ron": 2720.7,
       "est_sunflower": 2669.9,
-      "est_rapeseed": 2983.8,
+      "est_rapeseed": 2983.3,
       "brent_usd": 104.28,
       "natgas_usd": 3.17,
       "eur_ron": 5.34
@@ -1220,7 +1220,7 @@
       "est_barley": 1301.0,
       "oil_exch_ron": 2725.1,
       "est_sunflower": 2674.2,
-      "est_rapeseed": 2990.0,
+      "est_rapeseed": 2989.4,
       "brent_usd": 104.72,
       "natgas_usd": 3.22,
       "eur_ron": 5.33
@@ -1238,7 +1238,7 @@
       "est_barley": 1301.3,
       "oil_exch_ron": 2707.7,
       "est_sunflower": 2657.1,
-      "est_rapeseed": 2978.7,
+      "est_rapeseed": 2978.2,
       "brent_usd": 105.69,
       "natgas_usd": 3.28,
       "eur_ron": 5.33
@@ -1256,7 +1256,7 @@
       "est_barley": 1298.1,
       "oil_exch_ron": 2664.0,
       "est_sunflower": 2614.2,
-      "est_rapeseed": 2939.9,
+      "est_rapeseed": 2939.3,
       "brent_usd": 105.92,
       "natgas_usd": 3.24,
       "eur_ron": 5.33
@@ -1274,7 +1274,7 @@
       "est_barley": 1280.0,
       "oil_exch_ron": 2655.3,
       "est_sunflower": 2605.6,
-      "est_rapeseed": 2950.8,
+      "est_rapeseed": 2950.2,
       "brent_usd": 109.86,
       "natgas_usd": 3.12,
       "eur_ron": 5.32
@@ -1292,7 +1292,7 @@
       "est_barley": 1246.6,
       "oil_exch_ron": 2627.9,
       "est_sunflower": 2578.8,
-      "est_rapeseed": 2920.7,
+      "est_rapeseed": 2920.1,
       "brent_usd": 108.79,
       "natgas_usd": 2.96,
       "eur_ron": 5.32
@@ -1310,7 +1310,7 @@
       "est_barley": 1225.7,
       "oil_exch_ron": 2647.8,
       "est_sunflower": 2598.4,
-      "est_rapeseed": 2959.9,
+      "est_rapeseed": 2959.3,
       "brent_usd": 113.17,
       "natgas_usd": 2.8,
       "eur_ron": 5.34
@@ -1328,7 +1328,7 @@
       "est_barley": 1211.6,
       "oil_exch_ron": 2627.9,
       "est_sunflower": 2578.8,
-      "est_rapeseed": 2954.3,
+      "est_rapeseed": 2953.7,
       "brent_usd": 115.81,
       "natgas_usd": 2.6,
       "eur_ron": 5.35
@@ -1346,7 +1346,7 @@
       "est_barley": 1184.2,
       "oil_exch_ron": 2587.6,
       "est_sunflower": 2539.2,
-      "est_rapeseed": 2915.2,
+      "est_rapeseed": 2914.6,
       "brent_usd": 115.32,
       "natgas_usd": 2.82,
       "eur_ron": 5.34
@@ -1364,7 +1364,7 @@
       "est_barley": 1184.3,
       "oil_exch_ron": 2578.0,
       "est_sunflower": 2529.8,
-      "est_rapeseed": 2917.5,
+      "est_rapeseed": 2916.9,
       "brent_usd": 117.64,
       "natgas_usd": 2.9,
       "eur_ron": 5.33
@@ -1382,7 +1382,7 @@
       "est_barley": 1174.8,
       "oil_exch_ron": 2537.4,
       "est_sunflower": 2490.0,
-      "est_rapeseed": 2813.2,
+      "est_rapeseed": 2812.6,
       "brent_usd": 103.6,
       "natgas_usd": 2.89,
       "eur_ron": 5.33
@@ -1400,7 +1400,7 @@
       "est_barley": 1174.2,
       "oil_exch_ron": 2495.7,
       "est_sunflower": 2449.1,
-      "est_rapeseed": 2749.7,
+      "est_rapeseed": 2749.1,
       "brent_usd": 98.29,
       "natgas_usd": 2.95,
       "eur_ron": 5.34
@@ -1418,7 +1418,7 @@
       "est_barley": 1156.5,
       "oil_exch_ron": 2493.6,
       "est_sunflower": 2447.0,
-      "est_rapeseed": 2720.4,
+      "est_rapeseed": 2719.9,
       "brent_usd": 92.57,
       "natgas_usd": 3.22,
       "eur_ron": 5.33
@@ -1436,7 +1436,7 @@
       "est_barley": 1181.5,
       "oil_exch_ron": 2597.1,
       "est_sunflower": 2548.6,
-      "est_rapeseed": 2815.8,
+      "est_rapeseed": 2815.3,
       "brent_usd": 92.76,
       "natgas_usd": 3.21,
       "eur_ron": 5.34
@@ -1454,7 +1454,7 @@
       "est_barley": 1171.1,
       "oil_exch_ron": 2626.7,
       "est_sunflower": 2577.6,
-      "est_rapeseed": 2857.5,
+      "est_rapeseed": 2857.0,
       "brent_usd": 95.84,
       "natgas_usd": 3.23,
       "eur_ron": 5.34
@@ -1472,7 +1472,7 @@
       "est_barley": 1174.8,
       "oil_exch_ron": 2589.7,
       "est_sunflower": 2541.3,
-      "est_rapeseed": 2810.9,
+      "est_rapeseed": 2810.4,
       "brent_usd": 93.14,
       "natgas_usd": 3.21,
       "eur_ron": 5.34
@@ -1490,7 +1490,7 @@
       "est_barley": 1145.7,
       "oil_exch_ron": 2551.7,
       "est_sunflower": 2504.0,
-      "est_rapeseed": 2770.5,
+      "est_rapeseed": 2770.0,
       "brent_usd": 91.98,
       "natgas_usd": 3.27,
       "eur_ron": 5.34
@@ -1508,7 +1508,7 @@
       "est_barley": 1139.9,
       "oil_exch_ron": 2596.6,
       "est_sunflower": 2548.0,
-      "est_rapeseed": 2799.0,
+      "est_rapeseed": 2798.6,
       "brent_usd": 89.37,
       "natgas_usd": 3.18,
       "eur_ron": 5.34
@@ -1526,7 +1526,7 @@
       "est_barley": 1129.6,
       "oil_exch_ron": 2628.8,
       "est_sunflower": 2579.7,
-      "est_rapeseed": 2853.6,
+      "est_rapeseed": 2853.1,
       "brent_usd": 94.61,
       "natgas_usd": 3.27,
       "eur_ron": 5.34
@@ -1544,7 +1544,7 @@
       "est_barley": 1134.9,
       "oil_exch_ron": 2670.8,
       "est_sunflower": 2620.9,
-      "est_rapeseed": 2895.9,
+      "est_rapeseed": 2895.4,
       "brent_usd": 95.44,
       "natgas_usd": 3.49,
       "eur_ron": 5.33
@@ -1562,7 +1562,7 @@
       "est_barley": 1133.8,
       "oil_exch_ron": 2685.9,
       "est_sunflower": 2635.7,
-      "est_rapeseed": 2906.5,
+      "est_rapeseed": 2906.0,
       "brent_usd": 94.79,
       "natgas_usd": 3.48,
       "eur_ron": 5.34
@@ -1580,7 +1580,7 @@
       "est_barley": 1131.2,
       "oil_exch_ron": 2661.9,
       "est_sunflower": 2612.1,
-      "est_rapeseed": 2875.7,
+      "est_rapeseed": 2875.2,
       "brent_usd": 92.94,
       "natgas_usd": 3.66,
       "eur_ron": 5.33
@@ -1598,7 +1598,7 @@
       "est_barley": 1118.0,
       "oil_exch_ron": 2656.5,
       "est_sunflower": 2606.8,
-      "est_rapeseed": 2856.2,
+      "est_rapeseed": 2855.8,
       "brent_usd": 89.89,
       "natgas_usd": 3.48,
       "eur_ron": 5.35
@@ -1616,7 +1616,7 @@
       "est_barley": 1097.0,
       "oil_exch_ron": 2687.7,
       "est_sunflower": 2637.5,
-      "est_rapeseed": 2883.8,
+      "est_rapeseed": 2883.4,
       "brent_usd": 89.7,
       "natgas_usd": 3.65,
       "eur_ron": 5.35
@@ -1634,7 +1634,7 @@
       "est_barley": 1078.2,
       "oil_exch_ron": 2671.6,
       "est_sunflower": 2621.7,
-      "est_rapeseed": 2845.5,
+      "est_rapeseed": 2845.0,
       "brent_usd": 84.77,
       "natgas_usd": 3.97,
       "eur_ron": 5.34
@@ -1652,7 +1652,7 @@
       "est_barley": 1129.5,
       "oil_exch_ron": 2621.4,
       "est_sunflower": 2572.4,
-      "est_rapeseed": 2792.0,
+      "est_rapeseed": 2791.6,
       "brent_usd": 83.17,
       "natgas_usd": 3.85,
       "eur_ron": 5.34
@@ -1670,7 +1670,7 @@
       "est_barley": 1114.0,
       "oil_exch_ron": 2661.6,
       "est_sunflower": 2611.8,
-      "est_rapeseed": 2859.8,
+      "est_rapeseed": 2859.3,
       "brent_usd": 89.66,
       "natgas_usd": 3.61,
       "eur_ron": 5.34
@@ -1688,7 +1688,7 @@
       "est_barley": 1124.9,
       "oil_exch_ron": 2732.0,
       "est_sunflower": 2680.9,
-      "est_rapeseed": 2928.6,
+      "est_rapeseed": 2928.1,
       "brent_usd": 90.61,
       "natgas_usd": 3.5,
       "eur_ron": 5.33
@@ -1706,7 +1706,7 @@
       "est_barley": 1119.8,
       "oil_exch_ron": 2714.9,
       "est_sunflower": 2664.2,
-      "est_rapeseed": 2913.2,
+      "est_rapeseed": 2912.7,
       "brent_usd": 90.65,
       "natgas_usd": 3.54,
       "eur_ron": 5.34
@@ -1724,7 +1724,7 @@
       "est_barley": 1091.5,
       "oil_exch_ron": 2655.7,
       "est_sunflower": 2606.1,
-      "est_rapeseed": 2856.8,
+      "est_rapeseed": 2856.3,
       "brent_usd": 90.15,
       "natgas_usd": 2.99,
       "eur_ron": 5.34
@@ -1742,7 +1742,7 @@
       "est_barley": 1116.3,
       "oil_exch_ron": 2680.8,
       "est_sunflower": 2630.7,
-      "est_rapeseed": 2864.8,
+      "est_rapeseed": 2864.3,
       "brent_usd": 87.03,
       "natgas_usd": 2.75,
       "eur_ron": 5.35
@@ -1761,7 +1761,7 @@
       "oil_exch_ron": 2681.1,
       "est_sunflower": 2631.0,
       "est_rapeseed": 2880.0,
-      "brent_usd": 90.16,
+      "brent_usd": 90.26,
       "natgas_usd": 2.7,
       "eur_ron": 5.34
     }
@@ -1906,27 +1906,27 @@
   },
   "polycrisis": {
     "pillar_scores": {
-      "Geopolitică & Marea Neagră": 55.7,
-      "Energie & Inputuri": 71.0,
-      "Macro & Valutar (EUR/RON)": 58.8,
-      "Climă & Recolte": 58.0,
-      "Logistică & Port Constanța": 57.7,
-      "Politici UE & Comerț": 56.0
+      "Geopolitică & Marea Neagră": 59.9,
+      "Energie & Inputuri": 75.4,
+      "Macro & Valutar (EUR/RON)": 60.6,
+      "Climă & Recolte": 58.5,
+      "Logistică & Port Constanța": 58.3,
+      "Politici UE & Comerț": 55.2
     },
-    "composite": 74.7,
+    "composite": 76.8,
     "elevated_count": 6,
     "regime": "Critic / Contagiune Activă"
   },
   "forecasts": {
-    "generated_at": "31.12.2026 21:30 UTC",
+    "generated_at": "01.01.2027 00:47 UTC",
     "methodology": "Model hibrid transparent: sentiment știri (agricultură, economie agrară, economie politică RO/UE) ponderat pe sensibilitatea fiecărei culturi + momentum bursier (MA20/MA60) + benzi de volatilitate istorică (±1σ).",
     "pillar_bias": {
-      "Geopolitică & Marea Neagră": 0.34,
-      "Energie & Inputuri": 0.237,
-      "Macro & Valutar (EUR/RON)": 0.075,
-      "Climă & Recolte": 0.066,
-      "Logistică & Port Constanța": 0.113,
-      "Politici UE & Comerț": 0.107
+      "Geopolitică & Marea Neagră": 0.389,
+      "Energie & Inputuri": 0.342,
+      "Macro & Valutar (EUR/RON)": 0.15,
+      "Climă & Recolte": 0.073,
+      "Logistică & Port Constanța": 0.136,
+      "Politici UE & Comerț": 0.08
     },
     "crops": {
       "grau": {
@@ -1935,37 +1935,37 @@
         "spot_est": 950.0,
         "spot_fob": 950.0,
         "news_count": 4,
-        "news_bias": -0.008,
+        "news_bias": 0.008,
         "momentum_pct": -6.6,
         "volatility_pct": 26.8,
         "sentiment": "Bearish (Scădere ↓)",
         "horizons": {
           "30d": {
-            "base_pct": -1.28,
-            "bull_pct": 6.22,
-            "bear_pct": -8.78,
-            "base_price": 938.0,
-            "bull_price": 1009.0,
+            "base_pct": -1.21,
+            "bull_pct": 6.29,
+            "bear_pct": -8.71,
+            "base_price": 939.0,
+            "bull_price": 1010.0,
             "bear_price": 867.0,
-            "fob_base": 938.0
+            "fob_base": 939.0
           },
           "90d": {
-            "base_pct": -2.39,
-            "bull_pct": 10.99,
-            "bear_pct": -15.77,
-            "base_price": 927.0,
-            "bull_price": 1054.0,
-            "bear_price": 800.0,
-            "fob_base": 927.0
+            "base_pct": -2.25,
+            "bull_pct": 11.13,
+            "bear_pct": -15.63,
+            "base_price": 929.0,
+            "bull_price": 1056.0,
+            "bear_price": 802.0,
+            "fob_base": 929.0
           },
           "180d": {
-            "base_pct": -3.52,
-            "bull_pct": 15.75,
-            "bear_pct": -22.79,
-            "base_price": 917.0,
-            "bull_price": 1100.0,
-            "bear_price": 733.0,
-            "fob_base": 917.0
+            "base_pct": -3.32,
+            "bull_pct": 15.95,
+            "bear_pct": -22.59,
+            "base_price": 918.0,
+            "bull_price": 1102.0,
+            "bear_price": 735.0,
+            "fob_base": 918.0
           }
         },
         "drivers": [
@@ -1998,37 +1998,37 @@
         "spot_est": 850.0,
         "spot_fob": 850.0,
         "news_count": 1,
-        "news_bias": 0.073,
+        "news_bias": 0.088,
         "momentum_pct": -6.6,
         "volatility_pct": 26.8,
         "sentiment": "Bearish (Scădere ↓)",
         "horizons": {
           "30d": {
-            "base_pct": -0.91,
-            "bull_pct": 6.59,
-            "bear_pct": -8.41,
-            "base_price": 842.0,
-            "bull_price": 906.0,
+            "base_pct": -0.84,
+            "bull_pct": 6.66,
+            "bear_pct": -8.34,
+            "base_price": 843.0,
+            "bull_price": 907.0,
             "bear_price": 779.0,
-            "fob_base": 842.0
+            "fob_base": 843.0
           },
           "90d": {
-            "base_pct": -1.69,
-            "bull_pct": 11.69,
-            "bear_pct": -15.07,
-            "base_price": 836.0,
-            "bull_price": 949.0,
-            "bear_price": 722.0,
-            "fob_base": 836.0
+            "base_pct": -1.57,
+            "bull_pct": 11.81,
+            "bear_pct": -14.95,
+            "base_price": 837.0,
+            "bull_price": 950.0,
+            "bear_price": 723.0,
+            "fob_base": 837.0
           },
           "180d": {
-            "base_pct": -2.49,
-            "bull_pct": 16.78,
-            "bear_pct": -21.76,
-            "base_price": 829.0,
-            "bull_price": 993.0,
-            "bear_price": 665.0,
-            "fob_base": 829.0
+            "base_pct": -2.31,
+            "bull_pct": 16.96,
+            "bear_pct": -21.58,
+            "base_price": 830.0,
+            "bull_price": 994.0,
+            "bear_price": 667.0,
+            "fob_base": 830.0
           }
         },
         "drivers": [
@@ -2040,16 +2040,16 @@
             "pillar": "Climă & Recolte"
           },
           {
-            "title": "'The toughest year for Cubans' - BBC reports from Havana",
+            "title": "Trump raises US auto tariffs on Canada in trade war escalation",
             "source": "BBC World Geopolitics",
             "category": "Internațional",
             "tone": "bullish",
-            "pillar": "Logistică & Port Constanța"
+            "pillar": "Geopolitică & Marea Neagră"
           },
           {
-            "title": "FOTO Anunț important pentru clienții Băncii Transilvania. Telefonul devine aparat de încasat bani în doar 20 de minute. Noi facilități în aplicația folosită de peste 600.000 de firme",
-            "source": "Economica.net",
-            "category": "Economie Agrară",
+            "title": "'The toughest year for Cubans' - BBC reports from Havana",
+            "source": "BBC World Geopolitics",
+            "category": "Internațional",
             "tone": "bullish",
             "pillar": "Logistică & Port Constanța"
           }
@@ -2060,38 +2060,38 @@
         "name": "Porumb",
         "spot_est": 950.0,
         "spot_fob": 950.0,
-        "news_count": 5,
-        "news_bias": 0.139,
+        "news_count": 4,
+        "news_bias": 0.172,
         "momentum_pct": -1.71,
         "volatility_pct": 21.7,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": 0.32,
-            "bull_pct": 6.41,
-            "bear_pct": -5.77,
-            "base_price": 953.0,
-            "bull_price": 1011.0,
-            "bear_price": 895.0,
-            "fob_base": 953.0
+            "base_pct": 0.47,
+            "bull_pct": 6.56,
+            "bear_pct": -5.62,
+            "base_price": 954.0,
+            "bull_price": 1012.0,
+            "bear_price": 897.0,
+            "fob_base": 954.0
           },
           "90d": {
-            "base_pct": 0.6,
-            "bull_pct": 11.47,
-            "bear_pct": -10.27,
-            "base_price": 956.0,
-            "bull_price": 1059.0,
-            "bear_price": 852.0,
-            "fob_base": 956.0
+            "base_pct": 0.87,
+            "bull_pct": 11.74,
+            "bear_pct": -10.0,
+            "base_price": 958.0,
+            "bull_price": 1062.0,
+            "bear_price": 855.0,
+            "fob_base": 958.0
           },
           "180d": {
-            "base_pct": 0.88,
-            "bull_pct": 16.53,
-            "bear_pct": -14.77,
-            "base_price": 958.0,
-            "bull_price": 1107.0,
-            "bear_price": 810.0,
-            "fob_base": 958.0
+            "base_pct": 1.29,
+            "bull_pct": 16.94,
+            "bear_pct": -14.36,
+            "base_price": 962.0,
+            "bull_price": 1111.0,
+            "bear_price": 814.0,
+            "fob_base": 962.0
           }
         },
         "drivers": [
@@ -2103,18 +2103,18 @@
             "pillar": "Climă & Recolte"
           },
           {
-            "title": "AACR extinde digitalizarea: avize aeronautice online în Clinceni, Cornetu, Ploiești și Strejnicu",
-            "source": "Economedia",
-            "category": "Economie Agrară",
-            "tone": "neutral",
-            "pillar": "Climă & Recolte"
-          },
-          {
             "title": "Household energy bills forecast to fall in spring - but by just 1%",
             "source": "BBC Business",
             "category": "Internațional",
             "tone": "neutral",
             "pillar": "Energie & Inputuri"
+          },
+          {
+            "title": "Ucraina a prelungit licențierea exporturilor de cereale către România și a stabilit o cotă pentru zahăr",
+            "source": "Agrointeligența",
+            "category": "Agricultură RO",
+            "tone": "neutral",
+            "pillar": "Climă & Recolte"
           }
         ]
       },
@@ -2124,37 +2124,37 @@
         "spot_est": 2400.0,
         "spot_fob": 2400.0,
         "news_count": 2,
-        "news_bias": 0.075,
+        "news_bias": 0.092,
         "momentum_pct": 1.44,
         "volatility_pct": 17.0,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": 0.62,
-            "bull_pct": 5.38,
-            "bear_pct": -4.14,
-            "base_price": 2415.0,
-            "bull_price": 2529.0,
-            "bear_price": 2301.0,
-            "fob_base": 2415.0
+            "base_pct": 0.69,
+            "bull_pct": 5.45,
+            "bear_pct": -4.07,
+            "base_price": 2417.0,
+            "bull_price": 2531.0,
+            "bear_price": 2302.0,
+            "fob_base": 2417.0
           },
           "90d": {
-            "base_pct": 1.15,
-            "bull_pct": 9.65,
-            "bear_pct": -7.35,
-            "base_price": 2428.0,
-            "bull_price": 2632.0,
-            "bear_price": 2224.0,
-            "fob_base": 2428.0
+            "base_pct": 1.29,
+            "bull_pct": 9.79,
+            "bear_pct": -7.21,
+            "base_price": 2431.0,
+            "bull_price": 2635.0,
+            "bear_price": 2227.0,
+            "fob_base": 2431.0
           },
           "180d": {
-            "base_pct": 1.69,
-            "bull_pct": 13.93,
-            "bear_pct": -10.55,
-            "base_price": 2441.0,
-            "bull_price": 2734.0,
-            "bear_price": 2147.0,
-            "fob_base": 2441.0
+            "base_pct": 1.9,
+            "bull_pct": 14.14,
+            "bear_pct": -10.34,
+            "base_price": 2446.0,
+            "bull_price": 2739.0,
+            "bear_price": 2152.0,
+            "fob_base": 2446.0
           }
         },
         "drivers": [
@@ -2173,9 +2173,9 @@
             "pillar": "Climă & Recolte"
           },
           {
-            "title": "Prețul petrolului a crescut cu 6%, după ce Trump ar fi luat în calcul noi atacuri asupra Iranului / Ce ar urma în 2027",
-            "source": "Economedia",
-            "category": "Economie Agrară",
+            "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+            "source": "BBC World Geopolitics",
+            "category": "Internațional",
             "tone": "bullish",
             "pillar": "Geopolitică & Marea Neagră"
           }
@@ -2187,37 +2187,37 @@
         "spot_est": 2300.0,
         "spot_fob": 2300.0,
         "news_count": 3,
-        "news_bias": 0.078,
+        "news_bias": 0.098,
         "momentum_pct": 1.44,
         "volatility_pct": 18.0,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": 0.63,
-            "bull_pct": 5.67,
-            "bear_pct": -4.41,
-            "base_price": 2314.0,
-            "bull_price": 2430.0,
-            "bear_price": 2199.0,
-            "fob_base": 2314.0
+            "base_pct": 0.72,
+            "bull_pct": 5.76,
+            "bear_pct": -4.32,
+            "base_price": 2317.0,
+            "bull_price": 2432.0,
+            "bear_price": 2201.0,
+            "fob_base": 2317.0
           },
           "90d": {
-            "base_pct": 1.17,
-            "bull_pct": 10.17,
-            "bear_pct": -7.83,
-            "base_price": 2327.0,
-            "bull_price": 2534.0,
-            "bear_price": 2120.0,
-            "fob_base": 2327.0
+            "base_pct": 1.34,
+            "bull_pct": 10.34,
+            "bear_pct": -7.66,
+            "base_price": 2331.0,
+            "bull_price": 2538.0,
+            "bear_price": 2124.0,
+            "fob_base": 2331.0
           },
           "180d": {
-            "base_pct": 1.73,
-            "bull_pct": 14.69,
-            "bear_pct": -11.23,
-            "base_price": 2340.0,
-            "bull_price": 2638.0,
-            "bear_price": 2042.0,
-            "fob_base": 2340.0
+            "base_pct": 1.98,
+            "bull_pct": 14.94,
+            "bear_pct": -10.98,
+            "base_price": 2346.0,
+            "bull_price": 2644.0,
+            "bear_price": 2047.0,
+            "fob_base": 2346.0
           }
         },
         "drivers": [
@@ -2250,36 +2250,36 @@
         "spot_est": 200.0,
         "spot_fob": 200.0,
         "news_count": 1,
-        "news_bias": 0.062,
+        "news_bias": 0.079,
         "momentum_pct": 0.0,
         "volatility_pct": 10.0,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": 0.29,
-            "bull_pct": 3.09,
-            "bear_pct": -2.51,
+            "base_pct": 0.37,
+            "bull_pct": 3.17,
+            "bear_pct": -2.43,
             "base_price": 201.0,
             "bull_price": 206.0,
             "bear_price": 195.0,
             "fob_base": 201.0
           },
           "90d": {
-            "base_pct": 0.54,
-            "bull_pct": 5.54,
-            "bear_pct": -4.46,
+            "base_pct": 0.68,
+            "bull_pct": 5.68,
+            "bear_pct": -4.32,
             "base_price": 201.0,
             "bull_price": 211.0,
             "bear_price": 191.0,
             "fob_base": 201.0
           },
           "180d": {
-            "base_pct": 0.79,
-            "bull_pct": 7.99,
-            "bear_pct": -6.41,
+            "base_pct": 1.0,
+            "bull_pct": 8.2,
+            "bear_pct": -6.2,
             "base_price": 202.0,
             "bull_price": 216.0,
-            "bear_price": 187.0,
+            "bear_price": 188.0,
             "fob_base": 202.0
           }
         },
@@ -2292,18 +2292,18 @@
             "pillar": "Climă & Recolte"
           },
           {
-            "title": "Guvernul a ajustat acciza redusă la motorină, de la 10% la 5%. Măsura ar putea determina o scumpire de 17 bani/litru",
-            "source": "CursDeGuvernare",
-            "category": "Economie Politică",
+            "title": "ULTIMA ORĂ Scumpire în benzinării încă de astăzi. Prețul motorinei a urcat în această noapte cu 17 bani/litru, exact efectul plafonului mai mic la care a fost redusă acciza de către Guvern",
+            "source": "Profit.ro",
+            "category": "Economie Agrară",
             "tone": "bullish",
             "pillar": "Energie & Inputuri"
           },
           {
-            "title": "Cum poți strânge aproape 300.000 de lei punând deoparte 500 de lei pe lună. Secretul banilor care produc alți bani și ce trebuie să știi înainte să investești la bursă- EXEMPLE CONCRETE",
+            "title": "Scumpire în benzinării, în prima zi a anului. Prețul motorinei a crescut semnificativ, ca urmare a creșterii accizei",
             "source": "Economica.net",
             "category": "Economie Agrară",
             "tone": "bullish",
-            "pillar": "Politici UE & Comerț"
+            "pillar": "Energie & Inputuri"
           }
         ]
       },
@@ -2313,37 +2313,37 @@
         "spot_est": 1300.0,
         "spot_fob": 1300.0,
         "news_count": 0,
-        "news_bias": 0.116,
+        "news_bias": 0.136,
         "momentum_pct": 0.0,
         "volatility_pct": 12.0,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": 0.54,
-            "bull_pct": 3.9,
-            "bear_pct": -2.82,
-            "base_price": 1307.0,
-            "bull_price": 1351.0,
-            "bear_price": 1263.0,
-            "fob_base": 1307.0
+            "base_pct": 0.63,
+            "bull_pct": 3.99,
+            "bear_pct": -2.73,
+            "base_price": 1308.0,
+            "bull_price": 1352.0,
+            "bear_price": 1265.0,
+            "fob_base": 1308.0
           },
           "90d": {
-            "base_pct": 0.99,
-            "bull_pct": 6.99,
-            "bear_pct": -5.01,
-            "base_price": 1313.0,
-            "bull_price": 1391.0,
-            "bear_price": 1235.0,
-            "fob_base": 1313.0
+            "base_pct": 1.17,
+            "bull_pct": 7.17,
+            "bear_pct": -4.83,
+            "base_price": 1315.0,
+            "bull_price": 1393.0,
+            "bear_price": 1237.0,
+            "fob_base": 1315.0
           },
           "180d": {
-            "base_pct": 1.47,
-            "bull_pct": 10.11,
-            "bear_pct": -7.17,
-            "base_price": 1319.0,
-            "bull_price": 1431.0,
-            "bear_price": 1207.0,
-            "fob_base": 1319.0
+            "base_pct": 1.73,
+            "bull_pct": 10.37,
+            "bear_pct": -6.91,
+            "base_price": 1322.0,
+            "bull_price": 1435.0,
+            "bear_price": 1210.0,
+            "fob_base": 1322.0
           }
         },
         "drivers": [
@@ -2355,16 +2355,16 @@
             "pillar": "Politici UE & Comerț"
           },
           {
-            "title": "Coletele poștale, ascunzătorile preferate ale contrabandiștilor",
-            "source": "Profit.ro",
-            "category": "Economie Agrară",
-            "tone": "bullish",
-            "pillar": "Politici UE & Comerț"
-          },
-          {
             "title": "Franța se confruntă cu un val de atacuri cibernetice de „o amploare și o intensitate fără precedent”/ Premierul avertizează că AI industrializează atacurile",
             "source": "CursDeGuvernare",
             "category": "Economie Politică",
+            "tone": "bullish",
+            "pillar": "Climă & Recolte"
+          },
+          {
+            "title": "Vasile Vlasie: „Păcat ar fi să zic că n-a fost bine”. După trei ani de secetă, fermierul din Matca trage linie și se declară mulțumit!",
+            "source": "Revista Ferma",
+            "category": "Agricultură RO",
             "tone": "bullish",
             "pillar": "Climă & Recolte"
           }
@@ -2376,37 +2376,37 @@
         "spot_est": 900.0,
         "spot_fob": 900.0,
         "news_count": 1,
-        "news_bias": 0.057,
+        "news_bias": 0.075,
         "momentum_pct": 0.0,
         "volatility_pct": 19.0,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": 0.26,
-            "bull_pct": 5.58,
-            "bear_pct": -5.06,
-            "base_price": 902.0,
-            "bull_price": 950.0,
-            "bear_price": 854.0,
-            "fob_base": 902.0
+            "base_pct": 0.35,
+            "bull_pct": 5.67,
+            "bear_pct": -4.97,
+            "base_price": 903.0,
+            "bull_price": 951.0,
+            "bear_price": 855.0,
+            "fob_base": 903.0
           },
           "90d": {
-            "base_pct": 0.49,
-            "bull_pct": 9.99,
-            "bear_pct": -9.01,
-            "base_price": 904.0,
-            "bull_price": 990.0,
-            "bear_price": 819.0,
-            "fob_base": 904.0
+            "base_pct": 0.65,
+            "bull_pct": 10.15,
+            "bear_pct": -8.85,
+            "base_price": 906.0,
+            "bull_price": 991.0,
+            "bear_price": 820.0,
+            "fob_base": 906.0
           },
           "180d": {
-            "base_pct": 0.73,
-            "bull_pct": 14.41,
-            "bear_pct": -12.95,
-            "base_price": 907.0,
-            "bull_price": 1030.0,
-            "bear_price": 783.0,
-            "fob_base": 907.0
+            "base_pct": 0.95,
+            "bull_pct": 14.63,
+            "bear_pct": -12.73,
+            "base_price": 909.0,
+            "bull_price": 1032.0,
+            "bear_price": 785.0,
+            "fob_base": 909.0
           }
         },
         "drivers": [
@@ -2418,14 +2418,14 @@
             "pillar": "Climă & Recolte"
           },
           {
-            "title": "Guvernul a ajustat acciza redusă la motorină, de la 10% la 5%. Măsura ar putea determina o scumpire de 17 bani/litru",
-            "source": "CursDeGuvernare",
-            "category": "Economie Politică",
+            "title": "ULTIMA ORĂ Scumpire în benzinării încă de astăzi. Prețul motorinei a urcat în această noapte cu 17 bani/litru, exact efectul plafonului mai mic la care a fost redusă acciza de către Guvern",
+            "source": "Profit.ro",
+            "category": "Economie Agrară",
             "tone": "bullish",
             "pillar": "Energie & Inputuri"
           },
           {
-            "title": "Energia electrică s-a scumpit pe piața spot din România și în decembrie, preț dublu față de acum un an. Prețul pe întregul an 2026, cu peste 50% mai mare față de 2025",
+            "title": "Scumpire în benzinării, în prima zi a anului. Prețul motorinei a crescut semnificativ, ca urmare a creșterii accizei",
             "source": "Economica.net",
             "category": "Economie Agrară",
             "tone": "bullish",
@@ -2436,6 +2436,169 @@
     }
   },
   "news": [
+    {
+      "source": "BBC World Geopolitics",
+      "scope": "Internațional",
+      "category": "Internațional",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "published": "31.12.2026 23:49",
+      "published_ts": 1798760955,
+      "pillar": "Geopolitică & Marea Neagră",
+      "pillars_all": [
+        "Geopolitică & Marea Neagră"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 68
+    },
+    {
+      "source": "Profit.ro",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "ULTIMA ORĂ Scumpire în benzinării încă de astăzi. Prețul motorinei a urcat în această noapte cu 17 bani/litru, exact efectul plafonului mai mic la care a fost redusă acciza de către Guvern",
+      "summary": "Prețul motorinei a urcat în această noapte cu 17 bani/litru, exact efectul plafonului mai mic la care a fost redusă acciza de către Guvern.",
+      "link": "https://www.profit.ro/povesti-cu-profit/auto-transporturi/ultima-ora-scumpire-in-benzinarii-inca-de-astazi-pretul-motorinei-a-urcat-in-aceasta-noapte-cu-17-bani-litru-exact-efectul-plafonului-mai-mic-la-care-a-fost-redusa-acciza-de-catre-guvern-23107123?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "published": "31.12.2026 23:16",
+      "published_ts": 1798758960,
+      "pillar": "Energie & Inputuri",
+      "pillars_all": [
+        "Energie & Inputuri",
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 80
+    },
+    {
+      "source": "Economica.net",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Scumpire în benzinării, în prima zi a anului. Prețul motorinei a crescut semnificativ, ca urmare a creșterii accizei",
+      "summary": "Prețul motorinei, care scăzuse semnificativ în ultima vreme în benzinăriile din România, a crescut în prima zi a anului, ca urmare a majorării nivelului accizelor. Prețurile se îndepărtează din nou de pragul de 10 lei pe...",
+      "link": "https://www.economica.net/scumpire-in-benzinarii-in-prima-zi-a-anului-pretul-motorinei-a-crescut-ca-urmare-a-cresterii-accizei_1009678.html",
+      "published": "31.12.2026 23:02",
+      "published_ts": 1798758140,
+      "pillar": "Energie & Inputuri",
+      "pillars_all": [
+        "Energie & Inputuri"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 80
+    },
+    {
+      "source": "Profit.ro",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Termene fiscale 2027 pentru persoane fizice: declarația unică, impozitul pe casă și mașină. 31 martie e prima rată pentru impozitul pe casă, teren și mașină, cu reducere de 10%. Data de 25 mai este pentru declarația unică TABELE",
+      "summary": "În 2027, persoanele fizice au două termene mari. Miercuri, 31 martie, e prima rată pentru impozitul pe casă, teren și mașină; cine plătește tot până atunci poate primi o reducere de până la 10%, stabilită de primărie. Ma...",
+      "link": "https://www.profit.ro/taxe-si-consultanta/termene-fiscale-2027-persoane-fizice-declaratia-unica-impozitul-casa-masina-31-martie-e-prima-rata-impozitul-casa-teren-masina-reducere-10-data-25-declaratia-unica-tabele-23085369?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "published": "31.12.2026 22:34",
+      "published_ts": 1798756440,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Economedia",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Ce se schimbă de la 1 ianuarie 2027: taxe, impozite, accize, facturi la energie, apă și rovinietă. Calendarul scumpirilor din noul an",
+      "summary": "Românii intră în 2027 cu noi tarife la utilități, modificări ale impozitelor locale, servicii poștale mai scumpe și reguli fiscale noi pentru angajați și companii. De la 1 ianuarie cresc tarifele reglementate pentru tran...",
+      "link": "https://economedia.ro/ce-se-schimba-de-la-1-ianuarie-2027-taxe-impozite-accize-facturi-la-energie-apa-si-rovinieta-calendarul-scumpirilor-din-noul-an.html",
+      "published": "31.12.2026 22:30",
+      "published_ts": 1798756252,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)",
+        "Geopolitică & Marea Neagră"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
+      "source": "Profit.ro",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Cresc taxele la persoanele fizice și PFA, revine impozitul pe microîntreprinderi, plafonul TVA la încasare crește. 7 lucruri fiscale la care să fie atenți antreprenorii în 2027",
+      "summary": "Antreprenorii trebuie să fie atenți la aspectele fiscale și contabile în noul an, deoarece, pe lângă plafoanele de la activități independente și investiții care se declară prin Declarația unică, mai sunt și aspecte ce ți...",
+      "link": "https://www.profit.ro/perspective/schimbari-legislative-pentru-firme/cresc-taxele-la-persoanele-fizice-si-pfa-revine-impozitul-pe-microintreprinderi-plafonul-tva-la-incasare-creste-7-lucruri-fiscale-la-care-sa-fie-atenti-antreprenorii-in-2027-23098093?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "published": "31.12.2026 22:28",
+      "published_ts": 1798756080,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 68
+    },
+    {
+      "source": "Profit.ro",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "Schimbări la rovinietă din acest an: prețuri în lei pe norma Euro și actualizare cu inflația",
+      "summary": "Rovinieta pentru autoturisme costă acum între 20 și 29 de lei pe o zi și între 228 și 330 de lei pe 12 luni, în funcție de norma de poluare. Tarifele sunt în lei din 1 octombrie 2026 (Ordinul MTI nr. 888/2026). Pentru 20...",
+      "link": "https://www.profit.ro/povesti-cu-profit/auto-transporturi/schimbari-la-rovinieta-din-acest-an-preturi-in-lei-pe-norma-euro-si-actualizare-cu-inflatia-23082944?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "published": "31.12.2026 22:26",
+      "published_ts": 1798755960,
+      "pillar": "Macro & Valutar (EUR/RON)",
+      "pillars_all": [
+        "Macro & Valutar (EUR/RON)",
+        "Geopolitică & Marea Neagră"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 68
+    },
+    {
+      "source": "Economedia",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "La mulți ani! Echipa Economedia vă dorește un 2027 cu mai multă stabilitate, încredere și oportunități!",
+      "summary": "Echipa Economedia vă mulțumește că ne-ați fost alături în 2026, un an dificil, obositor și plin de schimbări și incertitudini, atât pentru mediul de afaceri, cât și pentru angajați. Un an în care companiile au fost nevoi...",
+      "link": "https://economedia.ro/la-multi-ani-echipa-economedia-va-doreste-un-2027-cu-mai-multa-stabilitate-incredere-si-oportunitati.html",
+      "published": "31.12.2026 22:00",
+      "published_ts": 1798754401,
+      "pillar": "Logistică & Port Constanța",
+      "pillars_all": [
+        "Logistică & Port Constanța"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
     {
       "source": "G4Media Economie",
       "scope": "Național",
@@ -2520,8 +2683,8 @@
       "source": "BBC World Geopolitics",
       "scope": "Internațional",
       "category": "Internațional",
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-      "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day. The mayor of Ukraine's Kharkiv city said a drone attack had killed ...",
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
       "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
       "published": "31.12.2026 20:15",
       "published_ts": 1798748131,
@@ -2700,26 +2863,6 @@
       "severity": 68
     },
     {
-      "source": "Profit.ro",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Coletele poștale, ascunzătorile preferate ale contrabandiștilor",
-      "summary": "Coletele poștale ocupă primul loc în clasamentul „ascunzătorilor” descoperirite de inspectorii vamali prin intermediul echipamentelor de control nedistructiv, în anul 2026, potrivit datelor centralizate de Centrul Națion...",
-      "link": "https://www.profit.ro/must-read/coletele-postale-ascunzatorile-preferate-ale-contrabandistilor-23105483?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "published": "31.12.2026 16:43",
-      "published_ts": 1798735380,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 68
-    },
-    {
       "source": "G4Media Economie",
       "scope": "Național",
       "category": "Economie Politică",
@@ -2821,47 +2964,6 @@
       "severity": 40
     },
     {
-      "source": "Profit.ro",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "UE interzice importurile de gaz natural lichefiat din Rusia. Următoarea etapă va fi eliminarea importurilor de gaze rusești prin conducte",
-      "summary": "Uniunea Europeană interzice de la 1 ianuarie importurile de gaz natural lichefiat din Rusia.",
-      "link": "https://www.profit.ro/bloomberg/ue-interzice-importurile-de-gaz-natural-lichefiat-din-rusia-urmatoarea-etapa-va-fi-eliminarea-importurilor-de-gaze-rusesti-prin-conducte-23105745?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "published": "31.12.2026 15:48",
-      "published_ts": 1798732080,
-      "pillar": "Geopolitică & Marea Neagră",
-      "pillars_all": [
-        "Geopolitică & Marea Neagră",
-        "Energie & Inputuri"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Economedia",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "AACR extinde digitalizarea: avize aeronautice online în Clinceni, Cornetu, Ploiești și Strejnicu",
-      "summary": "Autoritatea Aeronautică Civilă Română (AACR) continuă digitalizarea procesului de avizare aeronautică prin extinderea serviciului de emitere automată a avizelor în zonele supuse servituților aeronautice civile aferente a...",
-      "link": "https://economedia.ro/aacr-extinde-digitalizarea-avize-aeronautice-online-in-clinceni-cornetu-ploiesti-si-strejnicu.html",
-      "published": "31.12.2026 15:35",
-      "published_ts": 1798731300,
-      "pillar": "Climă & Recolte",
-      "pillars_all": [
-        "Climă & Recolte"
-      ],
-      "crops": [
-        "porumb"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
       "source": "G4Media Economie",
       "scope": "Național",
       "category": "Economie Politică",
@@ -2873,48 +2975,6 @@
       "pillar": "Macro & Valutar (EUR/RON)",
       "pillars_all": [
         "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Economedia",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Prețul petrolului a crescut cu 6%, după ce Trump ar fi luat în calcul noi atacuri asupra Iranului / Ce ar urma în 2027",
-      "summary": "Prețurile petrolului au crescut joi cu aproximativ 6%, după ce presa americană a dezvăluit că președintele Donald Trump ia în calcul reluarea atacurilor de amploare asupra Iranului, transmite Mediafax. Cotațiile țițeiulu...",
-      "link": "https://economedia.ro/pretul-petrolului-a-crescut-cu-6-dupa-ce-trump-ar-fi-luat-in-calcul-noi-atacuri-asupra-iranului-ce-ar-urma-in-2027.html",
-      "published": "31.12.2026 15:10",
-      "published_ts": 1798729833,
-      "pillar": "Geopolitică & Marea Neagră",
-      "pillars_all": [
-        "Geopolitică & Marea Neagră",
-        "Energie & Inputuri"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 68
-    },
-    {
-      "source": "Economica.net",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Măsura pe care trebuie să o ia toți românii cu credite în 2027. Un detaliu din contractul de credit care face diferența",
-      "summary": "Măsura pe care trebuie să o ia toți românii cu credite, în 2027. Un detaliu din contractul de împrumut este mai important decât credem majoritatea.",
-      "link": "https://www.economica.net/masura-pe-care-trebuie-sa-o-ia-toti-romanii-cu-credite-in-2027-un-detaliu-din-contractul-de-credit-care-face-diferenta_1009660.html",
-      "published": "31.12.2026 15:10",
-      "published_ts": 1798729832,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)",
-        "Logistică & Port Constanța"
       ],
       "crops": [
         "all"
@@ -2976,27 +3036,6 @@
       "pillars_all": [
         "Macro & Valutar (EUR/RON)",
         "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Profit.ro",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "Tranzacție în România. Suedezii de la OX2 au semnat a patra afacere pe piața locală, vânzând parcul eolian din Constanța către israelienii de la Enlight",
-      "summary": "Dzvoltatorul suedez de proiecte de unități de producție și stocare de energie regenerabilă OX2 a semnat vânzarea South Wind, proiect eolian onshore de 300 MW din județul Constanța, către Enlight Renewable Energy, dezvolt...",
-      "link": "https://www.profit.ro/povesti-cu-profit/energie/tranzactie-in-romania-suedezii-de-la-ox2-au-semnat-a-patra-afacere-pe-piata-locala-vanzand-parcul-eolian-din-constanta-catre-israelienii-de-la-enlight-23106083?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "published": "31.12.2026 13:52",
-      "published_ts": 1798725120,
-      "pillar": "Energie & Inputuri",
-      "pillars_all": [
-        "Energie & Inputuri",
-        "Logistică & Port Constanța"
       ],
       "crops": [
         "all"
@@ -3201,26 +3240,6 @@
       "pillar": "Politici UE & Comerț",
       "pillars_all": [
         "Politici UE & Comerț"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "BBC World Geopolitics",
-      "scope": "Internațional",
-      "category": "Internațional",
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-      "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-      "published": "31.12.2026 10:52",
-      "published_ts": 1798714357,
-      "pillar": "Logistică & Port Constanța",
-      "pillars_all": [
-        "Logistică & Port Constanța"
       ],
       "crops": [
         "all"
@@ -3637,26 +3656,6 @@
       "pillar": "Energie & Inputuri",
       "pillars_all": [
         "Energie & Inputuri"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "Google News: Agricultură RO",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Subvenții APIA cap oaie/capră, vaci, plătite inegal! - AgroInfo",
-      "summary": "Subvenții APIA cap oaie/capră, vaci, plătite inegal! AgroInfo",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBCWWxPRS0yTXR1X1J5cV9IZTk0STRUellUakpHWXNaSk1YRFlDZ1JabjM3YUlyV3huUzhJSVBNQXJ3RDVkYmVORGFiY3RIUWdUX05EX2JsQmhpWmtJUUt3WURhdHFKMjFFdXJuT3NneV9CMk1UQlJDZVJB?oc=5",
-      "published": "31.12.2026 05:22",
-      "published_ts": 1798694563,
-      "pillar": "Politici UE & Comerț",
-      "pillars_all": [
-        "Politici UE & Comerț"
       ],
       "crops": [
         "all"
