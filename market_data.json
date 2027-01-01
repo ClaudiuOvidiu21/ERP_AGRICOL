@@ -1,5 +1,5 @@
 {
-  "updated_at": "01.01.2027 00:47 UTC",
+  "updated_at": "01.01.2027 03:50 UTC",
   "fx": {
     "eur_ron": 5.349,
     "eur_delta_pct": -0.01,
@@ -1907,25 +1907,25 @@
   "polycrisis": {
     "pillar_scores": {
       "Geopolitică & Marea Neagră": 59.9,
-      "Energie & Inputuri": 75.4,
+      "Energie & Inputuri": 76.6,
       "Macro & Valutar (EUR/RON)": 60.6,
       "Climă & Recolte": 58.5,
-      "Logistică & Port Constanța": 58.3,
+      "Logistică & Port Constanța": 58.0,
       "Politici UE & Comerț": 55.2
     },
-    "composite": 76.8,
+    "composite": 77.0,
     "elevated_count": 6,
     "regime": "Critic / Contagiune Activă"
   },
   "forecasts": {
-    "generated_at": "01.01.2027 00:47 UTC",
+    "generated_at": "01.01.2027 03:50 UTC",
     "methodology": "Model hibrid transparent: sentiment știri (agricultură, economie agrară, economie politică RO/UE) ponderat pe sensibilitatea fiecărei culturi + momentum bursier (MA20/MA60) + benzi de volatilitate istorică (±1σ).",
     "pillar_bias": {
       "Geopolitică & Marea Neagră": 0.389,
-      "Energie & Inputuri": 0.342,
+      "Energie & Inputuri": 0.376,
       "Macro & Valutar (EUR/RON)": 0.15,
       "Climă & Recolte": 0.073,
-      "Logistică & Port Constanța": 0.136,
+      "Logistică & Port Constanța": 0.124,
       "Politici UE & Comerț": 0.08
     },
     "crops": {
@@ -1935,35 +1935,35 @@
         "spot_est": 950.0,
         "spot_fob": 950.0,
         "news_count": 4,
-        "news_bias": 0.008,
+        "news_bias": 0.007,
         "momentum_pct": -6.6,
         "volatility_pct": 26.8,
         "sentiment": "Bearish (Scădere ↓)",
         "horizons": {
           "30d": {
-            "base_pct": -1.21,
-            "bull_pct": 6.29,
-            "bear_pct": -8.71,
-            "base_price": 939.0,
+            "base_pct": -1.22,
+            "bull_pct": 6.28,
+            "bear_pct": -8.72,
+            "base_price": 938.0,
             "bull_price": 1010.0,
             "bear_price": 867.0,
-            "fob_base": 939.0
+            "fob_base": 938.0
           },
           "90d": {
-            "base_pct": -2.25,
-            "bull_pct": 11.13,
-            "bear_pct": -15.63,
+            "base_pct": -2.26,
+            "bull_pct": 11.12,
+            "bear_pct": -15.64,
             "base_price": 929.0,
             "bull_price": 1056.0,
-            "bear_price": 802.0,
+            "bear_price": 801.0,
             "fob_base": 929.0
           },
           "180d": {
-            "base_pct": -3.32,
-            "bull_pct": 15.95,
-            "bear_pct": -22.59,
+            "base_pct": -3.33,
+            "bull_pct": 15.94,
+            "bear_pct": -22.6,
             "base_price": 918.0,
-            "bull_price": 1102.0,
+            "bull_price": 1101.0,
             "bear_price": 735.0,
             "fob_base": 918.0
           }
@@ -2041,7 +2041,7 @@
           },
           {
             "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-            "source": "BBC World Geopolitics",
+            "source": "BBC Business",
             "category": "Internațional",
             "tone": "bullish",
             "pillar": "Geopolitică & Marea Neagră"
@@ -2124,35 +2124,35 @@
         "spot_est": 2400.0,
         "spot_fob": 2400.0,
         "news_count": 2,
-        "news_bias": 0.092,
+        "news_bias": 0.093,
         "momentum_pct": 1.44,
         "volatility_pct": 17.0,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": 0.69,
-            "bull_pct": 5.45,
-            "bear_pct": -4.07,
+            "base_pct": 0.7,
+            "bull_pct": 5.46,
+            "bear_pct": -4.06,
             "base_price": 2417.0,
             "bull_price": 2531.0,
-            "bear_price": 2302.0,
+            "bear_price": 2303.0,
             "fob_base": 2417.0
           },
           "90d": {
-            "base_pct": 1.29,
-            "bull_pct": 9.79,
-            "bear_pct": -7.21,
+            "base_pct": 1.3,
+            "bull_pct": 9.8,
+            "bear_pct": -7.2,
             "base_price": 2431.0,
             "bull_price": 2635.0,
             "bear_price": 2227.0,
             "fob_base": 2431.0
           },
           "180d": {
-            "base_pct": 1.9,
-            "bull_pct": 14.14,
-            "bear_pct": -10.34,
+            "base_pct": 1.92,
+            "bull_pct": 14.16,
+            "bear_pct": -10.32,
             "base_price": 2446.0,
-            "bull_price": 2739.0,
+            "bull_price": 2740.0,
             "bear_price": 2152.0,
             "fob_base": 2446.0
           }
@@ -2174,7 +2174,7 @@
           },
           {
             "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-            "source": "BBC World Geopolitics",
+            "source": "BBC Business",
             "category": "Internațional",
             "tone": "bullish",
             "pillar": "Geopolitică & Marea Neagră"
@@ -2187,37 +2187,37 @@
         "spot_est": 2300.0,
         "spot_fob": 2300.0,
         "news_count": 3,
-        "news_bias": 0.098,
+        "news_bias": 0.102,
         "momentum_pct": 1.44,
         "volatility_pct": 18.0,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": 0.72,
-            "bull_pct": 5.76,
-            "bear_pct": -4.32,
+            "base_pct": 0.74,
+            "bull_pct": 5.78,
+            "bear_pct": -4.3,
             "base_price": 2317.0,
-            "bull_price": 2432.0,
+            "bull_price": 2433.0,
             "bear_price": 2201.0,
             "fob_base": 2317.0
           },
           "90d": {
-            "base_pct": 1.34,
-            "bull_pct": 10.34,
-            "bear_pct": -7.66,
-            "base_price": 2331.0,
-            "bull_price": 2538.0,
-            "bear_price": 2124.0,
-            "fob_base": 2331.0
+            "base_pct": 1.38,
+            "bull_pct": 10.38,
+            "bear_pct": -7.62,
+            "base_price": 2332.0,
+            "bull_price": 2539.0,
+            "bear_price": 2125.0,
+            "fob_base": 2332.0
           },
           "180d": {
-            "base_pct": 1.98,
-            "bull_pct": 14.94,
-            "bear_pct": -10.98,
-            "base_price": 2346.0,
-            "bull_price": 2644.0,
-            "bear_price": 2047.0,
-            "fob_base": 2346.0
+            "base_pct": 2.03,
+            "bull_pct": 14.99,
+            "bear_pct": -10.93,
+            "base_price": 2347.0,
+            "bull_price": 2645.0,
+            "bear_price": 2049.0,
+            "fob_base": 2347.0
           }
         },
         "drivers": [
@@ -2250,33 +2250,33 @@
         "spot_est": 200.0,
         "spot_fob": 200.0,
         "news_count": 1,
-        "news_bias": 0.079,
+        "news_bias": 0.083,
         "momentum_pct": 0.0,
         "volatility_pct": 10.0,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": 0.37,
-            "bull_pct": 3.17,
-            "bear_pct": -2.43,
+            "base_pct": 0.38,
+            "bull_pct": 3.18,
+            "bear_pct": -2.42,
             "base_price": 201.0,
             "bull_price": 206.0,
             "bear_price": 195.0,
             "fob_base": 201.0
           },
           "90d": {
-            "base_pct": 0.68,
-            "bull_pct": 5.68,
-            "bear_pct": -4.32,
+            "base_pct": 0.71,
+            "bull_pct": 5.71,
+            "bear_pct": -4.29,
             "base_price": 201.0,
             "bull_price": 211.0,
             "bear_price": 191.0,
             "fob_base": 201.0
           },
           "180d": {
-            "base_pct": 1.0,
-            "bull_pct": 8.2,
-            "bear_pct": -6.2,
+            "base_pct": 1.05,
+            "bull_pct": 8.25,
+            "bear_pct": -6.15,
             "base_price": 202.0,
             "bull_price": 216.0,
             "bear_price": 188.0,
@@ -2313,37 +2313,37 @@
         "spot_est": 1300.0,
         "spot_fob": 1300.0,
         "news_count": 0,
-        "news_bias": 0.136,
+        "news_bias": 0.137,
         "momentum_pct": 0.0,
         "volatility_pct": 12.0,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": 0.63,
-            "bull_pct": 3.99,
-            "bear_pct": -2.73,
+            "base_pct": 0.64,
+            "bull_pct": 4.0,
+            "bear_pct": -2.72,
             "base_price": 1308.0,
             "bull_price": 1352.0,
             "bear_price": 1265.0,
             "fob_base": 1308.0
           },
           "90d": {
-            "base_pct": 1.17,
-            "bull_pct": 7.17,
-            "bear_pct": -4.83,
+            "base_pct": 1.18,
+            "bull_pct": 7.18,
+            "bear_pct": -4.82,
             "base_price": 1315.0,
             "bull_price": 1393.0,
             "bear_price": 1237.0,
             "fob_base": 1315.0
           },
           "180d": {
-            "base_pct": 1.73,
-            "bull_pct": 10.37,
-            "bear_pct": -6.91,
-            "base_price": 1322.0,
+            "base_pct": 1.74,
+            "bull_pct": 10.38,
+            "bear_pct": -6.9,
+            "base_price": 1323.0,
             "bull_price": 1435.0,
             "bear_price": 1210.0,
-            "fob_base": 1322.0
+            "fob_base": 1323.0
           }
         },
         "drivers": [
@@ -2376,36 +2376,36 @@
         "spot_est": 900.0,
         "spot_fob": 900.0,
         "news_count": 1,
-        "news_bias": 0.075,
+        "news_bias": 0.079,
         "momentum_pct": 0.0,
         "volatility_pct": 19.0,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": 0.35,
-            "bull_pct": 5.67,
-            "bear_pct": -4.97,
+            "base_pct": 0.36,
+            "bull_pct": 5.68,
+            "bear_pct": -4.96,
             "base_price": 903.0,
             "bull_price": 951.0,
             "bear_price": 855.0,
             "fob_base": 903.0
           },
           "90d": {
-            "base_pct": 0.65,
-            "bull_pct": 10.15,
-            "bear_pct": -8.85,
+            "base_pct": 0.68,
+            "bull_pct": 10.18,
+            "bear_pct": -8.82,
             "base_price": 906.0,
-            "bull_price": 991.0,
-            "bear_price": 820.0,
+            "bull_price": 992.0,
+            "bear_price": 821.0,
             "fob_base": 906.0
           },
           "180d": {
-            "base_pct": 0.95,
-            "bull_pct": 14.63,
-            "bear_pct": -12.73,
+            "base_pct": 1.0,
+            "bull_pct": 14.68,
+            "bear_pct": -12.68,
             "base_price": 909.0,
             "bull_price": 1032.0,
-            "bear_price": 785.0,
+            "bear_price": 786.0,
             "fob_base": 909.0
           }
         },
@@ -2437,7 +2437,7 @@
   },
   "news": [
     {
-      "source": "BBC World Geopolitics",
+      "source": "BBC Business",
       "scope": "Internațional",
       "category": "Internațional",
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -3249,6 +3249,26 @@
       "severity": 40
     },
     {
+      "source": "BBC World Geopolitics",
+      "scope": "Internațional",
+      "category": "Internațional",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "published": "31.12.2026 10:52",
+      "published_ts": 1798714357,
+      "pillar": "Logistică & Port Constanța",
+      "pillars_all": [
+        "Logistică & Port Constanța"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Neutru / Monitorizare →",
+      "tone": "neutral",
+      "severity": 40
+    },
+    {
       "source": "Revista Ferma",
       "scope": "Național",
       "category": "Agricultură RO",
@@ -3633,26 +3653,6 @@
       "link": "https://agrobiznes.ro/66413-ministerul-finantelor-reducerea-accizei-la-motorina-continua-in-prima-jumatate-a-lunii-ianuarie-2027/",
       "published": "31.12.2026 07:01",
       "published_ts": 1798700518,
-      "pillar": "Energie & Inputuri",
-      "pillars_all": [
-        "Energie & Inputuri"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "AgroTV România",
-      "scope": "Național",
-      "category": "Agricultură RO",
-      "title": "Bătălia Tradițională de la Ruginoasa, cu gaze lacrimogene! Dălenii și Vălenii au ieșit in stradă",
-      "summary": "Tradiționala bătălie de la Ruginoasa, județul Iași, a fost marcată și în acest an de momente tensionate. Cetele Delenilor și Vălenilor au ieșit astăzi în centrul localității, însă intervenția forțelor de ordine a fost ne...",
-      "link": "https://agro-tv.ro/batalia-traditionala-de-la-ruginoasa-cu-gaze-lacrimogene-dalenii-si-valenii-au-iesit-in-strada/",
-      "published": "31.12.2026 07:00",
-      "published_ts": 1798700418,
       "pillar": "Energie & Inputuri",
       "pillars_all": [
         "Energie & Inputuri"
