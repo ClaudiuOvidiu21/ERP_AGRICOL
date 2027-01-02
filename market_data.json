@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.01.2027 00:43 UTC",
+  "updated_at": "02.01.2027 03:40 UTC",
   "fx": {
     "eur_ron": 5.349,
     "eur_delta_pct": -0.01,
@@ -1918,7 +1918,7 @@
     "regime": "Critic / Contagiune Activă"
   },
   "forecasts": {
-    "generated_at": "02.01.2027 00:43 UTC",
+    "generated_at": "02.01.2027 03:40 UTC",
     "methodology": "Model hibrid transparent: sentiment știri (agricultură, economie agrară, economie politică RO/UE) ponderat pe sensibilitatea fiecărei culturi + momentum bursier (MA20/MA60) + benzi de volatilitate istorică (±1σ).",
     "pillar_bias": {
       "Geopolitică & Marea Neagră": 0.476,
@@ -1984,7 +1984,7 @@
             "pillar": "Climă & Recolte"
           },
           {
-            "title": "SUA și Israelul lansează un atac aerian împotriva Iranului, în cadrul unei operațiuni de amploare / Trump anunță că a ordonat  un atac cu rachete, avioane și drone, cum rar s-a mai văzut în era militară modernă",
+            "title": "SUA și Israelul, atac aerian împotriva Iranului în cadrul unei operațiuni de amploare / Au fost raportate primele victime în orașul Mashhad / Trump spune că a ordonat  un atac cum rar s-a mai văzut în era militară modernă",
             "source": "G4Media Economie",
             "category": "Economie Politică",
             "tone": "bullish",
@@ -2033,7 +2033,7 @@
         },
         "drivers": [
           {
-            "title": "SUA și Israelul lansează un atac aerian împotriva Iranului, în cadrul unei operațiuni de amploare / Trump anunță că a ordonat  un atac cu rachete, avioane și drone, cum rar s-a mai văzut în era militară modernă",
+            "title": "SUA și Israelul, atac aerian împotriva Iranului în cadrul unei operațiuni de amploare / Au fost raportate primele victime în orașul Mashhad / Trump spune că a ordonat  un atac cum rar s-a mai văzut în era militară modernă",
             "source": "G4Media Economie",
             "category": "Economie Politică",
             "tone": "bullish",
@@ -2159,7 +2159,7 @@
         },
         "drivers": [
           {
-            "title": "SUA și Israelul lansează un atac aerian împotriva Iranului, în cadrul unei operațiuni de amploare / Trump anunță că a ordonat  un atac cu rachete, avioane și drone, cum rar s-a mai văzut în era militară modernă",
+            "title": "SUA și Israelul, atac aerian împotriva Iranului în cadrul unei operațiuni de amploare / Au fost raportate primele victime în orașul Mashhad / Trump spune că a ordonat  un atac cum rar s-a mai văzut în era militară modernă",
             "source": "G4Media Economie",
             "category": "Economie Politică",
             "tone": "bullish",
@@ -2440,8 +2440,8 @@
       "source": "G4Media Economie",
       "scope": "Național",
       "category": "Economie Politică",
-      "title": "SUA și Israelul lansează un atac aerian împotriva Iranului, în cadrul unei operațiuni de amploare / Trump anunță că a ordonat  un atac cu rachete, avioane și drone, cum rar s-a mai văzut în era militară modernă",
-      "summary": "SUA și Israelul lansează atacuri aeriene împotriva Iranului în cadrul unei operațiuni de amploare, care se va desfășura pe parcursul mai multor zile, relatează CNN. Într-o declarație publicată pe Truth Social, președinte...",
+      "title": "SUA și Israelul, atac aerian împotriva Iranului în cadrul unei operațiuni de amploare / Au fost raportate primele victime în orașul Mashhad / Trump spune că a ordonat  un atac cum rar s-a mai văzut în era militară modernă",
+      "summary": "În prima noapte după intrarea în anul nou, SUA și Israelul au lansat atacuri aeriene împotriva Iranului în cadrul unei operațiuni de amploare care se va desfășura pe parcursul mai multor zile, relatează CNN. Într-o decla...",
       "link": "https://www.g4media.ro/breaking-sua-si-israelul-lanseaza-atacuri-aeriene-impotriva-iranului-in-cadrul-unei-operatiuni-de-amploare.html",
       "published": "02.01.2027 00:22",
       "published_ts": 1798849353,
