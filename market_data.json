@@ -1,5 +1,5 @@
 {
-  "updated_at": "01.01.2027 21:29 UTC",
+  "updated_at": "02.01.2027 00:43 UTC",
   "fx": {
     "eur_ron": 5.349,
     "eur_delta_pct": -0.01,
@@ -1906,26 +1906,26 @@
   },
   "polycrisis": {
     "pillar_scores": {
-      "Geopolitică & Marea Neagră": 64.0,
+      "Geopolitică & Marea Neagră": 66.9,
       "Energie & Inputuri": 72.6,
-      "Macro & Valutar (EUR/RON)": 56.4,
-      "Climă & Recolte": 58.3,
-      "Logistică & Port Constanța": 57.0,
+      "Macro & Valutar (EUR/RON)": 56.5,
+      "Climă & Recolte": 58.8,
+      "Logistică & Port Constanța": 58.3,
       "Politici UE & Comerț": 60.7
     },
-    "composite": 76.9,
+    "composite": 77.8,
     "elevated_count": 6,
     "regime": "Critic / Contagiune Activă"
   },
   "forecasts": {
-    "generated_at": "01.01.2027 21:29 UTC",
+    "generated_at": "02.01.2027 00:43 UTC",
     "methodology": "Model hibrid transparent: sentiment știri (agricultură, economie agrară, economie politică RO/UE) ponderat pe sensibilitatea fiecărei culturi + momentum bursier (MA20/MA60) + benzi de volatilitate istorică (±1σ).",
     "pillar_bias": {
-      "Geopolitică & Marea Neagră": 0.378,
+      "Geopolitică & Marea Neagră": 0.476,
       "Energie & Inputuri": 0.283,
-      "Macro & Valutar (EUR/RON)": 0.113,
-      "Climă & Recolte": 0.185,
-      "Logistică & Port Constanța": 0.091,
+      "Macro & Valutar (EUR/RON)": 0.12,
+      "Climă & Recolte": 0.204,
+      "Logistică & Port Constanța": 0.136,
       "Politici UE & Comerț": 0.254
     },
     "crops": {
@@ -1935,37 +1935,37 @@
         "spot_est": 950.0,
         "spot_fob": 950.0,
         "news_count": 2,
-        "news_bias": 0.099,
+        "news_bias": 0.12,
         "momentum_pct": -6.6,
         "volatility_pct": 26.8,
-        "sentiment": "Bearish (Scădere ↓)",
+        "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": -0.79,
-            "bull_pct": 6.71,
-            "bear_pct": -8.29,
-            "base_price": 942.0,
-            "bull_price": 1014.0,
-            "bear_price": 871.0,
-            "fob_base": 942.0
+            "base_pct": -0.7,
+            "bull_pct": 6.8,
+            "bear_pct": -8.2,
+            "base_price": 943.0,
+            "bull_price": 1015.0,
+            "bear_price": 872.0,
+            "fob_base": 943.0
           },
           "90d": {
-            "base_pct": -1.47,
-            "bull_pct": 11.91,
-            "bear_pct": -14.85,
-            "base_price": 936.0,
-            "bull_price": 1063.0,
-            "bear_price": 809.0,
-            "fob_base": 936.0
+            "base_pct": -1.29,
+            "bull_pct": 12.09,
+            "bear_pct": -14.67,
+            "base_price": 938.0,
+            "bull_price": 1065.0,
+            "bear_price": 811.0,
+            "fob_base": 938.0
           },
           "180d": {
-            "base_pct": -2.17,
-            "bull_pct": 17.1,
-            "bear_pct": -21.44,
-            "base_price": 929.0,
-            "bull_price": 1112.0,
-            "bear_price": 746.0,
-            "fob_base": 929.0
+            "base_pct": -1.9,
+            "bull_pct": 17.37,
+            "bear_pct": -21.17,
+            "base_price": 932.0,
+            "bull_price": 1115.0,
+            "bear_price": 749.0,
+            "fob_base": 932.0
           }
         },
         "drivers": [
@@ -1984,11 +1984,11 @@
             "pillar": "Climă & Recolte"
           },
           {
-            "title": "Marii dezvoltatori de modele AI sunt obligați începând de astăzi să raporteze, în New York, incidentele critice de securitate rapid, în termen de maximum 72 de ore. Unele dintre cele mai stricte norme de siguranță din SUA",
-            "source": "Profit.ro",
-            "category": "Economie Agrară",
+            "title": "SUA și Israelul lansează un atac aerian împotriva Iranului, în cadrul unei operațiuni de amploare / Trump anunță că a ordonat  un atac cu rachete, avioane și drone, cum rar s-a mai văzut în era militară modernă",
+            "source": "G4Media Economie",
+            "category": "Economie Politică",
             "tone": "bullish",
-            "pillar": "Logistică & Port Constanța"
+            "pillar": "Geopolitică & Marea Neagră"
           }
         ]
       },
@@ -1998,60 +1998,60 @@
         "spot_est": 850.0,
         "spot_fob": 850.0,
         "news_count": 0,
-        "news_bias": 0.214,
+        "news_bias": 0.255,
         "momentum_pct": -6.6,
         "volatility_pct": 26.8,
         "sentiment": "Neutru / Lateral →",
         "horizons": {
           "30d": {
-            "base_pct": -0.26,
-            "bull_pct": 7.24,
-            "bear_pct": -7.76,
-            "base_price": 848.0,
-            "bull_price": 912.0,
-            "bear_price": 784.0,
-            "fob_base": 848.0
+            "base_pct": -0.07,
+            "bull_pct": 7.43,
+            "bear_pct": -7.57,
+            "base_price": 849.0,
+            "bull_price": 913.0,
+            "bear_price": 786.0,
+            "fob_base": 849.0
           },
           "90d": {
-            "base_pct": -0.48,
-            "bull_pct": 12.9,
-            "bear_pct": -13.86,
-            "base_price": 846.0,
-            "bull_price": 960.0,
-            "bear_price": 732.0,
-            "fob_base": 846.0
+            "base_pct": -0.13,
+            "bull_pct": 13.25,
+            "bear_pct": -13.51,
+            "base_price": 849.0,
+            "bull_price": 963.0,
+            "bear_price": 735.0,
+            "fob_base": 849.0
           },
           "180d": {
-            "base_pct": -0.7,
-            "bull_pct": 18.57,
-            "bear_pct": -19.97,
-            "base_price": 844.0,
-            "bull_price": 1008.0,
-            "bear_price": 680.0,
-            "fob_base": 844.0
+            "base_pct": -0.2,
+            "bull_pct": 19.07,
+            "bear_pct": -19.47,
+            "base_price": 848.0,
+            "bull_price": 1012.0,
+            "bear_price": 685.0,
+            "fob_base": 848.0
           }
         },
         "drivers": [
+          {
+            "title": "SUA și Israelul lansează un atac aerian împotriva Iranului, în cadrul unei operațiuni de amploare / Trump anunță că a ordonat  un atac cu rachete, avioane și drone, cum rar s-a mai văzut în era militară modernă",
+            "source": "G4Media Economie",
+            "category": "Economie Politică",
+            "tone": "bullish",
+            "pillar": "Geopolitică & Marea Neagră"
+          },
+          {
+            "title": "UPDATED SUA și Israel au atacat Iranul. Trump: „Economia iraniană va fi ștearsă de pe fața pământului” dacă ripostează",
+            "source": "Economica.net",
+            "category": "Economie Agrară",
+            "tone": "bullish",
+            "pillar": "Geopolitică & Marea Neagră"
+          },
           {
             "title": "Marii dezvoltatori de modele AI sunt obligați începând de astăzi să raporteze, în New York, incidentele critice de securitate rapid, în termen de maximum 72 de ore. Unele dintre cele mai stricte norme de siguranță din SUA",
             "source": "Profit.ro",
             "category": "Economie Agrară",
             "tone": "bullish",
             "pillar": "Logistică & Port Constanța"
-          },
-          {
-            "title": "Leguma de bază la care prețurile ar putea bubui în 2027. Scumpiri de 19% într-o singură săptămână",
-            "source": "Agrointeligența",
-            "category": "Agricultură RO",
-            "tone": "bullish",
-            "pillar": "Geopolitică & Marea Neagră"
-          },
-          {
-            "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-            "source": "BBC Business",
-            "category": "Internațional",
-            "tone": "bullish",
-            "pillar": "Geopolitică & Marea Neagră"
           }
         ]
       },
@@ -2061,37 +2061,37 @@
         "spot_est": 950.0,
         "spot_fob": 950.0,
         "news_count": 2,
-        "news_bias": 0.279,
+        "news_bias": 0.295,
         "momentum_pct": -1.71,
         "volatility_pct": 21.7,
         "sentiment": "Bullish (Creștere ↑)",
         "horizons": {
           "30d": {
-            "base_pct": 0.97,
-            "bull_pct": 7.06,
-            "bear_pct": -5.12,
-            "base_price": 959.0,
-            "bull_price": 1017.0,
-            "bear_price": 901.0,
-            "fob_base": 959.0
+            "base_pct": 1.04,
+            "bull_pct": 7.13,
+            "bear_pct": -5.05,
+            "base_price": 960.0,
+            "bull_price": 1018.0,
+            "bear_price": 902.0,
+            "fob_base": 960.0
           },
           "90d": {
-            "base_pct": 1.8,
-            "bull_pct": 12.67,
-            "bear_pct": -9.07,
-            "base_price": 967.0,
-            "bull_price": 1070.0,
-            "bear_price": 864.0,
-            "fob_base": 967.0
+            "base_pct": 1.93,
+            "bull_pct": 12.8,
+            "bear_pct": -8.94,
+            "base_price": 968.0,
+            "bull_price": 1072.0,
+            "bear_price": 865.0,
+            "fob_base": 968.0
           },
           "180d": {
-            "base_pct": 2.65,
-            "bull_pct": 18.3,
-            "bear_pct": -13.0,
-            "base_price": 975.0,
-            "bull_price": 1124.0,
-            "bear_price": 826.0,
-            "fob_base": 975.0
+            "base_pct": 2.85,
+            "bull_pct": 18.5,
+            "bear_pct": -12.8,
+            "base_price": 977.0,
+            "bull_price": 1126.0,
+            "bear_price": 828.0,
+            "fob_base": 977.0
           }
         },
         "drivers": [
@@ -2124,60 +2124,60 @@
         "spot_est": 2400.0,
         "spot_fob": 2400.0,
         "news_count": 0,
-        "news_bias": 0.23,
+        "news_bias": 0.266,
         "momentum_pct": 1.46,
         "volatility_pct": 17.0,
         "sentiment": "Bullish (Creștere ↑)",
         "horizons": {
           "30d": {
-            "base_pct": 1.34,
-            "bull_pct": 6.1,
-            "bear_pct": -3.42,
-            "base_price": 2432.0,
-            "bull_price": 2546.0,
-            "bear_price": 2318.0,
-            "fob_base": 2432.0
+            "base_pct": 1.51,
+            "bull_pct": 6.27,
+            "bear_pct": -3.25,
+            "base_price": 2436.0,
+            "bull_price": 2550.0,
+            "bear_price": 2322.0,
+            "fob_base": 2436.0
           },
           "90d": {
-            "base_pct": 2.49,
-            "bull_pct": 10.99,
-            "bear_pct": -6.01,
-            "base_price": 2460.0,
-            "bull_price": 2664.0,
-            "bear_price": 2256.0,
-            "fob_base": 2460.0
+            "base_pct": 2.8,
+            "bull_pct": 11.3,
+            "bear_pct": -5.7,
+            "base_price": 2467.0,
+            "bull_price": 2671.0,
+            "bear_price": 2263.0,
+            "fob_base": 2467.0
           },
           "180d": {
-            "base_pct": 3.67,
-            "bull_pct": 15.91,
-            "bear_pct": -8.57,
-            "base_price": 2488.0,
-            "bull_price": 2782.0,
-            "bear_price": 2194.0,
-            "fob_base": 2488.0
+            "base_pct": 4.13,
+            "bull_pct": 16.37,
+            "bear_pct": -8.11,
+            "base_price": 2499.0,
+            "bull_price": 2793.0,
+            "bear_price": 2205.0,
+            "fob_base": 2499.0
           }
         },
         "drivers": [
+          {
+            "title": "SUA și Israelul lansează un atac aerian împotriva Iranului, în cadrul unei operațiuni de amploare / Trump anunță că a ordonat  un atac cu rachete, avioane și drone, cum rar s-a mai văzut în era militară modernă",
+            "source": "G4Media Economie",
+            "category": "Economie Politică",
+            "tone": "bullish",
+            "pillar": "Geopolitică & Marea Neagră"
+          },
+          {
+            "title": "UPDATED SUA și Israel au atacat Iranul. Trump: „Economia iraniană va fi ștearsă de pe fața pământului” dacă ripostează",
+            "source": "Economica.net",
+            "category": "Economie Agrară",
+            "tone": "bullish",
+            "pillar": "Geopolitică & Marea Neagră"
+          },
           {
             "title": "Leguma de bază la care prețurile ar putea bubui în 2027. Scumpiri de 19% într-o singură săptămână",
             "source": "Agrointeligența",
             "category": "Agricultură RO",
             "tone": "bullish",
             "pillar": "Geopolitică & Marea Neagră"
-          },
-          {
-            "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-            "source": "BBC Business",
-            "category": "Internațional",
-            "tone": "bullish",
-            "pillar": "Geopolitică & Marea Neagră"
-          },
-          {
-            "title": "Franța se confruntă cu un val de atacuri cibernetice de „o amploare și o intensitate fără precedent”/ Premierul avertizează că AI industrializează atacurile",
-            "source": "CursDeGuvernare",
-            "category": "Economie Politică",
-            "tone": "bullish",
-            "pillar": "Climă & Recolte"
           }
         ]
       },
@@ -2187,37 +2187,37 @@
         "spot_est": 2300.0,
         "spot_fob": 2300.0,
         "news_count": 1,
-        "news_bias": 0.11,
+        "news_bias": 0.121,
         "momentum_pct": 1.46,
         "volatility_pct": 18.0,
         "sentiment": "Bullish (Creștere ↑)",
         "horizons": {
           "30d": {
-            "base_pct": 0.78,
-            "bull_pct": 5.82,
-            "bear_pct": -4.26,
-            "base_price": 2318.0,
-            "bull_price": 2434.0,
-            "bear_price": 2202.0,
-            "fob_base": 2318.0
+            "base_pct": 0.84,
+            "bull_pct": 5.88,
+            "bear_pct": -4.2,
+            "base_price": 2319.0,
+            "bull_price": 2435.0,
+            "bear_price": 2203.0,
+            "fob_base": 2319.0
           },
           "90d": {
-            "base_pct": 1.46,
-            "bull_pct": 10.46,
-            "bear_pct": -7.54,
-            "base_price": 2334.0,
-            "bull_price": 2541.0,
-            "bear_price": 2127.0,
-            "fob_base": 2334.0
+            "base_pct": 1.55,
+            "bull_pct": 10.55,
+            "bear_pct": -7.45,
+            "base_price": 2336.0,
+            "bull_price": 2543.0,
+            "bear_price": 2129.0,
+            "fob_base": 2336.0
           },
           "180d": {
-            "base_pct": 2.15,
-            "bull_pct": 15.11,
-            "bear_pct": -10.81,
-            "base_price": 2349.0,
-            "bull_price": 2648.0,
-            "bear_price": 2051.0,
-            "fob_base": 2349.0
+            "base_pct": 2.29,
+            "bull_pct": 15.25,
+            "bear_pct": -10.67,
+            "base_price": 2353.0,
+            "bull_price": 2651.0,
+            "bear_price": 2055.0,
+            "fob_base": 2353.0
           }
         },
         "drivers": [
@@ -2250,36 +2250,36 @@
         "spot_est": 200.0,
         "spot_fob": 200.0,
         "news_count": 0,
-        "news_bias": 0.225,
+        "news_bias": 0.236,
         "momentum_pct": 0.0,
         "volatility_pct": 10.0,
         "sentiment": "Bullish (Creștere ↑)",
         "horizons": {
           "30d": {
-            "base_pct": 1.04,
-            "bull_pct": 3.84,
-            "bear_pct": -1.76,
+            "base_pct": 1.09,
+            "bull_pct": 3.89,
+            "bear_pct": -1.71,
             "base_price": 202.0,
             "bull_price": 208.0,
-            "bear_price": 196.0,
+            "bear_price": 197.0,
             "fob_base": 202.0
           },
           "90d": {
-            "base_pct": 1.93,
-            "bull_pct": 6.93,
-            "bear_pct": -3.07,
+            "base_pct": 2.02,
+            "bull_pct": 7.02,
+            "bear_pct": -2.98,
             "base_price": 204.0,
             "bull_price": 214.0,
             "bear_price": 194.0,
             "fob_base": 204.0
           },
           "180d": {
-            "base_pct": 2.84,
-            "bull_pct": 10.04,
-            "bear_pct": -4.36,
+            "base_pct": 2.98,
+            "bull_pct": 10.18,
+            "bear_pct": -4.22,
             "base_price": 206.0,
             "bull_price": 220.0,
-            "bear_price": 191.0,
+            "bear_price": 192.0,
             "fob_base": 206.0
           }
         },
@@ -2313,37 +2313,37 @@
         "spot_est": 1300.0,
         "spot_fob": 1300.0,
         "news_count": 0,
-        "news_bias": 0.199,
+        "news_bias": 0.218,
         "momentum_pct": 0.0,
         "volatility_pct": 12.0,
         "sentiment": "Bullish (Creștere ↑)",
         "horizons": {
           "30d": {
-            "base_pct": 0.92,
-            "bull_pct": 4.28,
-            "bear_pct": -2.44,
-            "base_price": 1312.0,
-            "bull_price": 1356.0,
-            "bear_price": 1268.0,
-            "fob_base": 1312.0
+            "base_pct": 1.01,
+            "bull_pct": 4.37,
+            "bear_pct": -2.35,
+            "base_price": 1313.0,
+            "bull_price": 1357.0,
+            "bear_price": 1269.0,
+            "fob_base": 1313.0
           },
           "90d": {
-            "base_pct": 1.71,
-            "bull_pct": 7.71,
-            "bear_pct": -4.29,
-            "base_price": 1322.0,
-            "bull_price": 1400.0,
-            "bear_price": 1244.0,
-            "fob_base": 1322.0
+            "base_pct": 1.87,
+            "bull_pct": 7.87,
+            "bear_pct": -4.13,
+            "base_price": 1324.0,
+            "bull_price": 1402.0,
+            "bear_price": 1246.0,
+            "fob_base": 1324.0
           },
           "180d": {
-            "base_pct": 2.52,
-            "bull_pct": 11.16,
-            "bear_pct": -6.12,
-            "base_price": 1333.0,
-            "bull_price": 1445.0,
-            "bear_price": 1220.0,
-            "fob_base": 1333.0
+            "base_pct": 2.76,
+            "bull_pct": 11.4,
+            "bear_pct": -5.88,
+            "base_price": 1336.0,
+            "bull_price": 1448.0,
+            "bear_price": 1224.0,
+            "fob_base": 1336.0
           }
         },
         "drivers": [
@@ -2376,37 +2376,37 @@
         "spot_est": 900.0,
         "spot_fob": 900.0,
         "news_count": 2,
-        "news_bias": 0.468,
+        "news_bias": 0.474,
         "momentum_pct": 0.0,
         "volatility_pct": 19.0,
         "sentiment": "Bullish (Creștere ↑)",
         "horizons": {
           "30d": {
-            "base_pct": 2.16,
-            "bull_pct": 7.48,
-            "bear_pct": -3.16,
-            "base_price": 919.0,
-            "bull_price": 967.0,
+            "base_pct": 2.19,
+            "bull_pct": 7.51,
+            "bear_pct": -3.13,
+            "base_price": 920.0,
+            "bull_price": 968.0,
             "bear_price": 872.0,
-            "fob_base": 919.0
+            "fob_base": 920.0
           },
           "90d": {
-            "base_pct": 4.02,
-            "bull_pct": 13.52,
-            "bear_pct": -5.48,
-            "base_price": 936.0,
+            "base_pct": 4.07,
+            "bull_pct": 13.57,
+            "bear_pct": -5.43,
+            "base_price": 937.0,
             "bull_price": 1022.0,
             "bear_price": 851.0,
-            "fob_base": 936.0
+            "fob_base": 937.0
           },
           "180d": {
-            "base_pct": 5.92,
-            "bull_pct": 19.6,
-            "bear_pct": -7.76,
-            "base_price": 953.0,
-            "bull_price": 1076.0,
-            "bear_price": 830.0,
-            "fob_base": 953.0
+            "base_pct": 6.0,
+            "bull_pct": 19.68,
+            "bear_pct": -7.68,
+            "base_price": 954.0,
+            "bull_price": 1077.0,
+            "bear_price": 831.0,
+            "fob_base": 954.0
           }
         },
         "drivers": [
@@ -2437,6 +2437,47 @@
   },
   "news": [
     {
+      "source": "G4Media Economie",
+      "scope": "Național",
+      "category": "Economie Politică",
+      "title": "SUA și Israelul lansează un atac aerian împotriva Iranului, în cadrul unei operațiuni de amploare / Trump anunță că a ordonat  un atac cu rachete, avioane și drone, cum rar s-a mai văzut în era militară modernă",
+      "summary": "SUA și Israelul lansează atacuri aeriene împotriva Iranului în cadrul unei operațiuni de amploare, care se va desfășura pe parcursul mai multor zile, relatează CNN. Într-o declarație publicată pe Truth Social, președinte...",
+      "link": "https://www.g4media.ro/breaking-sua-si-israelul-lanseaza-atacuri-aeriene-impotriva-iranului-in-cadrul-unei-operatiuni-de-amploare.html",
+      "published": "02.01.2027 00:22",
+      "published_ts": 1798849353,
+      "pillar": "Geopolitică & Marea Neagră",
+      "pillars_all": [
+        "Geopolitică & Marea Neagră",
+        "Macro & Valutar (EUR/RON)"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 68
+    },
+    {
+      "source": "Economica.net",
+      "scope": "Național",
+      "category": "Economie Agrară",
+      "title": "UPDATED SUA și Israel au atacat Iranul. Trump: „Economia iraniană va fi ștearsă de pe fața pământului” dacă ripostează",
+      "summary": "Statele Unite ale Americii (SUA) au lansat un atac major cu rachete, aerian și cu drone asupra Iranului, a anunțat președintele american Donald Trump pe 2 ianuarie 2027, într-un mesaj publicat pe rețele sociale. Forțele ...",
+      "link": "https://www.economica.net/sua-israel-atac-iran_1009815.html",
+      "published": "02.01.2027 00:08",
+      "published_ts": 1798848535,
+      "pillar": "Geopolitică & Marea Neagră",
+      "pillars_all": [
+        "Geopolitică & Marea Neagră"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 68
+    },
+    {
       "source": "Profit.ro",
       "scope": "Național",
       "category": "Economie Agrară",
@@ -2448,27 +2489,6 @@
       "pillar": "Macro & Valutar (EUR/RON)",
       "pillars_all": [
         "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "BBC World Geopolitics",
-      "scope": "Internațional",
-      "category": "Internațional",
-      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-      "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
-      "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-      "published": "01.01.2027 20:52",
-      "published_ts": 1798836728,
-      "pillar": "Geopolitică & Marea Neagră",
-      "pillars_all": [
-        "Geopolitică & Marea Neagră",
-        "Logistică & Port Constanța"
       ],
       "crops": [
         "all"
@@ -2724,26 +2744,6 @@
       "severity": 40
     },
     {
-      "source": "Economica.net",
-      "scope": "Național",
-      "category": "Economie Agrară",
-      "title": "SUA majorează la 35% taxele pentru automobilele și componentele auto din Canada",
-      "summary": "Președintele Statelor Unite, Donald Trump, a anunțat majorarea taxelor vamale aplicate autoturismelor și componentelor auto provenite din Canada de la 25% la 35%, o decizie care reaprinde disputele comerciale dintre cei ...",
-      "link": "https://www.economica.net/sua-majoreaza-la-35-taxele-pentru-automobilele-si-componentele-auto-din-canada_1009785.html",
-      "published": "01.01.2027 15:56",
-      "published_ts": 1798819009,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Presiune creștere preț ↑",
-      "tone": "bullish",
-      "severity": 68
-    },
-    {
       "source": "Știri Agricole",
       "scope": "Național",
       "category": "Agricultură RO",
@@ -2899,27 +2899,6 @@
       "pillars_all": [
         "Geopolitică & Marea Neagră",
         "Macro & Valutar (EUR/RON)"
-      ],
-      "crops": [
-        "all"
-      ],
-      "signal": "Neutru / Monitorizare →",
-      "tone": "neutral",
-      "severity": 40
-    },
-    {
-      "source": "G4Media Economie",
-      "scope": "Național",
-      "category": "Economie Politică",
-      "title": "Primăria Timișoara a introdus în circulație un nou tramvai din lotul achizițonat din fonduri europene: „Podea coborâtă, climatizare, Wi-Fi, informare în timp real și supraveghere video”",
-      "summary": "Primăria Timișoara a introdus în circulație un nou tramvai, din lotul achiziționat prin proiectul PR Vest, chiar la final de an. „Podea coborâtă, climatizare, Wi-Fi, informare în timp real și supraveghere video: mai mult...",
-      "link": "https://www.g4media.ro/primaria-timisoara-a-introdus-in-circulatie-un-nou-tramvai-din-lotul-achizitonat-din-fonduri-europene-podea-coborata-climatizare-wi-fi-informare-in-timp-real-si-supraveghere-video.html",
-      "published": "01.01.2027 13:52",
-      "published_ts": 1798811521,
-      "pillar": "Macro & Valutar (EUR/RON)",
-      "pillars_all": [
-        "Macro & Valutar (EUR/RON)",
-        "Climă & Recolte"
       ],
       "crops": [
         "all"
@@ -3329,6 +3308,26 @@
       "pillar": "Geopolitică & Marea Neagră",
       "pillars_all": [
         "Geopolitică & Marea Neagră"
+      ],
+      "crops": [
+        "all"
+      ],
+      "signal": "Presiune creștere preț ↑",
+      "tone": "bullish",
+      "severity": 68
+    },
+    {
+      "source": "BBC World Geopolitics",
+      "scope": "Internațional",
+      "category": "Internațional",
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+      "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "published": "31.12.2026 21:09",
+      "published_ts": 1798751342,
+      "pillar": "Logistică & Port Constanța",
+      "pillars_all": [
+        "Logistică & Port Constanța"
       ],
       "crops": [
         "all"
